@@ -1,0 +1,628 @@
+<title>Laboratório de Excentricidade</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: bancada de laboratório — gráfico polar grande à esquerda, painel de controle à direita,
+   depois a figura dos cortes do cone e o glossário da equação. */
+:root {
+  --bg: #eef3f3;
+  --surface: #ffffff;
+  --surface-2: #f6f9f9;
+  --fg: #10201f;
+  --muted: #566a69;
+  --line: #d3dfdf;
+  --grid: #e4ecec;
+  --accent: #0b8a7f;
+  --accent-soft: rgba(11,138,127,.12);
+  --warm: #b8650f;
+  --point: #c0345a;
+  --plane: rgba(11,138,127,.22);
+  --cone: #8a9b9a;
+  --font-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #090d0e; --surface: #11181a; --surface-2: #0d1415; --fg: #e3eded; --muted: #8ea2a2;
+    --line: #22302f; --grid: #172221; --accent: #2bc2b3; --accent-soft: rgba(43,194,179,.14);
+    --warm: #eaa54a; --point: #f2708f; --plane: rgba(43,194,179,.22); --cone: #7d8c8b;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #090d0e; --surface: #11181a; --surface-2: #0d1415; --fg: #e3eded; --muted: #8ea2a2;
+  --line: #22302f; --grid: #172221; --accent: #2bc2b3; --accent-soft: rgba(43,194,179,.14);
+  --warm: #eaa54a; --point: #f2708f; --plane: rgba(43,194,179,.22); --cone: #7d8c8b;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg);
+  font-family: var(--font-body); font-size: 15px; line-height: 1.55;
+}
+.wrap {
+  max-width: 1240px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 56px;
+  display: flex; flex-direction: column; gap: 22px;
+}
+header { display: flex; flex-direction: column; gap: 6px; }
+.eyebrow { font-family: var(--font-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(26px, 4vw, 38px); line-height: 1.1; margin: 0; text-wrap: balance; }
+h2 { font-family: var(--font-display); font-weight: 600; font-size: 20px; margin: 0; text-wrap: balance; }
+h3 { font-family: var(--font-display); font-weight: 600; font-size: 15px; margin: 0; }
+.lede { color: var(--muted); max-width: 68ch; margin: 0; }
+
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+
+/* ---------- linha principal ---------- */
+.lab { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(300px, 1fr); gap: 18px; align-items: start; }
+@media (max-width: 900px) { .lab { grid-template-columns: 1fr; } }
+
+.plot { position: relative; overflow: hidden; }
+.plot canvas { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; max-width: 100%; }
+.plot-legend {
+  display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 10px 14px; border-top: 1px solid var(--line);
+  font-size: 12.5px; color: var(--muted);
+}
+.plot-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 14px; height: 3px; border-radius: 2px; display: inline-block; }
+.sw.dot { width: 8px; height: 8px; border-radius: 50%; }
+.sw.dash { background: repeating-linear-gradient(90deg, var(--warm) 0 4px, transparent 4px 7px); }
+
+.controls { padding: 18px; display: flex; flex-direction: column; gap: 18px; }
+
+.badge-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.type-badge {
+  font-family: var(--font-display); font-weight: 700; font-size: 26px; color: var(--accent);
+  line-height: 1;
+}
+.type-rule { font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); padding: 4px 8px; border: 1px solid var(--line); border-radius: 6px; }
+
+.ctl { display: flex; flex-direction: column; gap: 6px; }
+.ctl-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.ctl-head label { font-weight: 600; font-size: 13.5px; }
+.ctl-head output { font-family: var(--font-mono); font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.ctl small { color: var(--muted); font-size: 12px; }
+
+input[type="range"] { width: 100%; accent-color: var(--accent); margin: 2px 0; }
+input[type="range"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+
+/* régua da excentricidade */
+.scale { position: relative; height: 18px; font-family: var(--font-mono); font-size: 11px; color: var(--muted); }
+.scale span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+
+.presets { display: flex; flex-wrap: wrap; gap: 6px; }
+.presets button {
+  font: 500 12.5px var(--font-body); color: var(--fg); background: var(--surface-2);
+  border: 1px solid var(--line); border-radius: 999px; padding: 5px 11px; cursor: pointer;
+}
+.presets button:hover { border-color: var(--accent); color: var(--accent); }
+.presets button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.presets button[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+
+.eq {
+  background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 14px;
+  display: flex; flex-direction: column; gap: 8px;
+}
+.eq-main { font-family: var(--font-mono); font-size: 18px; text-align: center; overflow-x: auto; white-space: nowrap; }
+.eq-live { font-family: var(--font-mono); font-size: 13.5px; text-align: center; color: var(--muted); overflow-x: auto; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.t-r { color: var(--point); font-weight: 600; }
+.t-th { color: var(--fg); font-weight: 600; }
+.t-e { color: var(--accent); font-weight: 600; }
+.t-d { color: var(--warm); font-weight: 600; }
+.frac { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; margin: 0 4px; }
+.frac > span:first-child { border-bottom: 1.5px solid currentColor; padding: 0 6px 2px; }
+.frac > span:last-child { padding: 2px 6px 0; }
+
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0; }
+.stats div { background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 7px 9px; min-width: 0; }
+.stats dt { font-size: 11px; color: var(--muted); letter-spacing: .03em; }
+.stats dd { margin: 0; font-family: var(--font-mono); font-size: 14px; font-variant-numeric: tabular-nums; overflow: hidden; text-overflow: ellipsis; }
+
+.check { font-size: 13px; color: var(--muted); border-left: 3px solid var(--point); padding: 4px 0 4px 10px; }
+.check b { color: var(--fg); font-family: var(--font-mono); font-weight: 600; }
+
+/* ---------- cortes do cone ---------- */
+.cuts { display: grid; grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr); gap: 18px; align-items: stretch; }
+@media (max-width: 900px) { .cuts { grid-template-columns: 1fr; } }
+.cuts .panel { padding: 16px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.cuts p { margin: 0; color: var(--muted); font-size: 13.5px; }
+
+.ref { position: relative; border-radius: 8px; overflow: hidden; background: #000; line-height: 0; }
+.ref img { width: 100%; display: block; }
+.ref .hl {
+  position: absolute; top: 2%; height: 96%; width: 22.5%;
+  border: 2px solid transparent; border-radius: 10px; transition: border-color .25s, background-color .25s, box-shadow .25s;
+}
+.ref .hl.on { border-color: #2bc2b3; background: rgba(43,194,179,.10); box-shadow: 0 0 0 4px rgba(43,194,179,.18); }
+.ref .hl.near { border-color: rgba(43,194,179,.45); border-style: dashed; }
+.ref .dim { position: absolute; top: 0; bottom: 0; background: rgba(0,0,0,.55); transition: opacity .25s; }
+
+.meter { display: flex; flex-direction: column; gap: 8px; }
+.meter-row { display: grid; grid-template-columns: 92px minmax(0, 1fr) 46px; gap: 10px; align-items: center; font-size: 13px; }
+.meter-row .bar { height: 8px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.meter-row .bar i { display: block; height: 100%; background: var(--accent); border-radius: 999px; transition: width .2s; }
+.meter-row .pct { font-family: var(--font-mono); font-size: 12px; text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+.meter-row.top { font-weight: 600; }
+.meter-row.top .pct { color: var(--accent); }
+
+.verdict { font-size: 14.5px; }
+.verdict strong { color: var(--accent); }
+
+.cone canvas { width: 100%; height: auto; aspect-ratio: 3 / 4; max-width: 100%; display: block; background: var(--surface-2); border-radius: 8px; border: 1px solid var(--line); }
+.cone .formula { font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* ---------- glossário ---------- */
+.terms { padding: 20px; display: flex; flex-direction: column; gap: 16px; }
+.terms-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.term { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; background: var(--surface-2); display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.term .sym { font-family: var(--font-mono); font-size: 20px; font-weight: 600; line-height: 1.1; }
+.term .name { font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+.term p { margin: 0; font-size: 13.8px; }
+.term code, .terms code { font-family: var(--font-mono); font-size: .92em; background: var(--accent-soft); padding: 1px 5px; border-radius: 4px; }
+
+table.cls { width: 100%; border-collapse: collapse; font-size: 13.8px; }
+.tbl { overflow-x: auto; }
+table.cls th, table.cls td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.cls th { font-size: 12px; color: var(--muted); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+table.cls td:first-child { font-family: var(--font-mono); white-space: nowrap; color: var(--accent); font-weight: 600; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">Seções cônicas · coordenadas polares</span>
+    <h1>Laboratório de Excentricidade</h1>
+    <p class="lede">Arraste a excentricidade <b>e</b> e veja a mesma equação polar desenhar um círculo, uma elipse, uma parábola ou uma hipérbole. O foco fica fixo na origem; a diretriz é a reta tracejada.</p>
+  </header>
+
+  <section class="lab">
+    <div class="panel plot">
+      <canvas id="plot" width="960" height="720" aria-label="Gráfico da cônica em coordenadas polares"></canvas>
+      <div class="plot-legend">
+        <span><i class="sw" style="background:var(--accent)"></i>cônica r(θ)</span>
+        <span><i class="sw dot" style="background:var(--fg)"></i>foco F (polo)</span>
+        <span><i class="sw dash"></i>diretriz x = d</span>
+        <span><i class="sw dot" style="background:var(--point)"></i>ponto P em θ</span>
+        <span><i class="sw" style="background:var(--muted);opacity:.6"></i>assíntotas / 2º foco</span>
+      </div>
+    </div>
+
+    <div class="panel controls">
+      <div class="badge-row">
+        <span class="type-badge" id="typeName">Elipse</span>
+        <span class="type-rule" id="typeRule">0 &lt; e &lt; 1</span>
+      </div>
+
+      <div class="ctl">
+        <div class="ctl-head"><label for="e">Excentricidade e</label><output id="eOut" for="e">0,50</output></div>
+        <input type="range" id="e" min="0" max="3" step="0.01" value="0.5">
+        <div class="scale" aria-hidden="true">
+          <span style="left:0%;transform:none">0</span>
+          <span style="left:33.33%">1</span>
+          <span style="left:66.67%">2</span>
+          <span style="left:100%;transform:translateX(-100%)">3</span>
+        </div>
+        <div class="presets" role="group" aria-label="Valores prontos de e">
+          <button type="button" data-e="0">Círculo · 0</button>
+          <button type="button" data-e="0.6">Elipse · 0,6</button>
+          <button type="button" data-e="1">Parábola · 1</button>
+          <button type="button" data-e="1.8">Hipérbole · 1,8</button>
+        </div>
+      </div>
+
+      <div class="ctl">
+        <div class="ctl-head"><label for="l">Semi-latus reto ℓ = e·d</label><output id="lOut" for="l">2,00</output></div>
+        <input type="range" id="l" min="0.5" max="3" step="0.05" value="2">
+        <small>Fixamos ℓ para que o tamanho não exploda quando e muda; a distância à diretriz se ajusta: d = ℓ / e.</small>
+      </div>
+
+      <div class="ctl">
+        <div class="ctl-head"><label for="th">Ângulo θ do ponto P</label><output id="thOut" for="th">60°</output></div>
+        <input type="range" id="th" min="-180" max="180" step="1" value="60">
+      </div>
+
+      <div class="eq" aria-live="polite">
+        <div class="eq-main">
+          <span class="t-r">r</span>(<span class="t-th">θ</span>) =
+          <span class="frac"><span><span class="t-e">e</span>·<span class="t-d">d</span></span><span>1 + <span class="t-e">e</span>·cos <span class="t-th">θ</span></span></span>
+        </div>
+        <div class="eq-live" id="eqLive"></div>
+      </div>
+
+      <dl class="stats" id="stats"></dl>
+
+      <div class="check" id="check"></div>
+    </div>
+  </section>
+
+  <section class="cuts">
+    <div class="panel">
+      <h2>Qual corte do cone está mais perto?</h2>
+      <div class="ref">
+        <img src="cortes-conicos.jpg" alt="Quatro cortes de um cone duplo por um plano: círculo, elipse, parábola e hipérbole" width="1080" height="671">
+        <div class="hl" data-k="0" style="left:4.2%"></div>
+        <div class="hl" data-k="1" style="left:27.1%"></div>
+        <div class="hl" data-k="2" style="left:50%"></div>
+        <div class="hl" data-k="3" style="left:72.9%"></div>
+      </div>
+      <p class="verdict" id="verdict"></p>
+      <div class="meter" id="meter"></div>
+      <p>A proximidade compara e com os valores de referência de cada corte: círculo em e = 0, parábola em e = 1, elipse no meio do intervalo (0, 1) e hipérbole para e &gt; 1.</p>
+    </div>
+
+    <div class="panel cone">
+      <h2>O plano inclinando</h2>
+      <canvas id="cone" width="480" height="640" aria-label="Cone duplo cortado por um plano com a inclinação da excentricidade atual"></canvas>
+      <div class="formula" id="coneFormula"></div>
+      <p>Num cone de semiabertura α, um plano que faz ângulo β com o eixo gera <code>e = cos β / cos α</code>. Plano horizontal dá círculo; plano paralelo à geratriz dá parábola.</p>
+    </div>
+  </section>
+
+  <section class="panel terms">
+    <h2>O que significa cada termo de r = e·d / (1 + e·cos θ)</h2>
+    <div class="terms-grid">
+      <div class="term">
+        <span class="sym t-r">r</span><span class="name">Raio vetor</span>
+        <p>Distância do foco F (o polo, na origem) até o ponto P da curva. É o que a equação calcula para cada ângulo. Se der negativo, o ponto é marcado no sentido oposto a θ, e é assim que surge o segundo ramo da hipérbole.</p>
+      </div>
+      <div class="term">
+        <span class="sym t-th">θ</span><span class="name">Ângulo polar</span>
+        <p>Ângulo entre o eixo polar (semieixo x positivo, apontando para a diretriz) e o segmento FP, medido no sentido anti-horário. Varrendo θ de −180° a 180° a curva inteira é desenhada.</p>
+      </div>
+      <div class="term">
+        <span class="sym t-e">e</span><span class="name">Excentricidade</span>
+        <p>A razão fixa <code>e = |PF| / |PD|</code> entre a distância de P ao foco e a distância de P à diretriz. É o único número que decide o tipo da cônica: o quanto ela "foge" de ser um círculo.</p>
+      </div>
+      <div class="term">
+        <span class="sym t-d">d</span><span class="name">Distância foco–diretriz</span>
+        <p>Distância do foco até a reta diretriz <code>x = d</code>. Controla a escala da curva. Quando e = 0 a diretriz vai para o infinito (d → ∞), por isso o gráfico mantém fixo o produto ℓ = e·d.</p>
+      </div>
+      <div class="term">
+        <span class="sym">ℓ = e·d</span><span class="name">Semi-latus reto (numerador)</span>
+        <p>Valor de r em θ = 90°: metade da corda que passa pelo foco perpendicular ao eixo. No círculo é o próprio raio. Também vale <code>ℓ = b²/a</code> para elipse e hipérbole.</p>
+      </div>
+      <div class="term">
+        <span class="sym">1 + e·cos θ</span><span class="name">Denominador</span>
+        <p>Mede como a distância muda com a direção. Se e &lt; 1 ele nunca zera e a curva é fechada. Se e = 1 zera em θ = 180° (a parábola vai ao infinito). Se e &gt; 1 zera em <code>cos θ = −1/e</code>: as direções das assíntotas.</p>
+      </div>
+      <div class="term">
+        <span class="sym">cos θ  ·  sinal +</span><span class="name">Orientação</span>
+        <p><code>+ e·cos θ</code> põe a diretriz à direita do foco (x = d). Com <code>− e·cos θ</code> ela fica à esquerda; com <code>± e·sen θ</code> a diretriz é horizontal (y = ±d).</p>
+      </div>
+      <div class="term">
+        <span class="sym">a, b, c</span><span class="name">Semieixos e distância focal</span>
+        <p>Para e ≠ 1: <code>a = ℓ/|1 − e²|</code>, <code>b = ℓ/√|1 − e²|</code>, <code>c = a·e</code>. O centro fica a c do foco, e <code>e = c/a</code>: a definição clássica da excentricidade.</p>
+      </div>
+    </div>
+
+    <div class="tbl">
+      <table class="cls">
+        <thead><tr><th>Excentricidade</th><th>Curva</th><th>Corte no cone</th><th>O que acontece na equação</th></tr></thead>
+        <tbody>
+          <tr><td>e = 0</td><td>Círculo</td><td>Plano perpendicular ao eixo</td><td>r = ℓ constante: todo ponto à mesma distância do foco</td></tr>
+          <tr><td>0 &lt; e &lt; 1</td><td>Elipse</td><td>Plano inclinado, corta só uma folha</td><td>Denominador sempre positivo: curva fechada, achatada à medida que e → 1</td></tr>
+          <tr><td>e = 1</td><td>Parábola</td><td>Plano paralelo a uma geratriz</td><td>Denominador zera em θ = 180°: um ramo aberto</td></tr>
+          <tr><td>e &gt; 1</td><td>Hipérbole</td><td>Plano corta as duas folhas</td><td>Denominador muda de sinal: dois ramos e duas assíntotas</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const eIn = $("e"), lIn = $("l"), thIn = $("th");
+  const plot = $("plot"), pctx = plot.getContext("2d");
+  const cone = $("cone"), cctx = cone.getContext("2d");
+  const NAMES = ["Círculo", "Elipse", "Parábola", "Hipérbole"];
+  const RULES = ["e = 0", "0 < e < 1", "e = 1", "e > 1"];
+  const fmt = (x, n = 2) => (Number.isFinite(x) ? x.toFixed(n).replace(".", ",").replace(/^-(0,0+)$/, "$1") : "∞");
+  const EPS = 1e-9;
+
+  const css = () => {
+    const s = getComputedStyle(document.documentElement);
+    const g = (k) => s.getPropertyValue(k).trim();
+    return { bg: g("--surface"), fg: g("--fg"), muted: g("--muted"), line: g("--line"), grid: g("--grid"),
+             accent: g("--accent"), warm: g("--warm"), point: g("--point"), plane: g("--plane"), cone: g("--cone"),
+             mono: g("--font-mono"), body: g("--font-body") };
+  };
+
+  function kind(e) {
+    if (e < EPS) return 0;
+    if (Math.abs(e - 1) < EPS) return 2;
+    return e < 1 ? 1 : 3;
+  }
+
+  // ---------- gráfico polar ----------
+  function fitCanvas(cv) {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const w = cv.clientWidth || cv.width, h = cv.clientHeight || cv.height;
+    if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(h * dpr)) {
+      cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
+    }
+    const ctx = cv.getContext("2d");
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    return { w, h };
+  }
+
+  function drawPlot(e, L, thDeg, C) {
+    const { w, h } = fitCanvas(plot);
+    const ctx = pctx;
+    ctx.fillStyle = C.bg; ctx.fillRect(0, 0, w, h);
+
+    // janela fixa em unidades do mundo (foco na origem)
+    const span = 15;                       // largura visível em x
+    const s = w / span;                    // px por unidade
+    const cx0 = -1.5;                      // centro da janela em x
+    const X = (x) => w / 2 + (x - cx0) * s;
+    const Y = (y) => h / 2 - y * s;
+    const xmin = cx0 - span / 2, xmax = cx0 + span / 2, ymax = h / 2 / s;
+
+    // grade
+    ctx.lineWidth = 1;
+    ctx.strokeStyle = C.grid;
+    ctx.beginPath();
+    for (let x = Math.ceil(xmin); x <= xmax; x++) { ctx.moveTo(X(x), 0); ctx.lineTo(X(x), h); }
+    for (let y = -Math.floor(ymax); y <= ymax; y++) { ctx.moveTo(0, Y(y)); ctx.lineTo(w, Y(y)); }
+    ctx.stroke();
+    // círculos polares discretos
+    ctx.strokeStyle = C.line; ctx.setLineDash([2, 4]);
+    for (let r = 2; r <= 10; r += 2) { ctx.beginPath(); ctx.arc(X(0), Y(0), r * s, 0, Math.PI * 2); ctx.stroke(); }
+    ctx.setLineDash([]);
+    // eixos
+    ctx.strokeStyle = C.muted; ctx.globalAlpha = .55;
+    ctx.beginPath(); ctx.moveTo(0, Y(0)); ctx.lineTo(w, Y(0)); ctx.moveTo(X(0), 0); ctx.lineTo(X(0), h); ctx.stroke();
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = C.muted; ctx.font = `11px ${C.mono}`;
+    ctx.textAlign = "center"; ctx.textBaseline = "top";
+    for (let x = Math.ceil(xmin); x <= xmax; x++) if (x !== 0 && x % 2 === 0) ctx.fillText(String(x), X(x), Y(0) + 4);
+    ctx.textAlign = "right"; ctx.textBaseline = "middle";
+    for (let y = -Math.floor(ymax); y <= ymax; y++) if (y !== 0 && y % 2 === 0) ctx.fillText(String(y), X(0) - 5, Y(y));
+    ctx.textAlign = "left"; ctx.textBaseline = "bottom";
+    ctx.fillText("eixo polar →", X(xmax) - 86, Y(0) - 4);
+
+    const k = kind(e);
+    const d = e > EPS ? L / e : Infinity;
+
+    // assíntotas e 2º foco
+    let xc = null;
+    if (k === 1) xc = -L * e / (1 - e * e);
+    if (k === 3) xc = L * e / (e * e - 1);
+    if (xc !== null) {
+      ctx.strokeStyle = C.muted; ctx.globalAlpha = .6; ctx.lineWidth = 1;
+      if (k === 3) {
+        const m = Math.sqrt(e * e - 1);
+        ctx.setLineDash([6, 5]);
+        ctx.beginPath();
+        for (const sg of [1, -1]) {
+          ctx.moveTo(X(xmin), Y(sg * m * (xmin - xc)));
+          ctx.lineTo(X(xmax), Y(sg * m * (xmax - xc)));
+        }
+        ctx.stroke(); ctx.setLineDash([]);
+      }
+      // centro e 2º foco
+      ctx.fillStyle = C.muted;
+      ctx.beginPath(); ctx.arc(X(xc), Y(0), 2.5, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(X(2 * xc), Y(0), 4, 0, Math.PI * 2); ctx.stroke();
+      ctx.globalAlpha = 1;
+      ctx.font = `11px ${C.mono}`; ctx.textAlign = "center"; ctx.textBaseline = "top";
+      if (2 * xc > xmin && 2 * xc < xmax) ctx.fillText("F′", X(2 * xc), Y(0) + 8);
+    }
+
+    // diretriz
+    if (Number.isFinite(d) && d < xmax + 1) {
+      ctx.strokeStyle = C.warm; ctx.lineWidth = 2; ctx.setLineDash([8, 6]);
+      ctx.beginPath(); ctx.moveTo(X(d), 0); ctx.lineTo(X(d), h); ctx.stroke(); ctx.setLineDash([]);
+      ctx.fillStyle = C.warm; ctx.font = `600 12px ${C.mono}`; ctx.textAlign = "left"; ctx.textBaseline = "top";
+      ctx.fillText(`diretriz x = ${fmt(d)}`, Math.min(X(d) + 6, w - 140), 10);
+    } else if (Number.isFinite(d)) {
+      ctx.fillStyle = C.warm; ctx.font = `600 12px ${C.mono}`; ctx.textAlign = "right"; ctx.textBaseline = "top";
+      ctx.fillText(`diretriz x = ${fmt(d)} →`, w - 10, 10);
+    } else {
+      ctx.fillStyle = C.warm; ctx.font = `600 12px ${C.mono}`; ctx.textAlign = "right"; ctx.textBaseline = "top";
+      ctx.fillText("diretriz no infinito (e = 0)", w - 10, 10);
+    }
+
+    // curva
+    ctx.strokeStyle = C.accent; ctx.lineWidth = 3; ctx.lineJoin = "round";
+    const N = 4000, LIM = 1e4;
+    ctx.beginPath();
+    let pen = false, prevSign = 0;
+    for (let i = 0; i <= N; i++) {
+      const t = -Math.PI + (2 * Math.PI * i) / N;
+      const den = 1 + e * Math.cos(t);
+      const sign = Math.sign(den);
+      if (Math.abs(den) < 1e-4 || (prevSign && sign !== prevSign)) { pen = false; prevSign = sign; continue; }
+      prevSign = sign;
+      const r = L / den;
+      let x = r * Math.cos(t), y = r * Math.sin(t);
+      if (Math.abs(x) > LIM || Math.abs(y) > LIM) { pen = false; continue; }
+      if (!pen) { ctx.moveTo(X(x), Y(y)); pen = true; } else ctx.lineTo(X(x), Y(y));
+    }
+    ctx.stroke();
+
+    // foco
+    ctx.fillStyle = C.fg;
+    ctx.beginPath(); ctx.arc(X(0), Y(0), 5, 0, Math.PI * 2); ctx.fill();
+    ctx.font = `600 13px ${C.mono}`; ctx.textAlign = "right"; ctx.textBaseline = "top";
+    ctx.fillText("F", X(0) - 7, Y(0) + 5);
+
+    // ponto P
+    const th = thDeg * Math.PI / 180;
+    const den = 1 + e * Math.cos(th);
+    const info = { th: thDeg, den, r: NaN, PF: NaN, PD: NaN };
+    if (Math.abs(den) > 1e-3) {
+      const r = L / den;
+      const px = r * Math.cos(th), py = r * Math.sin(th);
+      info.r = r; info.PF = Math.abs(r); info.PD = Number.isFinite(d) ? Math.abs(d - px) : Infinity;
+      const onScreen = Math.abs(px) < 200 && Math.abs(py) < 200;
+      if (onScreen) {
+        // ângulo θ
+        ctx.strokeStyle = C.fg; ctx.globalAlpha = .5; ctx.lineWidth = 1.2;
+        ctx.beginPath(); ctx.arc(X(0), Y(0), 26, 0, -th, th > 0); ctx.stroke(); ctx.globalAlpha = 1;
+        ctx.fillStyle = C.fg; ctx.font = `600 12px ${C.mono}`; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+        ctx.fillText("θ", X(0) + 38 * Math.cos(th / 2), Y(0) - 38 * Math.sin(th / 2));
+        // r negativo: mostrar a direção de θ
+        if (r < 0) {
+          ctx.strokeStyle = C.point; ctx.globalAlpha = .45; ctx.setLineDash([3, 4]); ctx.lineWidth = 1.5;
+          ctx.beginPath(); ctx.moveTo(X(0), Y(0)); ctx.lineTo(X(3 * Math.cos(th)), Y(3 * Math.sin(th))); ctx.stroke();
+          ctx.setLineDash([]); ctx.globalAlpha = 1;
+        }
+        // PF
+        ctx.strokeStyle = C.point; ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.moveTo(X(0), Y(0)); ctx.lineTo(X(px), Y(py)); ctx.stroke();
+        // PD
+        if (Number.isFinite(d)) {
+          ctx.strokeStyle = C.warm; ctx.lineWidth = 1.5; ctx.setLineDash([4, 4]);
+          ctx.beginPath(); ctx.moveTo(X(px), Y(py)); ctx.lineTo(X(d), Y(py)); ctx.stroke(); ctx.setLineDash([]);
+          ctx.fillStyle = C.warm; ctx.beginPath(); ctx.arc(X(d), Y(py), 3, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.fillStyle = C.point; ctx.beginPath(); ctx.arc(X(px), Y(py), 6, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = C.fg; ctx.font = `600 13px ${C.mono}`; ctx.textAlign = "left"; ctx.textBaseline = "bottom";
+        ctx.fillText("P", X(px) + 8, Y(py) - 4);
+        // rótulo r no meio de FP
+        ctx.fillStyle = C.point; ctx.font = `600 12px ${C.mono}`; ctx.textAlign = "center"; ctx.textBaseline = "bottom";
+        ctx.fillText(`|r| = ${fmt(Math.abs(r))}`, X(px / 2) , Y(py / 2) - 6);
+      }
+    }
+    return info;
+  }
+
+  // ---------- cone ----------
+  const ALPHA = 30 * Math.PI / 180;      // semiabertura do cone desenhado (como na figura)
+  function drawCone(e, C) {
+    const { w, h } = fitCanvas(cone);
+    const ctx = cctx;
+    ctx.clearRect(0, 0, w, h);
+    const ax = w / 2, ay = h / 2;          // vértice
+    const H = h * 0.40;                    // altura de cada folha
+    const R = H * Math.tan(ALPHA);
+    const ry = R * 0.16;
+    // eixo
+    ctx.strokeStyle = C.muted; ctx.globalAlpha = .6; ctx.setLineDash([4, 5]); ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(ax, ay - H - 18); ctx.lineTo(ax, ay + H + 18); ctx.stroke(); ctx.setLineDash([]); ctx.globalAlpha = 1;
+    // folhas
+    ctx.strokeStyle = C.cone; ctx.lineWidth = 1.6;
+    ctx.beginPath();
+    ctx.moveTo(ax - R, ay - H); ctx.lineTo(ax + R, ay + H);
+    ctx.moveTo(ax + R, ay - H); ctx.lineTo(ax - R, ay + H);
+    ctx.stroke();
+    for (const yy of [ay - H, ay + H]) { ctx.beginPath(); ctx.ellipse(ax, yy, R, ry, 0, 0, Math.PI * 2); ctx.stroke(); }
+
+    // ângulo β do plano com o eixo: cos β = e·cos α (limitado a plano vertical)
+    const c = Math.min(1, e * Math.cos(ALPHA));
+    const beta = Math.acos(c);             // 90° = horizontal (círculo), α = parábola, 0 = vertical
+    const tilt = Math.PI / 2 - beta;       // inclinação em relação à horizontal
+    const clamped = e * Math.cos(ALPHA) > 1;
+    // centro do plano: na folha de baixo, levemente deslocado do eixo
+    const k = kind(e);
+    const px = ax + (k === 3 ? R * 0.16 : 0);
+    const py = ay + H * (k === 3 ? 0.18 : 0.55);
+    const len = k === 3 ? H * 1.25 : (k === 2 ? H * 1.25 : R * 2.5);
+    const th = 16;
+    ctx.save();
+    ctx.translate(px, py); ctx.rotate(-tilt);
+    ctx.fillStyle = C.plane; ctx.strokeStyle = C.accent; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.rect(-len / 2, -th / 2, len, th); ctx.fill(); ctx.stroke();
+    ctx.restore();
+
+    ctx.fillStyle = C.fg; ctx.font = `600 14px ${C.body}`; ctx.textAlign = "center"; ctx.textBaseline = "top";
+    ctx.fillText(NAMES[k], ax, ay + H + 26);
+
+    $("coneFormula").innerHTML =
+      `α = 30°  ·  β = ${fmt(beta * 180 / Math.PI, 1)}°  ·  inclinação do plano = ${fmt(tilt * 180 / Math.PI, 1)}°` +
+      (clamped ? `<br>Com α = 30°, o plano já fica vertical em e = ${fmt(1 / Math.cos(ALPHA))}. Valores maiores pedem um cone mais aberto; a curva continua sendo hipérbole.` : "");
+  }
+
+  // ---------- proximidade com os cortes ----------
+  function closeness(e) {
+    // distância de e a cada referência (mapeada para um "parecer com" de 0 a 100%)
+    const dist = [
+      e,                                   // círculo: e = 0
+      e <= 1 ? Math.abs(e - 0.5) : e - 0.5,// elipse: centro do intervalo (0,1)
+      Math.abs(e - 1),                     // parábola: e = 1
+      e >= 1 ? Math.max(0, 1.5 - e) : 1.5 - e // hipérbole: e ≥ 1,5 já é "típica"
+    ];
+    const sc = dist.map((d) => Math.exp(-d / 0.28));
+    const sum = sc.reduce((a, b) => a + b, 0);
+    return sc.map((v) => v / sum);
+  }
+
+  function render() {
+    const e = parseFloat(eIn.value), L = parseFloat(lIn.value), thDeg = parseFloat(thIn.value);
+    const C = css();
+    const k = kind(e);
+    $("eOut").textContent = fmt(e);
+    $("lOut").textContent = fmt(L);
+    $("thOut").textContent = `${thDeg}°`;
+    $("typeName").textContent = NAMES[k];
+    $("typeRule").textContent = RULES[k];
+    document.querySelectorAll(".presets button").forEach((b) => b.setAttribute("aria-pressed", String(Math.abs(parseFloat(b.dataset.e) - e) < 1e-6)));
+
+    const info = drawPlot(e, L, thDeg, C);
+    drawCone(e, C);
+
+    const d = e > EPS ? L / e : Infinity;
+    const th = thDeg * Math.PI / 180;
+    $("eqLive").innerHTML = k === 0
+      ? `e = 0 ⇒ r(θ) = ℓ = <b>${fmt(L)}</b> para todo θ`
+      : `r(${thDeg}°) = <span class="t-e">${fmt(e)}</span>·<span class="t-d">${fmt(d)}</span> / (1 + <span class="t-e">${fmt(e)}</span>·${fmt(Math.cos(th), 3)}) = <span class="t-r">${Number.isNaN(info.r) ? "∞" : fmt(info.r)}</span>`;
+
+    const a = k === 0 ? L : (k === 2 ? Infinity : L / Math.abs(1 - e * e));
+    const b = k === 0 ? L : (k === 2 ? Infinity : L / Math.sqrt(Math.abs(1 - e * e)));
+    const c = k === 0 ? 0 : (k === 2 ? Infinity : a * e);
+    const items = [
+      ["d (foco–diretriz)", fmt(d)], ["ℓ = e·d", fmt(L)], ["vértice r(0°)", fmt(L / (1 + e))],
+      ["a", fmt(a)], ["b", fmt(b)], ["c = a·e", fmt(c)]
+    ];
+    $("stats").innerHTML = items.map(([t, v]) => `<div><dt>${t}</dt><dd>${v}</dd></div>`).join("");
+
+    let chk;
+    if (Number.isNaN(info.r)) chk = `Em θ = ${thDeg}° o denominador 1 + e·cos θ é zero: o ponto foi para o infinito (direção de uma assíntota).`;
+    else if (k === 0) chk = `Círculo: |PF| = <b>${fmt(info.PF)}</b> em qualquer direção. Não há diretriz finita.`;
+    else chk = `Verificação: |PF| = <b>${fmt(info.PF)}</b>, |PD| = <b>${fmt(info.PD)}</b>, razão |PF|/|PD| = <b>${fmt(info.PF / info.PD)}</b> = e.` +
+      (info.r < 0 ? ` Aqui r é negativo, então P cai no ramo oposto à direção de θ.` : "");
+    $("check").innerHTML = chk;
+
+    // figura de referência
+    const sc = closeness(e);
+    let best = 0; sc.forEach((v, i) => { if (v > sc[best]) best = i; });
+    // destaque principal = tipo exato; tracejado = vizinho mais parecido se for forte
+    document.querySelectorAll(".ref .hl").forEach((el) => {
+      const i = +el.dataset.k;
+      el.classList.toggle("on", i === k);
+      el.classList.toggle("near", i !== k && i === best);
+    });
+    let msg;
+    if (k === 0) msg = `e = 0: é exatamente o <strong>círculo</strong>, plano perpendicular ao eixo.`;
+    else if (k === 2) msg = `e = 1: é exatamente a <strong>parábola</strong>, plano paralelo à geratriz.`;
+    else if (k === 1) msg = e < 0.25 ? `É uma <strong>elipse</strong>, mas quase redonda: está bem perto do <strong>círculo</strong>.`
+      : e > 0.85 ? `É uma <strong>elipse</strong> muito alongada: já está perto da <strong>parábola</strong>.`
+      : `É uma <strong>elipse</strong>: o plano está inclinado, mas ainda corta só uma folha do cone.`;
+    else msg = e < 1.15 ? `É uma <strong>hipérbole</strong> de ramos estreitos, ainda perto da <strong>parábola</strong>.`
+      : `É uma <strong>hipérbole</strong>: o plano corta as duas folhas do cone.`;
+    $("verdict").innerHTML = msg;
+    const order = [0, 1, 2, 3];
+    $("meter").innerHTML = order.map((i) =>
+      `<div class="meter-row${i === best ? " top" : ""}"><span>${NAMES[i]}</span><span class="bar"><i style="width:${(sc[i] * 100).toFixed(1)}%"></i></span><span class="pct">${Math.round(sc[i] * 100)}%</span></div>`
+    ).join("");
+  }
+
+  [eIn, lIn, thIn].forEach((el) => el.addEventListener("input", render));
+  document.querySelectorAll(".presets button").forEach((b) => b.addEventListener("click", () => { eIn.value = b.dataset.e; render(); }));
+  window.addEventListener("resize", render);
+  try { window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", render); } catch (_) {}
+  new MutationObserver(render).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(render);
+  render();
+})();
+</script>
