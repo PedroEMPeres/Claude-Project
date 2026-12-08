@@ -291,8 +291,8 @@ def seg_facade(t, d):
 def seg_nave(t, d):
     f = kb(IMG["nave"], t, d, (210, 0, 1240), (430, 480, 800)).convert("RGBA")
     f.alpha_composite(G_BOT)
-    txt(f, "o lugar de descanso de", W / 2, 1600, 44, SERIF_I, CREAM, fade_win(t, 1.6))
-    txt(f, "Galileu Galilei", W / 2, 1690, 96, SERIF, CREAM, fade_win(t, 2.0))
+    txt(f, "o lugar de descanso de", W / 2, 1600, 44, SERIF_I, CREAM, fade_win(t, 0.5))
+    txt(f, "Galileu Galilei", W / 2, 1690, 96, SERIF, CREAM, fade_win(t, 1.2))
     return f
 
 
@@ -314,13 +314,13 @@ def seg_timeline(t, d):
     x0 = 230
     ys = [560, 960, 1460]
     events = [  # tempo de entrada, ano, texto
-        (0.6, "1633", "Condenado pela\nInquisição"),
-        (3.2, "1642", "Morre e é enterrado sem honras,\nnuma salinha ao lado de uma capela"),
-        (10.0, "1737", "Enfim transferido para\neste monumento"),
+        (0.2, "1633", "Condenado pela\nInquisição"),
+        (1.9, "1642", "Morre e é enterrado sem honras,\nnuma salinha ao lado de uma capela"),
+        (6.5, "1737", "Enfim transferido para\neste monumento"),
     ]
     d_ = ImageDraw.Draw(bg)
     # linha que "cresce"
-    grow = ease((t - 0.3) / (d - 4.5))
+    grow = ease((t - 0.2) / 6.3)
     yend = lerp(ys[0], ys[-1], min(1, grow * 1.02))
     d_.line([(x0, ys[0]), (x0, yend)], fill=GOLD + (200,), width=4)
     for i, (te, year, label) in enumerate(events):
@@ -334,7 +334,7 @@ def seg_timeline(t, d):
         ll = text_layer(label, SANS, 38, CREAM)
         put(bg, ll, x0 + 60 + ll.width / 2, ys[i] + 70, a, dy=(1 - a) * 20)
     # "quase um século"
-    a = fade_win(t, 7.2)
+    a = fade_win(t, 8.8)
     if a > 0:
         ym = (ys[1] + ys[2]) / 2 + 40
         ll = text_layer("≈ 95 anos depois…", SERIF_I, 50, CREAM)
@@ -368,8 +368,8 @@ def seg_viviani(t, d):
     # frames 165 -> 420 em câmera lenta
     f = clip_frame(lerp(165, 420, t / d)).convert("RGBA")
     f.alpha_composite(G_BOT)
-    lower_third(f, t, 1.6, 7.0, "Vincenzo Viviani", "último discípulo · pagou o monumento")
-    lower_third(f, t, 8.2, None, "Irmã Maria Celeste", "Virginia, filha de Galileu")
+    lower_third(f, t, 2.4, 8.0, "Vincenzo Viviani", "último discípulo · pagou o monumento")
+    lower_third(f, t, 9.8, None, "Irmã Maria Celeste", "Virginia, filha de Galileu")
     return f
 
 
@@ -377,34 +377,36 @@ INSC_BOX = (545, 968, 700)
 
 
 def seg_inscription(t, d):
-    tc = 6.0  # parte do clipe
+    tc = 2.6  # parte do clipe
     if t < tc + 0.6:
-        f1 = clip_frame(lerp(420, NCLIP - 1, min(t / tc, 1))).convert("RGBA")
+        f1 = clip_frame(lerp(460, NCLIP - 1, min(t / tc, 1))).convert("RGBA")
     if t > tc - 0.4:
         tt = t - (tc - 0.4)
-        f2 = kb(IMG["monument"], tt, d - tc, (440, 600, 900), INSC_BOX).convert("RGBA")
+        f2 = kb(IMG["monument"], tt, 4.5, (440, 600, 900), INSC_BOX).convert("RGBA")
         f2.alpha_composite(G_TOP)
         f2.alpha_composite(G_BOT)
         # destaque da data
-        a = fade_win(tt, 2.0)
+        a = fade_win(tt, 2.2)
         if a > 0:
-            x1, y1 = box_map(INSC_BOX, 918, 1612)
-            x2, y2 = box_map(INSC_BOX, 1095, 1660)
+            sz = ease(tt / 4.5)
+            cur = tuple(lerp((440, 600, 900)[i], INSC_BOX[i], sz) for i in range(3))
+            x1, y1 = box_map(cur, 918, 1606)
+            x2, y2 = box_map(cur, 1095, 1654)
             ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             dd = ImageDraw.Draw(ov)
             dd.rounded_rectangle((x1, y1, x2, y2), 10, outline=GOLD + (int(255 * a),), width=5)
             f2.alpha_composite(ov)
             txt(f2, "OBIIT … = morreu em 1641?", W / 2, 300, 50, SERIF, CREAM, a)
-        a = fade_win(tt, 4.0)
+        a = fade_win(tt, 5.3)
         txt(f2, "Na verdade: 8 de janeiro de 1642", W / 2, 390, 44, SANS, GOLD, a)
-        a = fade_win(tt, 6.0)
+        a = fade_win(tt, 7.9)
         txt(f2, "Em Florença, o ano novo\ncomeçava em 25 de março", W / 2, 1650, 54, SERIF_I, CREAM, a)
         if t >= tc + 0.6:
             return f2
         s = ease((t - (tc - 0.4)) / 1.0)
         return Image.blend(f1, f2, s)
     f1.alpha_composite(G_TOP)
-    txt(f1, "a inscrição…", W / 2, 260, 54, SERIF_I, CREAM, fade_win(t, 1.0, 5.0))
+    txt(f1, "a inscrição…", W / 2, 260, 54, SERIF_I, CREAM, fade_win(t, 0.3, 1.9))
     return f1
 
 
@@ -454,9 +456,9 @@ def seg_jupiter(t, d):
     sc = lerp(0.55, 1.0, ease(t / 2.5))
     draw_jupiter_system(f, days, JCX, JCY, sc, labels_alpha=fade_win(t, 3.0), jr=int(70 * sc))
     txt(f, "As luas de Júpiter", W / 2, 230, 80, SERIF, CREAM, fade_win(t, 0.8))
-    txt(f, "descobertas por Galileu · janeiro de 1610", W / 2, 320, 36, SANS, GOLD, fade_win(t, 1.4))
+    txt(f, "descobertas por Galileu · janeiro de 1610", W / 2, 320, 36, SANS, GOLD, fade_win(t, 4.6))
     # "Como Galileu viu": projeção em linha (como nos desenhos do Sidereus Nuncius)
-    a = fade_win(t, 5.5)
+    a = fade_win(t, 6.0)
     if a > 0:
         yb = 1450
         txt(f, "como Galileu as via pela luneta:", W / 2, yb - 90, 36, SERIF_I, CREAM, a)
@@ -470,7 +472,7 @@ def seg_jupiter(t, d):
                 continue
             dd.text((px - 9, yb - 20), "*", font=font(SERIF, 44), fill=CREAM + (int(255 * a),))
         f.alpha_composite(ov)
-    a = fade_win(t, 9.0)
+    a = fade_win(t, 9.1)
     txt(f, "“Estrelas Mediceias”", W / 2, 1700, 66, SERIF_I, GOLD, a)
     txt(f, "em homenagem aos Médici, de Florença", W / 2, 1785, 34, SANS, CREAM, a)
     return f
@@ -479,7 +481,7 @@ def seg_jupiter(t, d):
 def seg_helio(t, d):
     f = space_bg(t + 20)
     # morph geocêntrico -> heliocêntrico
-    s = ease((t - 4.2) / 2.2)
+    s = ease((t - 3.4) / 2.0)
     cx, cy = W / 2, 980
     yrs = 0.18 * t
     ang_e = 2 * math.pi * yrs + 1.0
@@ -510,16 +512,16 @@ def seg_helio(t, d):
     for m in MOONS:
         x, y, z = moon_pos(m, t * 1.3, jx, jy, 0.2)
         paste_c(f, glow_sprite(3, m[3]), x, y)
-    la = fade_win(t, 0.3, 3.8)
+    la = 0.0
     txt(f, "Antes: tudo girava", W / 2, 250, 62, SERIF, CREAM, la)
     txt(f, "em torno da Terra", W / 2, 330, 62, SERIF, CREAM, la)
-    lb = fade_win(t, 6.0)
+    lb = fade_win(t, 0.8)
     txt(f, "Nem tudo gira em", W / 2, 250, 62, SERIF, CREAM, lb)
     txt(f, "torno da Terra", W / 2, 330, 62, SERIF, CREAM, lb)
     txt(f, "Terra", P["earth"][0], P["earth"][1] + 60, 30, SANS, CREAM, 0.9, rise=False)
     txt(f, "Sol", P["sun"][0], P["sun"][1] + 105, 30, SANS, CREAM, 0.9, rise=False)
     txt(f, "Júpiter", jx, jy + 75, 30, SANS, CREAM, 0.9, rise=False)
-    lc = fade_win(t, 7.5)
+    lc = fade_win(t, 5.3)
     txt(f, "a Terra é que gira em torno do Sol", W / 2, 1620, 44, SERIF_I, GOLD, lc)
     return f
 
@@ -541,17 +543,18 @@ def seg_closing(t, d):
 
 # (nome, função, início, fim) — tempos em segundos, casam com o roteiro
 TIMELINE = [
-    ("facade", seg_facade, 0.0, 3.5),
-    ("nave", seg_nave, 3.5, 8.0),
-    ("clip_wide", seg_clip_wide, 8.0, 13.5),
-    ("timeline", seg_timeline, 13.5, 29.0),
-    ("statues", seg_statues, 29.0, 38.0),
-    ("viviani", seg_viviani, 38.0, 51.0),
-    ("inscription", seg_inscription, 51.0, 65.0),
-    ("cartouche", seg_cartouche, 65.0, 71.5),
-    ("jupiter", seg_jupiter, 71.5, 86.0),
-    ("helio", seg_helio, 86.0, 98.0),
-    ("closing", seg_closing, 98.0, 107.0),
+    # tempos casados com a narração final (Teste_Pedro_eleven_v4.mp3, 90,4 s)
+    ("facade", seg_facade, 0.0, 3.2),
+    ("nave", seg_nave, 3.2, 6.5),
+    ("clip_wide", seg_clip_wide, 6.5, 11.2),
+    ("timeline", seg_timeline, 11.2, 25.0),
+    ("statues", seg_statues, 25.0, 33.0),
+    ("viviani", seg_viviani, 33.0, 45.5),
+    ("inscription", seg_inscription, 45.5, 59.2),
+    ("cartouche", seg_cartouche, 59.2, 64.0),
+    ("jupiter", seg_jupiter, 64.0, 76.9),
+    ("helio", seg_helio, 76.9, 84.4),
+    ("closing", seg_closing, 84.4, 93.0),
 ]
 XF = 0.5   # crossfade padrão
 XF_SPECIAL = {"jupiter": 1.2}  # medalhão -> animação: dissolve mais longo

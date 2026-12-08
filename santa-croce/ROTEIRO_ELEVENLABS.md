@@ -1,6 +1,6 @@
 # Galileu em Santa Croce: roteiro de narração (ElevenLabs)
 
-**Vídeo:** `galileu_santa_croce_sem_audio.mp4`, vertical 1080×1920, **1min47s**, sem áudio.
+**Vídeo final:** `galileu_santa_croce_com_narracao.mp4` (vertical 1080×1920, 1min33s). Também há `galileu_santa_croce_sem_audio.mp4`, a mesma montagem sem som.
 
 ## Como gerar no ElevenLabs
 
@@ -15,18 +15,18 @@
 
 ## Roteiro com tempos
 
-| # | Tempo no vídeo | O que aparece na tela |
+| # | Tempo (versão final, casada com `narracao_elevenlabs.mp3`) | O que aparece na tela |
 |---|---|---|
-| 1 | 0:00 – 0:08 | Fachada → nave da basílica |
-| 2 | 0:08 – 0:13 | Vídeo: o túmulo (plano aberto) |
-| 3 | 0:13 – 0:29 | Animação: linha do tempo 1633 → 1642 → 1737 |
-| 4 | 0:29 – 0:38 | Foto do monumento: busto + Astronomia e Geometria |
-| 5 | 0:38 – 0:51 | Vídeo em câmera lenta: Viviani e Maria Celeste |
-| 6 | 0:51 – 1:05 | Inscrição: o "erro" da data de 1641 |
-| 7 | 1:05 – 1:11 | Zoom no medalhão |
-| 8 | 1:11 – 1:26 | Animação: Júpiter e as 4 luas |
-| 9 | 1:26 – 1:38 | Animação: Terra no centro → Sol no centro |
-| 10 | 1:38 – 1:47 | Encerramento: "Galileu Galilei 1564–1642" |
+| 1 | 0:00 – 0:06 | Fachada → nave da basílica |
+| 2 | 0:06 – 0:11 | Vídeo: o túmulo (plano aberto) |
+| 3 | 0:11 – 0:25 | Animação: linha do tempo 1633 → 1642 → 1737 |
+| 4 | 0:25 – 0:33 | Foto do monumento: busto + Astronomia e Geometria |
+| 5 | 0:33 – 0:45 | Vídeo em câmera lenta: Viviani e Maria Celeste |
+| 6 | 0:45 – 0:59 | Inscrição: o "erro" da data de 1641 |
+| 7 | 0:59 – 1:04 | Zoom no medalhão |
+| 8 | 1:04 – 1:17 | Animação: Júpiter e as 4 luas |
+| 9 | 1:17 – 1:24 | Animação: Terra no centro → Sol no centro |
+| 10 | 1:24 – 1:33 | Encerramento: "Galileu Galilei 1564–1642" |
 
 ---
 
