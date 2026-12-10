@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>C5 · Planetas também comem</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  .stars { position: absolute; inset: 0; background-image:
+    radial-gradient(2px 2px at 10% 20%, #fff8, transparent), radial-gradient(2px 2px at 80% 10%, #fff8, transparent),
+    radial-gradient(3px 3px at 30% 70%, #fff6, transparent), radial-gradient(2px 2px at 60% 45%, #fff8, transparent),
+    radial-gradient(2px 2px at 90% 80%, #fff6, transparent), radial-gradient(3px 3px at 15% 90%, #fff6, transparent),
+    radial-gradient(2px 2px at 45% 15%, #fff8, transparent), radial-gradient(2px 2px at 70% 60%, #fff6, transparent); }
+  .planet { width: 460px; height: 460px; border-radius: 50%; position: relative;
+    background: repeating-linear-gradient(170deg, #f0a35e 0 40px, #d7773e 40px 70px, #f6c087 70px 110px, #c4602f 110px 130px);
+    box-shadow: inset -60px -40px 90px #0009, 0 0 120px #ff9a4a66; }
+  .mouth { position: absolute; left: 50%; top: 58%; width: 190px; height: 120px; margin-left: -95px; background: #2b0d05;
+    border-radius: 0 0 120px 120px; animation: chomp .5s ease-in-out infinite; transform-origin: top; }
+  @keyframes chomp { 0%,100% { transform: scaleY(1) } 50% { transform: scaleY(.15) } }
+  .eye { position: absolute; top: 34%; width: 60px; height: 60px; background: #fff; border-radius: 50%; }
+  .eye::after { content: ''; position: absolute; width: 28px; height: 28px; background: #111; border-radius: 50%; left: 18px; top: 18px; }
+  .rock { position: absolute; font-size: 90px; font-family: 'Noto Color Emoji'; animation: eat 1.6s ease-in infinite; animation-delay: var(--d); }
+  @keyframes eat { 0% { transform: translate(var(--x), -300px) rotate(0); opacity: 0 } 15% { opacity: 1 } 85% { opacity: 1 } 100% { transform: translate(0, 0) rotate(300deg) scale(.3); opacity: 0 } }
+  .grid { display: flex; flex-wrap: wrap; width: 780px; gap: 34px; justify-content: center; }
+  .grid .p { width: 160px; height: 160px; border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #ffd08a, #c4602f 60%, #5a240c); box-shadow: 0 0 40px #ff9a4a55; }
+  .hot { display: flex; align-items: center; gap: 30px; }
+  .star { width: 200px; height: 200px; border-radius: 50%; background: radial-gradient(circle, #fff7c2, #ffd23f 50%, #ff8a00); box-shadow: 0 0 120px #ffb300; }
+  .bars { display: flex; gap: 120px; align-items: flex-end; }
+  .bar { width: 220px; border-radius: 26px 26px 0 0; display: flex; align-items: flex-start; justify-content: center; padding-top: 24px; font: 900 100px 'Inter Display'; color: #0a1729; }
+  .bar.o { height: 520px; background: linear-gradient(#ff6b6b, #c0392b); }
+  .bar.c { height: 150px; background: linear-gradient(#9aa8b8, #4c5a6a); font-size: 80px; }
+  .barlbl { font: 700 44px 'Inter'; margin-top: 20px; }
+  .diary { width: 760px; padding: 50px; border-radius: 30px; background: #f5ead2; color: #3b2a14; text-align: left; box-shadow: 0 30px 80px #0008;
+    font: 600 46px/1.55 'Inter'; transform: rotate(-2deg); }
+  .diary h3 { font: 900 56px 'Inter Display'; margin-bottom: 20px; }
+  .poll { display: flex; gap: 40px; }
+  .poll div { font: 900 70px 'Inter Display'; padding: 30px 70px; border-radius: 30px; background: var(--card); border: 4px solid var(--line); }
+</style>
+</head>
+<body>
+<div id="stage" class="theme-reagentes" data-dur="40">
+  <div class="stars"></div>
+  <div class="handle">@<b>reagentes_educa</b></div>
+  <div id="progress-wrap"><div id="progress"></div></div>
+
+  <!-- 1 -->
+  <section class="scene" id="s1" data-w="5">
+    <div class="planet a-pop">
+      <div class="eye" style="left:120px"></div><div class="eye" style="right:120px"></div>
+      <div class="mouth"></div>
+    </div>
+    <div class="title a-up" style="--d:.2s">Planetas também <span class="acc2">comem</span></div>
+  </section>
+
+  <!-- 2 -->
+  <section class="scene" id="s2" data-w="21">
+    <div class="chip a-pop">🔭 Telescópio James Webb</div>
+    <div class="grid">
+      <div class="p a-pop" style="--d:.3s"></div><div class="p a-pop" style="--d:.45s"></div><div class="p a-pop" style="--d:.6s"></div><div class="p a-pop" style="--d:.75s"></div>
+      <div class="p a-pop" style="--d:.9s"></div><div class="p a-pop" style="--d:1.05s"></div><div class="p a-pop" style="--d:1.2s"></div>
+    </div>
+    <div class="h2 a-up" style="--d:1.5s"><span class="acc">7</span> Júpiteres quentes</div>
+    <div class="hot a-fade" style="--d:2.2s"><div class="star"></div><div class="small" style="text-align:left">gigantes de gás que orbitam<br><b class="acc2">coladinhos</b> na sua estrela</div></div>
+  </section>
+
+  <!-- 3 -->
+  <section class="scene" id="s3" data-w="16">
+    <div class="h2 a-up">Na atmosfera dos 7:</div>
+    <div class="bars">
+      <div class="col"><div class="bar o a-growup" style="--d:.4s">O</div><div class="barlbl">oxigênio <span class="warn">alto</span></div></div>
+      <div class="col"><div class="bar c a-growup" style="--d:.8s">C</div><div class="barlbl">carbono <span class="acc">baixo</span></div></div>
+    </div>
+    <div class="txt a-up" style="--d:1.6s">essa combinação é uma <b class="acc2">pista</b> 🔍</div>
+  </section>
+
+  <!-- 4 -->
+  <section class="scene" id="s4" data-w="25">
+    <div class="h2 a-up" style="margin-bottom:120px">Eles <span class="acc2">engoliram</span> rochas e gelo</div>
+    <div style="position:relative">
+      <div class="planet" style="width:400px;height:400px"><div class="mouth"></div></div>
+      <div class="rock" style="left:150px;top:150px;--d:0s;--x:-300px">☄️</div>
+      <div class="rock" style="left:150px;top:150px;--d:.5s;--x:260px">🪨</div>
+      <div class="rock" style="left:150px;top:150px;--d:1s;--x:-80px">🧊</div>
+      <div class="rock" style="left:150px;top:150px;--d:1.3s;--x:340px">☄️</div>
+    </div>
+    <div class="txt a-up" style="--d:.8s">corpos parecidos com <b class="acc">asteroides</b>…<br>e não só gás</div>
+  </section>
+
+  <!-- 5 -->
+  <section class="scene" id="s5" data-w="19">
+    <div class="diary a-pop">
+      <h3>📖 Diário do planeta</h3>
+      <div class="a-fade" style="--d:.8s">Fase 1: gás 💨</div>
+      <div class="a-fade" style="--d:1.4s">Fase 2: asteroides ☄️☄️</div>
+      <div class="a-fade" style="--d:2s">Fase 3: mais gelo 🧊</div>
+    </div>
+    <div class="txt a-up" style="--d:2.4s">a química da atmosfera conta<br>o que o planeta <b class="acc2">comeu quando era jovem</b></div>
+  </section>
+
+  <!-- 6 -->
+  <section class="scene" id="s6" data-w="10">
+    <div class="emoji a-pop">🔬</div>
+    <div class="h2 a-up" style="--d:.2s">Amostra ainda <span class="acc2">pequena</span></div>
+    <div class="txt a-up" style="--d:.5s">mais observações vão testar a hipótese</div>
+  </section>
+
+  <!-- 7 -->
+  <section class="scene" id="s7" data-w="12">
+    <div class="planet a-pop" style="width:380px;height:380px"></div>
+    <div class="h2 a-up" style="--d:.2s">E Júpiter? Também cresceu assim?</div>
+    <div class="poll a-up" style="--d:.6s"><div>👍 Sim</div><div>👎 Não</div></div>
+    <div class="small a-fade" style="--d:1s">comenta aqui 👇</div>
+  </section>
+
+  <!-- 8 -->
+  <section class="scene sources" id="s8" data-w="9">
+    <div class="h2 a-up">📚 Fontes</div>
+    <div class="card a-up" style="--d:.2s"><ul>
+      <li>BOWIE-ALIGN (Ahrer, Kirk et al.), MNRAS, 2026</li>
+      <li>Around Prague, dez/2026</li>
+      <li>NASA · ESA · CSA: James Webb</li>
+    </ul></div>
+    <div class="small a-fade" style="--d:.6s">links completos na legenda</div>
+    <div class="cta a-pop" style="--d:.9s">Segue o @reagentes_educa</div>
+  </section>
+</div>
+<script src="engine.js"></script>
+</body>
+</html>

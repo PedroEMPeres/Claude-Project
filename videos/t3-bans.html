@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>T3 · O meta depois do ban de 30/11</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="mtg.css">
+<style>
+  .cal { width: 380px; border-radius: 34px; overflow: hidden; background: #fff; color: #1a1026; box-shadow: 0 30px 80px #000a; }
+  .cal .top { background: var(--warn); color: #fff; font: 900 54px 'Inter Display'; padding: 18px; }
+  .cal .day { font: 900 200px/1 'Inter Display'; padding: 18px 0 8px; }
+  .cal .mo { font: 800 46px 'Inter'; padding-bottom: 26px; color: #6b5a80; }
+  .hammer { font-size: 200px; font-family: 'Noto Color Emoji'; animation: bang 1s ease-in-out infinite; transform-origin: 80% 80%; }
+  @keyframes bang { 0%,100% { transform: rotate(20deg) } 40% { transform: rotate(-35deg) } 50% { transform: rotate(-30deg) } }
+  .fmt { font: 900 90px 'Inter Display'; letter-spacing: 4px; color: var(--accent); }
+  .combo { display: flex; align-items: center; gap: 24px; }
+  .op { font: 900 100px 'Inter'; color: var(--accent); }
+  .inf { font: 900 170px 'Inter'; color: var(--accent2); animation: pulse 1.2s ease-in-out infinite; }
+  .grid4 { display: grid; grid-template-columns: repeat(2, 260px); gap: 28px; }
+  .shuffle .mtg { position: absolute; animation: shuf 1.4s ease-in-out infinite; animation-delay: var(--d); }
+  @keyframes shuf { 0%,100% { transform: translateX(0) rotate(var(--r)) } 50% { transform: translateX(var(--x)) rotate(calc(var(--r) * -1)) } }
+</style>
+</head>
+<body>
+<div id="stage" class="theme-saga" data-dur="40">
+  <div class="bgfx global">
+    <i style="left:8%;--d:-2s"></i><i style="left:22%;--d:-9s"></i><i style="left:37%;--d:-5s"></i>
+    <i style="left:55%;--d:-12s"></i><i style="left:71%;--d:-3s"></i><i style="left:88%;--d:-7s"></i>
+  </div>
+  <div class="handle">@<b>sagarelictcg</b></div>
+  <div id="progress-wrap"><div id="progress"></div></div>
+
+  <!-- 1 -->
+  <section class="scene" id="s1" data-w="10">
+    <div class="row">
+      <div class="cal a-pop"><div class="top">BAN</div><div class="day">30</div><div class="mo">NOVEMBRO</div></div>
+      <div class="hammer a-fade" style="--d:.3s">🔨</div>
+    </div>
+    <div class="h2 a-up" style="--d:.6s">mexeu forte com o<br><span class="acc">competitivo</span></div>
+  </section>
+
+  <!-- 2. modern -->
+  <section class="scene" id="s2" data-w="8">
+    <div class="fmt a-up">MODERN</div>
+    <div class="row">
+      <div class="mtg sm a-pop" style="--d:.3s;width:400px"><div class="nm">Basking Broodscale</div><img src="cards/basking-broodscale.jpg" onerror="this.remove()"><div class="x a-pop" style="--d:1s">✕</div></div>
+      <div class="mtg sm a-pop" style="--d:.6s;width:400px"><div class="nm">Malevolent Rumble</div><img src="cards/malevolent-rumble.jpg" onerror="this.remove()"><div class="x a-pop" style="--d:1.4s">✕</div></div>
+    </div>
+  </section>
+
+  <!-- 3. combo -->
+  <section class="scene" id="s3" data-w="22">
+    <div class="h2 a-up">O motivo: o combo</div>
+    <div class="combo">
+      <div class="mtg sm a-left" style="--d:.3s"><div class="nm">Blade of the Bloodchief</div><img src="cards/blade-of-the-bloodchief.jpg" onerror="this.remove()"></div>
+      <div class="op a-pop" style="--d:.8s">+</div>
+      <div class="mtg sm a-right" style="--d:1s"><div class="nm">Basking Broodscale</div><img src="cards/basking-broodscale.jpg" onerror="this.remove()"></div>
+    </div>
+    <div class="inf a-pop" style="--d:1.8s">= ∞</div>
+    <div class="txt a-up" style="--d:2.2s">mana incolor + um Broodscale<br>do tamanho que você quiser,<br>com <b class="acc">duas cartas baratas</b></div>
+  </section>
+
+  <!-- 4. pioneer -->
+  <section class="scene" id="s4" data-w="26">
+    <div class="fmt a-up">PIONEER</div>
+    <div class="grid4">
+      <div class="mtg xs a-pop" style="--d:.3s;width:260px"><div class="nm">Wildgrowth Walker</div><img src="cards/wildgrowth-walker.jpg" onerror="this.remove()"><div class="x a-pop" style="--d:.8s">✕</div></div>
+      <div class="mtg xs a-pop" style="--d:.9s;width:260px"><div class="nm">Badgermole Cub</div><img src="cards/badgermole-cub.jpg" onerror="this.remove()"><div class="x a-pop" style="--d:1.4s">✕</div></div>
+      <div class="mtg xs a-pop" style="--d:1.5s;width:260px"><div class="nm">Academic Dispute</div><img src="cards/academic-dispute.jpg" onerror="this.remove()"><div class="x a-pop" style="--d:2s">✕</div></div>
+      <div class="mtg xs a-pop" style="--d:2.1s;width:260px"><div class="nm">Monstrous Rage</div><img src="cards/monstrous-rage.jpg" onerror="this.remove()"><div class="x a-pop" style="--d:2.6s">✕</div></div>
+    </div>
+    <div class="row a-up" style="--d:3.6s">
+      <div class="mtg xs" style="width:220px"><div class="nm">Amalia Benavides Aguirre</div><img src="cards/amalia-benavides-aguirre.jpg" onerror="this.remove()"><div class="ok">✓</div></div>
+      <div class="txt" style="text-align:left">Amalia<br><b style="color:#4dff9a">liberada</b></div>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="scene" id="s5" data-w="12">
+    <div class="shuffle" style="position:relative;width:600px;height:520px">
+      <div class="mtg sm" style="left:40px;top:40px;--r:-12deg;--x:120px;--d:0s"><div class="nm">?</div></div>
+      <div class="mtg sm" style="left:170px;top:20px;--r:4deg;--x:-90px;--d:-.4s"><div class="nm">?</div></div>
+      <div class="mtg sm" style="left:300px;top:40px;--r:14deg;--x:-140px;--d:-.8s"><div class="nm">?</div></div>
+    </div>
+    <div class="h2 a-up" style="--d:.3s">meta embaralhado:<br>quem achar o deck novo<br><span class="acc">primeiro</span> sai na frente</div>
+  </section>
+
+  <!-- 6 -->
+  <section class="scene" id="s6" data-w="8">
+    <div class="emoji a-pop">🏆</div>
+    <div class="title a-up" style="--d:.2s">Qual deck você vai levar?</div>
+    <div class="small a-fade" style="--d:.6s">comenta aqui 👇</div>
+  </section>
+
+  <!-- 7 -->
+  <section class="scene sources" id="s7" data-w="9">
+    <div class="h2 a-up">📚 Fontes</div>
+    <div class="card a-up" style="--d:.2s"><ul>
+      <li>Wizards: Banned &amp; Restricted, 30/11/2026</li>
+      <li>Draftsim, 30/11/2026</li>
+      <li>Wargamer · MTG Rocks</li>
+    </ul></div>
+    <div class="small a-fade" style="--d:.6s">links completos na legenda</div>
+    <div class="cta a-pop" style="--d:.9s">Segue a @sagarelictcg</div>
+  </section>
+</div>
+<script src="engine.js"></script>
+</body>
+</html>

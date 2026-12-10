@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>T2 · Star Trek derreteu?</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  .space { position: absolute; inset: 0; background-image:
+    radial-gradient(2px 2px at 10% 20%, #fff9, transparent), radial-gradient(2px 2px at 80% 12%, #fff9, transparent),
+    radial-gradient(3px 3px at 30% 72%, #fff7, transparent), radial-gradient(2px 2px at 62% 45%, #fff9, transparent),
+    radial-gradient(2px 2px at 90% 82%, #fff7, transparent), radial-gradient(3px 3px at 15% 92%, #fff7, transparent); }
+  .warp i { position: absolute; left: 50%; top: 50%; width: 4px; height: 140px; background: linear-gradient(transparent, #cfe6ff);
+    transform-origin: 0 0; animation: warp 1.2s linear infinite; animation-delay: var(--d); }
+  @keyframes warp { from { transform: rotate(var(--r)) translateY(80px); opacity: 0 } 30% { opacity: 1 } to { transform: rotate(var(--r)) translateY(1100px); opacity: 0 } }
+  .logo { font: 900 120px/1 'Inter Display'; letter-spacing: 6px; }
+  .logo small { display: block; font: 800 60px 'Inter'; color: var(--accent); letter-spacing: 2px; margin-top: 20px; }
+  .down { font: 900 240px/1 'Inter'; color: var(--warn); animation: dn 1.2s ease-in-out infinite; }
+  @keyframes dn { 0%,100% { transform: translateY(-20px) } 50% { transform: translateY(30px) } }
+  .tag { display: flex; flex-direction: column; gap: 20px; align-items: center; }
+  .price { font: 900 150px/1 'Inter Display'; }
+  .old { color: var(--muted); font-size: 110px; }
+  .box { width: 360px; height: 260px; border-radius: 26px; background: linear-gradient(135deg, #1d2b55, #0b1330); border: 4px solid #6fa8ff;
+    display: grid; place-items: center; font: 900 52px/1.1 'Inter Display'; color: #cfe6ff; box-shadow: 0 0 60px #4f8cff66; }
+  .meter { width: 760px; height: 90px; border-radius: 50px; background: rgba(255,255,255,.1); overflow: hidden; }
+  .meter div { width: 42%; height: 100%; background: linear-gradient(90deg, var(--warn), #ff9a6a); border-radius: 50px; }
+  .split { display: flex; gap: 40px; }
+  .split .card { width: 420px; display: flex; flex-direction: column; gap: 20px; align-items: center; font: 700 46px/1.25 'Inter'; }
+  .vote { display: flex; gap: 36px; }
+  .vote div { font: 900 70px 'Inter Display'; padding: 36px 56px; border-radius: 30px; }
+</style>
+</head>
+<body>
+<div id="stage" class="theme-saga" data-dur="40">
+  <div class="space"></div>
+  <div class="handle">@<b>sagarelictcg</b></div>
+  <div id="progress-wrap"><div id="progress"></div></div>
+
+  <!-- 1 -->
+  <section class="scene" id="s1" data-w="9">
+    <div class="warp">
+      <i style="--r:0deg;--d:0s"></i><i style="--r:40deg;--d:-.3s"></i><i style="--r:80deg;--d:-.6s"></i><i style="--r:120deg;--d:-.9s"></i>
+      <i style="--r:160deg;--d:-.2s"></i><i style="--r:200deg;--d:-.5s"></i><i style="--r:240deg;--d:-.8s"></i><i style="--r:280deg;--d:-.1s"></i><i style="--r:320deg;--d:-.7s"></i>
+    </div>
+    <div class="logo a-pop">STAR TREK<small>× MAGIC</small></div>
+    <div class="down a-fade" style="--d:.8s">↓</div>
+    <div class="h2 a-up" style="--d:1s">o selado <span class="warn">despencou</span></div>
+  </section>
+
+  <!-- 2 -->
+  <section class="scene" id="s2" data-w="24">
+    <div class="box a-pop">PLAY<br>BOOSTER BOX</div>
+    <div class="tag">
+      <div class="small a-fade" style="--d:.4s">pré-venda</div>
+      <div class="price old a-strike a-up" style="--d:.4s;--d2:1.6s">US$ 210</div>
+      <div class="small a-fade" style="--d:2.2s">hoje, a partir de</div>
+      <div class="price acc a-pop" style="--d:2.4s">~US$ 110</div>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="scene" id="s3" data-w="18">
+    <div class="small a-fade">segundo o TCGIndex, no lançamento a coleção valia</div>
+    <div class="big a-pop" style="--d:.3s;color:var(--warn)">42%</div>
+    <div class="meter a-fade" style="--d:.5s"><div class="a-grow" style="--d:.6s"></div></div>
+    <div class="txt a-up" style="--d:1.2s">do preço de pré-venda</div>
+  </section>
+
+  <!-- 4 -->
+  <section class="scene" id="s4" data-w="22">
+    <div class="box a-pop" style="border-color:var(--accent);color:var(--accent);box-shadow:0 0 60px #e8b64c55">COLLECTOR<br>BOOSTER BOX</div>
+    <div class="tag">
+      <div class="small a-fade" style="--d:.4s">preço sugerido</div>
+      <div class="price old a-up" style="--d:.4s">US$ 455</div>
+      <div class="small a-fade" style="--d:1.8s">em grandes lojas</div>
+      <div class="price acc a-pop" style="--d:2s">&lt; US$ 400</div>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="scene" id="s5" data-w="18">
+    <div class="split">
+      <div class="card a-left" style="--d:.2s"><div class="emoji">😄</div>quem joga:<br><b class="acc">pacote mais barato</b></div>
+      <div class="card a-right" style="--d:1.4s"><div class="emoji">😬</div>quem fez pré-venda:<br><b class="warn">doeu</b></div>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section class="scene" id="s6" data-w="12">
+    <div class="title a-up">Comprar ou esperar?</div>
+    <div class="vote a-up" style="--d:.4s"><div style="background:#1f8f4e">🛒 COMPRAR</div><div style="background:#5b3d9a">⏳ ESPERAR</div></div>
+    <div class="small a-fade" style="--d:.9s">comenta aí 👇 · preços mudam rápido, confira antes de comprar</div>
+  </section>
+
+  <!-- 7 -->
+  <section class="scene sources" id="s7" data-w="9">
+    <div class="h2 a-up">📚 Fontes</div>
+    <div class="card a-up" style="--d:.2s"><ul>
+      <li>Draftsim, 24/11/2026</li>
+      <li>TCGIndex: preços na semana de lançamento</li>
+      <li>ICv2: Rolling Initiative</li>
+      <li>Walmart.com · Resell.ing</li>
+    </ul></div>
+    <div class="small a-fade" style="--d:.6s">links completos na legenda</div>
+    <div class="cta a-pop" style="--d:.9s">Segue a @sagarelictcg</div>
+  </section>
+</div>
+<script src="engine.js"></script>
+</body>
+</html>

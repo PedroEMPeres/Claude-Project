@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>C1 · PFAS, os químicos eternos</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  .acr { display: flex; flex-direction: column; gap: 18px; align-items: flex-start; }
+  .acr div { font: 800 84px/1.05 'Inter Display'; }
+  .acr b { color: var(--accent); font-size: 110px; display: inline-block; width: 90px; }
+  .icons .card { width: 420px; display: flex; flex-direction: column; align-items: center; gap: 18px; }
+  .icons .card span { font: 700 40px 'Inter'; }
+  .bond { display: flex; align-items: center; gap: 0; }
+  .atom { width: 220px; height: 220px; border-radius: 50%; display: grid; place-items: center; font: 900 110px 'Inter Display'; }
+  .atom.c { background: radial-gradient(circle at 35% 30%, #6b7c90, #2a3442); color: #fff; }
+  .atom.f { background: radial-gradient(circle at 35% 30%, #b6ff8c, #3fa63a); color: #0b2a0b; }
+  .link { width: 200px; height: 34px; background: var(--accent2); border-radius: 20px; box-shadow: 0 0 40px var(--accent2); }
+  .seal { font: 900 64px 'Inter Display'; padding: 22px 44px; border: 6px solid var(--warn); color: var(--warn); border-radius: 18px; transform: rotate(-6deg); }
+  .chain { display: flex; gap: 10px; align-items: flex-end; justify-content: center; }
+  .step { display: flex; flex-direction: column; align-items: center; gap: 16px; width: 180px; }
+  .step .emoji { font-size: 120px; position: relative; }
+  .step span { font: 700 38px 'Inter'; }
+  .dots { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; width: 150px; min-height: 60px; }
+  .dots i { width: 22px; height: 22px; border-radius: 50%; background: var(--warn); }
+  .arrow { font: 900 56px 'Inter'; color: var(--muted); padding-bottom: 110px; }
+  .health { display: flex; flex-direction: column; gap: 30px; width: 100%; }
+  .health .card { display: flex; align-items: center; gap: 30px; text-align: left; font: 700 54px 'Inter'; }
+  /* reator */
+  .reactor { position: relative; width: 900px; height: 780px; }
+  .membrane { position: absolute; left: 60px; right: 60px; top: 330px; height: 80px; border-radius: 40px;
+    background: linear-gradient(90deg, #3d4b5c, #8aa0b6, #3d4b5c); }
+  .pd { position: absolute; top: 345px; width: 50px; height: 50px; border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #fff, #c9ced6 40%, #7d8592); box-shadow: 0 0 30px #fff8; }
+  .lbl { position: absolute; font: 800 44px 'Inter'; }
+  .h2m { position: absolute; font: 800 56px 'Inter'; color: #9fd6ff; animation: h2up 2.2s ease-in infinite; animation-delay: var(--d); }
+  @keyframes h2up { 0% { transform: translateY(300px); opacity: 0 } 20% { opacity: 1 } 70% { transform: translateY(0); opacity: 1 } 100% { transform: translateY(-20px); opacity: 0 } }
+  .hdot { position: absolute; font: 900 54px 'Inter'; color: #fff; text-shadow: 0 0 20px #9fd6ff; animation: hsplit 2.2s ease-out infinite; animation-delay: var(--d); }
+  @keyframes hsplit { 0%,65% { opacity: 0; transform: translate(0,0) } 75% { opacity: 1 } 100% { opacity: 0; transform: translate(var(--x), -220px) } }
+  .mol { position: absolute; top: 40px; left: 0; right: 0; display: flex; justify-content: center; gap: 6px; }
+  .mol .cc { width: 100px; height: 100px; border-radius: 50%; background: #4a5868; display: grid; place-items: center; font: 900 36px 'Inter'; color: #fff; }
+  .mol .ff { width: 76px; height: 76px; border-radius: 50%; background: #5fc45a; display: grid; place-items: center; font: 900 30px 'Inter'; color: #0b2a0b;
+    animation: fly 1s ease-in both; animation-delay: var(--d); }
+  @keyframes fly { 0% { transform: none; opacity: 1 } 100% { transform: translate(var(--x), -260px) rotate(200deg); opacity: 0 } }
+  .gauge { width: 820px; height: 70px; border-radius: 40px; background: rgba(255,255,255,.1); overflow: hidden; }
+  .gauge div { height: 100%; width: 92%; background: linear-gradient(90deg, var(--accent), #8affea); border-radius: 40px; }
+</style>
+</head>
+<body>
+<div id="stage" class="theme-reagentes" data-dur="55">
+  <div class="bgfx global">
+    <i style="left:8%;--d:-2s"></i><i style="left:22%;--d:-9s"></i><i style="left:37%;--d:-5s"></i>
+    <i style="left:55%;--d:-12s"></i><i style="left:71%;--d:-3s"></i><i style="left:88%;--d:-7s"></i>
+  </div>
+  <div class="handle">@<b>reagentes_educa</b></div>
+  <div id="progress-wrap"><div id="progress"></div></div>
+
+  <!-- 1. pergunta -->
+  <section class="scene" id="s1" data-w="6">
+    <div class="emoji a-pop">🧪</div>
+    <div class="title a-up" style="--d:.2s">Você sabe o que são <span class="acc">PFAS</span>?</div>
+  </section>
+
+  <!-- 2. sigla -->
+  <section class="scene" id="s2" data-w="13">
+    <div class="small a-fade">A sigla (em inglês)</div>
+    <div class="acr">
+      <div class="a-left" style="--d:.2s"><b>P</b>er- e poli-</div>
+      <div class="a-left" style="--d:.6s"><b>F</b>luoro-</div>
+      <div class="a-left" style="--d:1s"><b>A</b>lquiladas</div>
+      <div class="a-left" style="--d:1.4s"><b>S</b>ubstâncias</div>
+    </div>
+    <div class="txt a-up" style="--d:2s">milhares de compostos <span class="acc">criados pela indústria</span></div>
+  </section>
+
+  <!-- 3. onde estão -->
+  <section class="scene icons" id="s3" data-w="17">
+    <div class="h2 a-up">Onde estão?</div>
+    <div class="row">
+      <div class="card a-pop" style="--d:.3s"><div class="emoji">🍳</div><span>antiaderentes</span></div>
+      <div class="card a-pop" style="--d:.8s"><div class="emoji">🧥</div><span>roupas impermeáveis</span></div>
+      <div class="card a-pop" style="--d:1.3s"><div class="emoji">🍔</div><span>embalagens</span></div>
+      <div class="card a-pop" style="--d:1.8s"><div class="emoji">🧯</div><span>espuma anti-incêndio</span></div>
+    </div>
+  </section>
+
+  <!-- 4. eternos -->
+  <section class="scene" id="s4" data-w="28">
+    <div class="seal a-pop">QUÍMICOS ETERNOS ♾️</div>
+    <div class="bond a-up" style="--d:.8s">
+      <div class="atom c">C</div><div class="link a-pulse"></div><div class="atom f">F</div>
+    </div>
+    <div class="txt a-up" style="--d:1.6s">a ligação <b class="acc2">carbono–flúor</b> é uma das<br>mais fortes da química orgânica</div>
+    <div class="small a-fade" style="--d:3.2s">→ a natureza quase não consegue quebrá-la</div>
+  </section>
+
+  <!-- 5. impacto ambiental -->
+  <section class="scene" id="s5" data-w="24">
+    <div class="h2 a-up">Eles se <span class="warn">acumulam</span></div>
+    <div class="chain">
+      <div class="step a-up" style="--d:.4s"><div class="emoji">💧</div><span>água</span><div class="dots"><i></i><i></i></div></div>
+      <div class="arrow a-fade" style="--d:.9s">→</div>
+      <div class="step a-up" style="--d:1.1s"><div class="emoji">🌱</div><span>solo</span><div class="dots"><i></i><i></i><i></i></div></div>
+      <div class="arrow a-fade" style="--d:1.6s">→</div>
+      <div class="step a-up" style="--d:1.8s"><div class="emoji">🐟</div><span>animais</span><div class="dots"><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div class="arrow a-fade" style="--d:2.3s">→</div>
+      <div class="step a-up" style="--d:2.5s"><div class="emoji">🧍</div><span>nós</span><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    </div>
+    <div class="txt a-up" style="--d:3.4s">já aparecem no <b class="warn">sangue da maioria<br>das pessoas analisadas</b></div>
+  </section>
+
+  <!-- 6. saúde -->
+  <section class="scene" id="s6" data-w="13">
+    <div class="emoji a-pop">⚠️</div>
+    <div class="h2 a-up" style="--d:.2s">Alguns PFAS estão ligados a:</div>
+    <div class="health">
+      <div class="card a-left" style="--d:.6s"><span class="emoji" style="font-size:80px">🧬</span>certos tipos de câncer</div>
+      <div class="card a-left" style="--d:1.1s"><span class="emoji" style="font-size:80px">⚖️</span>alterações hormonais</div>
+    </div>
+  </section>
+
+  <!-- 7. solução -->
+  <section class="scene" id="s7" data-w="35">
+    <div class="chip a-pop">📄 publicado na <b class="acc">PNAS</b></div>
+    <div class="txt a-up" style="--d:.3s">membrana com <b class="acc2">nanopartículas de paládio (Pd)</b> + hidrogênio</div>
+    <div class="reactor a-fade" style="--d:.4s">
+      <div class="mol">
+        <div class="ff" style="--d:5.2s;--x:-160px">F</div><div class="cc">C</div><div class="ff" style="--d:5.6s;--x:-40px">F</div>
+        <div class="cc">C</div><div class="ff" style="--d:6s;--x:60px">F</div><div class="cc">C</div><div class="ff" style="--d:6.4s;--x:180px">F</div>
+      </div>
+      <div class="membrane"></div>
+      <div class="pd" style="left:130px"></div><div class="pd" style="left:290px"></div><div class="pd" style="left:450px"></div>
+      <div class="pd" style="left:610px"></div><div class="pd" style="left:740px"></div>
+      <div class="h2m" style="left:200px;top:420px;--d:1.5s">H₂</div>
+      <div class="h2m" style="left:620px;top:420px;--d:2.4s">H₂</div>
+      <div class="hdot" style="left:220px;top:250px;--d:1.5s;--x:-30px">H•</div>
+      <div class="hdot" style="left:640px;top:250px;--d:2.4s;--x:40px">H•</div>
+    </div>
+    <div class="txt a-up" style="--d:3.6s">H₂ → <b class="acc">2 H•</b> reativos, que arrancam o <b style="color:#7fe07a">flúor</b></div>
+  </section>
+
+  <!-- 8. resultado -->
+  <section class="scene" id="s8" data-w="18">
+    <div class="small a-fade">removido da água</div>
+    <div class="big a-pop" style="--d:.2s">+90%</div>
+    <div class="gauge a-fade" style="--d:.4s"><div class="a-grow" style="--d:.5s"></div></div>
+    <div class="txt a-up" style="--d:1.2s">de <b class="acc">cada um</b> dos 6 PFAS testados</div>
+  </section>
+
+  <!-- 9. fecho -->
+  <section class="scene" id="s9" data-w="17">
+    <div class="small a-fade">ainda é caro (paládio ≈ US$ 50 mil/kg)… mas</div>
+    <div class="title a-up" style="--d:.4s">é a <span class="acc">química</span> resolvendo um problema que a <span class="acc2">própria química</span> criou</div>
+  </section>
+
+  <!-- 10. fontes -->
+  <section class="scene sources" id="s10" data-w="9">
+    <div class="h2 a-up">📚 Fontes</div>
+    <div class="card a-up" style="--d:.2s"><ul>
+      <li>ASU News, 19/10/2026</li>
+      <li>Estudo na revista PNAS (ASU · Rice · Tongji)</li>
+      <li>EPA (EUA): riscos dos PFAS</li>
+      <li>IARC/OMS, 2023</li>
+    </ul></div>
+    <div class="small a-fade" style="--d:.6s">links completos na legenda</div>
+    <div class="cta a-pop" style="--d:.9s">Segue o @reagentes_educa</div>
+  </section>
+</div>
+<script src="engine.js"></script>
+</body>
+</html>

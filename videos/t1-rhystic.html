@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>T1 · Bane ou não bane? Rhystic Study</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="mtg.css">
+<style>
+  .cal { width: 420px; border-radius: 34px; overflow: hidden; background: #fff; color: #1a1026; box-shadow: 0 30px 80px #000a; }
+  .cal .top { background: var(--warn); color: #fff; font: 900 60px 'Inter Display'; padding: 20px; }
+  .cal .day { font: 900 220px/1 'Inter Display'; padding: 20px 0 10px; }
+  .cal .mo { font: 800 50px 'Inter'; padding-bottom: 30px; color: #6b5a80; }
+  .hammer { font-size: 200px; font-family: 'Noto Color Emoji'; animation: bang 1s ease-in-out infinite; transform-origin: 80% 80%; }
+  @keyframes bang { 0%,100% { transform: rotate(20deg) } 40% { transform: rotate(-35deg) } 50% { transform: rotate(-30deg) } }
+  .chips { display: flex; flex-wrap: wrap; gap: 26px; justify-content: center; max-width: 900px; }
+  .quote { font: 700 56px/1.25 'Inter'; text-align: left; border-left: 12px solid var(--accent); padding: 20px 0 20px 40px; }
+  .quote.b { border-color: var(--accent2); }
+  .who { font: 600 38px 'Inter'; color: var(--muted); margin-top: 10px; }
+  .scale { font-size: 220px; font-family: 'Noto Color Emoji'; animation: tilt 2.4s ease-in-out infinite; }
+  @keyframes tilt { 0%,100% { transform: rotate(-10deg) } 50% { transform: rotate(10deg) } }
+  .vote { display: flex; gap: 36px; }
+  .vote div { font: 900 70px 'Inter Display'; padding: 36px 56px; border-radius: 30px; }
+  .vote .y { background: #1f8f4e; } .vote .n { background: #a3253e; }
+</style>
+</head>
+<body>
+<div id="stage" class="theme-saga" data-dur="45">
+  <div class="bgfx global">
+    <i style="left:8%;--d:-2s"></i><i style="left:22%;--d:-9s"></i><i style="left:37%;--d:-5s"></i>
+    <i style="left:55%;--d:-12s"></i><i style="left:71%;--d:-3s"></i><i style="left:88%;--d:-7s"></i>
+  </div>
+  <div class="handle">@<b>sagarelictcg</b></div>
+  <div id="progress-wrap"><div id="progress"></div></div>
+
+  <!-- 1. data -->
+  <section class="scene" id="s1" data-w="14">
+    <div class="row">
+      <div class="cal a-pop"><div class="top">SEGUNDA</div><div class="day">14</div><div class="mo">DEZEMBRO</div></div>
+      <div class="hammer a-fade" style="--d:.4s">🔨</div>
+    </div>
+    <div class="title a-up" style="--d:.6s">Update de <span class="acc">Commander</span></div>
+    <div class="small a-fade" style="--d:1s">dedicado só ao formato</div>
+  </section>
+
+  <!-- 2. o que pode vir -->
+  <section class="scene" id="s2" data-w="16">
+    <div class="h2 a-up">Pode vir mais que<br>ban e unban:</div>
+    <div class="chips">
+      <div class="chip a-pop" style="--d:.5s">🔨 Bans</div>
+      <div class="chip a-pop" style="--d:.8s">🔓 Unbans</div>
+      <div class="chip a-pop" style="--d:1.2s">📊 Brackets</div>
+      <div class="chip a-pop" style="--d:1.6s">⚡ Game Changers</div>
+    </div>
+  </section>
+
+  <!-- 3. a carta -->
+  <section class="scene" id="s3" data-w="8">
+    <div class="small a-fade">a carta no centro da discussão</div>
+    <div class="mtg glow a-pop" style="--d:.2s;width:560px"><div class="nm">Rhystic Study</div><img src="cards/rhystic-study.jpg" onerror="this.remove()"></div>
+  </section>
+
+  <!-- 4. Verhey -->
+  <section class="scene" id="s4" data-w="22">
+    <div class="col" style="align-items:flex-start; width:100%">
+      <div class="quote a-left" style="--d:.2s">“força <span class="acc">dominante</span> no Commander de alto nível”</div>
+      <div class="quote b a-left" style="--d:1.8s">…mas um ban atingiria um monte de <span class="acc2">decks casuais</span></div>
+      <div class="who a-fade" style="--d:2.6s">— Gavin Verhey, designer da Wizards</div>
+    </div>
+  </section>
+
+  <!-- 5. mais unbans -->
+  <section class="scene" id="s5" data-w="13">
+    <div class="scale a-pop">⚖️</div>
+    <div class="h2 a-up" style="--d:.3s">E se vierem <span class="acc">mais unbans</span><br>do que bans?</div>
+  </section>
+
+  <!-- 6. votação -->
+  <section class="scene" id="s6" data-w="24">
+    <div class="mtg sm a-pop"><div class="nm">Rhystic Study</div><img src="cards/rhystic-study.jpg" onerror="this.remove()"></div>
+    <div class="title a-up" style="--d:.2s">Bane ou não bane?</div>
+    <div class="vote a-up" style="--d:.5s"><div class="y">✅ BANE</div><div class="n">❌ NÃO BANE</div></div>
+    <div class="txt a-fade" style="--d:1.2s">vota nos stories 👆<br><b class="acc">parte 2 na segunda</b>, com o preço na LigaMagic</div>
+  </section>
+
+  <!-- 7. fontes -->
+  <section class="scene sources" id="s7" data-w="9">
+    <div class="h2 a-up">📚 Fontes</div>
+    <div class="card a-up" style="--d:.2s"><ul>
+      <li>MTG Insider: update de 14/12</li>
+      <li>Draftsim, 22/11/2026</li>
+      <li>TheGamer</li>
+      <li>Wizards of the Coast</li>
+    </ul></div>
+    <div class="small a-fade" style="--d:.6s">links completos na legenda</div>
+    <div class="cta a-pop" style="--d:.9s">Segue a @sagarelictcg</div>
+  </section>
+</div>
+<script src="engine.js"></script>
+</body>
+</html>

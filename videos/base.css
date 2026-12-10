@@ -1,0 +1,108 @@
+/* Base comum dos vídeos 1080x1920 */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; background: #000; overflow: hidden; }
+body { font-family: 'Inter', 'Noto Color Emoji', sans-serif; display: flex; align-items: center; justify-content: center; }
+
+#stage {
+  width: 1080px; height: 1920px; position: relative; overflow: hidden;
+  background: var(--bg); color: var(--fg);
+  transform-origin: center center;
+}
+/* na prévia, encaixa no viewport; no render o viewport já é 1080x1920 */
+@media (max-width: 1079px), (max-height: 1919px) {
+  #stage { transform: scale(min(calc(100vw / 1080px), calc(100vh / 1920px))); }
+}
+
+/* ===== temas ===== */
+.theme-reagentes {
+  --bg: radial-gradient(120% 80% at 50% 0%, #12345a 0%, #0a1729 55%, #060d18 100%);
+  --fg: #eaf6ff; --accent: #2de2c4; --accent2: #ffd23f; --warn: #ff5d6c; --muted: #8fb0cc;
+  --card: rgba(255,255,255,.06); --line: rgba(45,226,196,.35);
+}
+.theme-saga {
+  --bg: radial-gradient(120% 80% at 50% 0%, #3a1d5e 0%, #160b26 55%, #0b0614 100%);
+  --fg: #fbf3ff; --accent: #e8b64c; --accent2: #9a6bff; --warn: #ff4d6a; --muted: #b9a6cf;
+  --card: rgba(255,255,255,.06); --line: rgba(232,182,76,.4);
+}
+
+/* ===== moldura fixa ===== */
+.handle {
+  position: absolute; top: 70px; left: 0; right: 0; text-align: center;
+  font: 600 34px 'Inter'; letter-spacing: 2px; color: var(--muted); z-index: 5;
+}
+.handle b { color: var(--accent); }
+#progress-wrap { position: absolute; left: 80px; right: 80px; top: 130px; height: 6px; border-radius: 6px; background: rgba(255,255,255,.12); z-index: 5; }
+#progress { height: 100%; border-radius: 6px; background: var(--accent); transform-origin: left; transform: scaleX(0); }
+
+/* fundo animado: partículas */
+.bgfx { position: absolute; inset: 0; pointer-events: none; }
+.bgfx i {
+  position: absolute; width: 10px; height: 10px; border-radius: 50%;
+  background: var(--accent); opacity: .18;
+  animation: drift 14s linear infinite; animation-delay: var(--d);
+}
+@keyframes drift { from { transform: translateY(2000px) } to { transform: translateY(-120px) } }
+
+/* ===== cenas ===== */
+.scene {
+  position: absolute; inset: 0; padding: 220px 80px 260px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 48px;
+  text-align: center; visibility: hidden;
+}
+.title { font: 900 110px/1.02 'Inter Display', 'Inter'; letter-spacing: -2px; }
+.h2 { font: 800 76px/1.08 'Inter Display', 'Inter'; letter-spacing: -1px; }
+.big { font: 900 220px/1 'Inter Display', 'Inter'; letter-spacing: -6px; color: var(--accent); }
+.txt { font: 500 50px/1.3 'Inter'; color: var(--fg); }
+.small { font: 500 38px/1.35 'Inter'; color: var(--muted); }
+.mono { font-family: 'JetBrains Mono', monospace; }
+.acc { color: var(--accent); }
+.acc2 { color: var(--accent2); }
+.warn { color: var(--warn); }
+.emoji { font-size: 150px; line-height: 1; font-family: 'Noto Color Emoji'; }
+
+.chip {
+  display: inline-block; padding: 22px 38px; border-radius: 999px;
+  background: var(--card); border: 3px solid var(--line); font: 700 48px 'Inter';
+}
+.card {
+  background: var(--card); border: 3px solid var(--line); border-radius: 36px; padding: 44px 48px;
+}
+.row { display: flex; gap: 32px; align-items: center; justify-content: center; flex-wrap: wrap; }
+.col { display: flex; flex-direction: column; gap: 28px; align-items: center; }
+
+/* card de fontes */
+.sources .card { text-align: left; width: 100%; }
+.sources li { list-style: none; font: 500 42px/1.45 'Inter'; color: var(--fg); padding-left: 44px; position: relative; }
+.sources li::before { content: '▸'; position: absolute; left: 0; color: var(--accent); }
+.cta { font: 800 56px 'Inter'; padding: 30px 56px; border-radius: 999px; background: var(--accent); color: #0b0b14; }
+
+/* ===== animações utilitárias (atraso via --d) ===== */
+.a-up    { animation: up .7s cubic-bezier(.2,.9,.2,1) both; animation-delay: var(--d, 0s); }
+.a-pop   { animation: pop .6s cubic-bezier(.3,1.6,.4,1) both; animation-delay: var(--d, 0s); }
+.a-fade  { animation: fade .6s ease both; animation-delay: var(--d, 0s); }
+.a-left  { animation: left .7s cubic-bezier(.2,.9,.2,1) both; animation-delay: var(--d, 0s); }
+.a-right { animation: right .7s cubic-bezier(.2,.9,.2,1) both; animation-delay: var(--d, 0s); }
+.a-drop  { animation: drop .8s cubic-bezier(.5,0,.6,1.4) both; animation-delay: var(--d, 0s); }
+.a-float { animation: float 3s ease-in-out infinite; animation-delay: var(--d, 0s); }
+.a-pulse { animation: pulse 1.2s ease-in-out infinite; animation-delay: var(--d, 0s); }
+.a-spin  { animation: spin 12s linear infinite; }
+.a-shake { animation: shake .5s ease-in-out both; animation-delay: var(--d, 0s); }
+.a-grow  { animation: grow 1s cubic-bezier(.2,.9,.2,1) both; animation-delay: var(--d, 0s); transform-origin: left; }
+.a-growup{ animation: growup 1s cubic-bezier(.2,.9,.2,1) both; animation-delay: var(--d, 0s); transform-origin: bottom; }
+.a-strike{ position: relative; }
+.a-strike::after { content:''; position:absolute; left:-4%; right:-4%; top:50%; height:10px; background: var(--warn); border-radius:6px;
+  transform-origin:left; animation: strike .4s ease both; animation-delay: var(--d2, var(--d, 0s)); }
+@keyframes strike { from { transform: rotate(-8deg) scaleX(0) } to { transform: rotate(-8deg) scaleX(1) } }
+
+@keyframes up    { from { opacity: 0; transform: translateY(80px) } to { opacity: 1; transform: none } }
+@keyframes pop   { from { opacity: 0; transform: scale(.4) } to { opacity: 1; transform: none } }
+@keyframes fade  { from { opacity: 0 } to { opacity: 1 } }
+@keyframes left  { from { opacity: 0; transform: translateX(-140px) } to { opacity: 1; transform: none } }
+@keyframes right { from { opacity: 0; transform: translateX(140px) } to { opacity: 1; transform: none } }
+@keyframes drop  { from { opacity: 0; transform: translateY(-500px) } to { opacity: 1; transform: none } }
+@keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-22px) } }
+@keyframes pulse { 0%,100% { transform: scale(1) } 50% { transform: scale(1.08) } }
+@keyframes spin  { to { transform: rotate(360deg) } }
+@keyframes shake { 0%,100% { transform: none } 20% { transform: translateX(-18px) rotate(-3deg) } 60% { transform: translateX(18px) rotate(3deg) } }
+@keyframes grow  { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+@keyframes growup{ from { transform: scaleY(0) } to { transform: scaleY(1) } }
