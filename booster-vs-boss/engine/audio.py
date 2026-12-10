@@ -51,6 +51,7 @@ def heal():
         s = int(i * 0.08 * SR)
         tt = _t(d - i * 0.08)
         tone = np.sin(2 * np.pi * f * tt) * _env(len(tt), r=0.18) * 0.35
+        tone = tone[: len(out) - s]
         out[s:s + len(tone)] += tone
     return out
 

@@ -1,34 +1,237 @@
 {
-  "boss": { "nome": "O Devorador de Boosters", "vida": 25 },
-  "booster": { "colecao": "Star Trek", "tipo": "Play Booster", "preco": 35.00 },
+  "boss": {
+    "nome": "O Devorador de Boosters",
+    "vida": 35
+  },
+  "booster": {
+    "colecao": "Star Trek",
+    "tipo": "Play Booster",
+    "preco": 40.0
+  },
   "video": "abertura.mp4",
-  "nota_precos": "PROVISÓRIOS (Scryfall em USD x 5,5). Trocar pelo menor preço da LigaMagic e confirmar o preço do booster.",
+  "nota_precos": "PROVISÓRIOS (Scryfall em USD x 5,5). Trocar pelo menor preço da LigaMagic.",
   "volume_gravacao": 0.8,
   "volume_musica": 0.22,
   "cortes": [
-    { "de": 0.0,  "ate": 2.0,  "vel": 1.0 },
-    { "de": 2.0,  "ate": 8.6,  "vel": 1.65 },
-    { "de": 8.6,  "ate": 39.0, "vel": 1.4 },
-    { "de": 39.0, "ate": 43.2, "vel": 1.0 },
-    { "de": 43.2, "ate": 46.8, "vel": 1.5 },
-    { "de": 49.0, "ate": 52.0, "vel": 1.5 },
-    { "de": 55.0, "ate": 56.4, "vel": 1.2 }
+    {
+      "de": 0.0,
+      "ate": 2.0,
+      "vel": 1.0,
+      "obs": "gancho"
+    },
+    {
+      "de": 2.0,
+      "ate": 8.6,
+      "vel": 1.65,
+      "obs": "rasgando o pacote + regras"
+    },
+    {
+      "de": 8.6,
+      "ate": 11.0,
+      "vel": 1.6,
+      "obs": "Silicate Surveyor"
+    },
+    {
+      "de": 13.1,
+      "ate": 15.1,
+      "vel": 1.33,
+      "obs": "Obsidian Order Operative"
+    },
+    {
+      "de": 15.1,
+      "ate": 17.3,
+      "vel": 1.47,
+      "obs": "Suurok-Class Science Vessel"
+    },
+    {
+      "de": 18.45,
+      "ate": 20.45,
+      "vel": 1.33,
+      "obs": "Command Decision"
+    },
+    {
+      "de": 20.45,
+      "ate": 22.95,
+      "vel": 1.67,
+      "obs": "Astute Terraformer"
+    },
+    {
+      "de": 23.2,
+      "ate": 25.2,
+      "vel": 1.33,
+      "obs": "Reckless Impulse"
+    },
+    {
+      "de": 25.2,
+      "ate": 27.7,
+      "vel": 1.67,
+      "obs": "Dathon and Picard"
+    },
+    {
+      "de": 28.2,
+      "ate": 30.2,
+      "vel": 1.33,
+      "obs": "Cleveland Booker"
+    },
+    {
+      "de": 30.2,
+      "ate": 32.7,
+      "vel": 1.67,
+      "obs": "Vulcan Mind-Meld"
+    },
+    {
+      "de": 33.95,
+      "ate": 36.45,
+      "vel": 1.67,
+      "obs": "Test of Conviction"
+    },
+    {
+      "de": 38.95,
+      "ate": 41.45,
+      "vel": 1.67,
+      "obs": "Collective Drone"
+    },
+    {
+      "de": 48.95,
+      "ate": 51.45,
+      "vel": 1.25,
+      "obs": "Locutus foil"
+    },
+    {
+      "de": 54.95,
+      "ate": 56.4,
+      "vel": 0.6,
+      "obs": "Island (suspense)"
+    },
+    {
+      "de": 42.9,
+      "ate": 43.5,
+      "vel": 0.5,
+      "obs": "revelação lenta da rara"
+    },
+    {
+      "de": 43.5,
+      "ate": 46.5,
+      "vel": 1.0,
+      "obs": "Pah-Wraith"
+    }
   ],
   "cartas": [
-    { "t": 9.0,   "nome": "Silicate Surveyor",             "tipo": "criatura",   "poder": 4, "raridade": "comum",   "preco": 0.50 },
-    { "t": 13.4,  "nome": "Obsidian Order Operative",      "tipo": "criatura",   "poder": 2, "raridade": "comum",   "preco": 0.65 },
-    { "t": 15.4,  "nome": "Suurok-Class Science Vessel",   "tipo": "artefato",               "raridade": "comum",   "preco": 0.95 },
-    { "t": 18.75, "nome": "Command Decision",              "tipo": "sorcery",    "custo_mana": "1W", "raridade": "comum", "preco": 0.90 },
-    { "t": 20.75, "nome": "Astute Terraformer",            "tipo": "criatura",   "poder": 2, "raridade": "comum",   "preco": 0.40 },
-    { "t": 23.5,  "nome": "Reckless Impulse",              "tipo": "sorcery",    "custo_mana": "1R", "raridade": "comum", "preco": 1.25 },
-    { "t": 25.5,  "nome": "Dathon and Picard at El-Adrel", "tipo": "instant",    "custo_mana": "2G", "raridade": "comum", "preco": 0.65 },
-    { "t": 28.5,  "nome": "Cleveland Booker, Empath",      "tipo": "criatura",   "poder": 2, "raridade": "incomum", "preco": 1.05 },
-    { "t": 30.5,  "nome": "Vulcan Mind-Meld",              "tipo": "sorcery",    "custo_mana": "U",  "raridade": "incomum", "preco": 1.00 },
-    { "t": 34.25, "nome": "Test of Conviction",            "tipo": "sorcery",    "custo_mana": "1W", "raridade": "incomum", "preco": 1.40 },
-    { "t": 39.25, "nome": "Collective Drone",              "tipo": "criatura",   "poder": "*", "raridade": "incomum", "preco": 1.45 },
-    { "t": 43.5,  "nome": "Pah-Wraith",                    "tipo": "criatura",   "poder": 4, "raridade": "rara",    "preco": 1.40 },
-    { "t": 49.25, "nome": "Locutus, the One Who Speaks",   "tipo": "criatura",   "poder": 1, "raridade": "incomum", "preco": 1.70, "surpresa": true },
-    { "t": 55.25, "nome": "Island",                        "tipo": "land",                   "raridade": "comum",   "preco": 0.10 },
-    { "t": 57.0,  "nome": "Officer",                       "tipo": "token" }
+    {
+      "t": 9.0,
+      "nome": "Silicate Surveyor",
+      "tipo": "criatura",
+      "poder": 4,
+      "raridade": "comum",
+      "preco": 0.5
+    },
+    {
+      "t": 13.4,
+      "nome": "Obsidian Order Operative",
+      "tipo": "criatura",
+      "poder": 2,
+      "raridade": "comum",
+      "preco": 0.65
+    },
+    {
+      "t": 15.4,
+      "nome": "Suurok-Class Science Vessel",
+      "tipo": "artefato",
+      "raridade": "comum",
+      "preco": 0.95
+    },
+    {
+      "t": 18.75,
+      "nome": "Command Decision",
+      "tipo": "sorcery",
+      "custo_mana": "1W",
+      "raridade": "comum",
+      "preco": 0.9
+    },
+    {
+      "t": 20.75,
+      "nome": "Astute Terraformer",
+      "tipo": "criatura",
+      "poder": 2,
+      "raridade": "comum",
+      "preco": 0.4
+    },
+    {
+      "t": 23.5,
+      "nome": "Reckless Impulse",
+      "tipo": "sorcery",
+      "custo_mana": "1R",
+      "raridade": "comum",
+      "preco": 1.25
+    },
+    {
+      "t": 25.5,
+      "nome": "Dathon and Picard at El-Adrel",
+      "tipo": "instant",
+      "custo_mana": "2G",
+      "raridade": "comum",
+      "preco": 0.65
+    },
+    {
+      "t": 28.5,
+      "nome": "Cleveland Booker, Empath",
+      "tipo": "criatura",
+      "poder": 2,
+      "raridade": "incomum",
+      "preco": 1.05
+    },
+    {
+      "t": 30.5,
+      "nome": "Vulcan Mind-Meld",
+      "tipo": "sorcery",
+      "custo_mana": "U",
+      "raridade": "incomum",
+      "preco": 1.0
+    },
+    {
+      "t": 34.25,
+      "nome": "Test of Conviction",
+      "tipo": "sorcery",
+      "custo_mana": "1W",
+      "raridade": "incomum",
+      "preco": 1.4
+    },
+    {
+      "t": 39.25,
+      "nome": "Collective Drone",
+      "tipo": "criatura",
+      "poder": "*",
+      "raridade": "incomum",
+      "preco": 1.45
+    },
+    {
+      "t": 43.5,
+      "nome": "Pah-Wraith",
+      "tipo": "criatura",
+      "poder": 4,
+      "raridade": "rara",
+      "preco": 1.4
+    },
+    {
+      "t": 49.25,
+      "nome": "Locutus, the One Who Speaks",
+      "tipo": "criatura",
+      "poder": 1,
+      "raridade": "incomum",
+      "preco": 1.7,
+      "surpresa": true
+    },
+    {
+      "t": 55.25,
+      "nome": "Island",
+      "tipo": "land",
+      "raridade": "comum",
+      "preco": 0.1
+    },
+    {
+      "t": 57.0,
+      "nome": "Officer",
+      "tipo": "token"
+    }
   ]
 }

@@ -55,7 +55,7 @@ def calcular(dados):
     avisos = []
 
     cartas = [c for c in dados["cartas"] if tipo_de(c) != "ignorar"]
-    cartas.sort(key=lambda c: c["t"])
+    cartas.sort(key=lambda c: c.get("_ordem", c["t"]))  # _ordem: posição no vídeo editado
     for i, c in enumerate(cartas):
         raridade = str(c.get("raridade", "")).lower()
         if raridade in RARAS and i != len(cartas) - 1:

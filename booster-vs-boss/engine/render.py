@@ -211,14 +211,7 @@ class Linha:
 
     # ---- tempo da gravação -> tempo do vídeo final (câmera lenta no golpe fatal)
     def out(self, s):
-        acc = 0.0
-        for a, b, v in self.segs:
-            if s < a:
-                return acc
-            if s <= b:
-                return acc + (s - a) / v
-            acc += (b - a) / v
-        return acc
+        return tempo_editado(self.segs, s)
 
     def src(self, t):
         acc = 0.0
@@ -625,6 +618,20 @@ def sonda(video):
     return dur, tem_audio
 
 
+def tempo_editado(segs, s):
+    """Tempo da gravação -> tempo do vídeo editado. Os trechos podem estar fora de ordem."""
+    acc = 0.0
+    inicios = []
+    for a, b, v in segs:
+        if a <= s <= b:
+            return acc + (s - a) / v
+        inicios.append((a, acc))
+        acc += (b - a) / v
+    # fora de qualquer trecho: vai para o início do próximo trecho da gravação
+    depois = [x for x in inicios if x[0] > s]
+    return min(depois)[1] if depois else acc
+
+
 def montar_segmentos(cortes, dur_src, slow_src):
     segs = [(float(c["de"]), float(c["ate"]), float(c.get("vel", 1.0))) for c in cortes] if cortes \
         else [(0.0, dur_src, 1.0)]
@@ -682,6 +689,9 @@ def gerar(dados_path, saida=None, frames=None, preview=False):
     dados_path = Path(dados_path).resolve()
     pasta = dados_path.parent
     dados = json.loads(dados_path.read_text(encoding="utf-8"))
+    segs0 = montar_segmentos(dados.get("cortes"), 1e9, None)
+    for c in dados["cartas"]:
+        c["_ordem"] = tempo_editado(segs0, float(c["t"]))
     eventos, resumo = calcular(dados)
     video = pasta / dados["video"] if dados.get("video") else None
     if video is not None and not video.exists():
