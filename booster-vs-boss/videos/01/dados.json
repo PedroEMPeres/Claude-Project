@@ -1,7 +1,24 @@
 {
   "boss": {
     "nome": "O Devorador de Boosters",
-    "vida": 30
+    "vida": 30,
+    "imagem": "../../assets/boss_devorador.png",
+    "fala_final": {
+      "arquivo": "narracao/vilao.mp3",
+      "inicio_risada": 1.6,
+      "legendas": [
+        [
+          0.0,
+          1.55,
+          "QUE PACK FLOPADO!"
+        ],
+        [
+          1.65,
+          3.8,
+          "HA HA HA!"
+        ]
+      ]
+    }
   },
   "booster": {
     "colecao": "Star Trek",

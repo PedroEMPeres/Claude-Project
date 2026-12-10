@@ -21,6 +21,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 sys.path.insert(0, str(Path(__file__).parent))
 import audio  # noqa: E402
 from logic import calcular, descricao  # noqa: E402
+from cena_boss import BossImagem  # noqa: E402
 
 W, H, FPS = 1080, 1920, 30
 # área livre para textos (entre a barra e as cartas) e centro das cartas na gravação
@@ -46,6 +47,11 @@ PRETO = (0, 0, 0)
 @lru_cache(maxsize=64)
 def fonte(tam, peso="black"):
     return ImageFont.truetype(FONTE if peso == "black" else FONTE_B, int(tam))
+
+
+def _ease_io(x):
+    x = min(max(x, 0.0), 1.0)
+    return 3 * x * x - 2 * x * x * x
 
 
 def ease_out(x):
@@ -200,6 +206,16 @@ class Linha:
             self.narr.append((base + float(n.get("t", 0)), float(n["_dur"]), n["arquivo"], n.get("legenda")))
         if self.narr:
             self.t_fim = max(self.t_fim, max(a + d for a, d, _, _ in self.narr) + 0.7)
+        # cena final: o boss toma a tela e fala (fala_final)
+        self.vil = None
+        ff = dados["boss"].get("fala_final")
+        if ff:
+            ult = max([a + d for a, d, _, _ in self.narr] + [self.t_placar + 3.0])
+            t0 = ult - float(ff.get("sobrepor", 0.3))
+            ta = t0 + 0.8
+            self.vil = (t0, ta, float(ff["_dur"]))
+            self.narr.append((ta, float(ff["_dur"]), ff["arquivo"], None))
+            self.t_fim = ta + float(ff["_dur"]) + 0.5
 
         # suspense antes da última carta (só se o boss ainda estiver vivo)
         self.suspense = None
@@ -323,9 +339,14 @@ class Linha:
 class Quadro:
     def __init__(self, linha):
         self.L = linha
-        self.boss = desenhar_boss(180)
-        self.boss_ri = desenhar_boss(180, rindo=True)
-        self.boss_big = desenhar_boss(360, rindo=True)
+        self.bimg = None
+        cfg = linha.dados["boss"]
+        if cfg.get("imagem"):
+            self.bimg = BossImagem(Path(linha.dados["_pasta"]) / cfg["imagem"], cfg.get("imagem_cfg", {}))
+            self.boss = self.boss_ri = self.bimg.icone(180)
+        else:
+            self.boss = desenhar_boss(180)
+            self.boss_ri = desenhar_boss(180, rindo=True)
         self.nome_boss = linha.dados["boss"]["nome"]
         faixa = Image.new("RGBA", (W, 300), (0, 0, 0, 0))
         arr = np.zeros((300, W, 4), dtype=np.uint8)
@@ -359,7 +380,44 @@ class Quadro:
             bloco_texto(img, W / 2, Y_TXT, f"Faltam {vida} de vida...", 84, BRANCO, alpha=a, escala=pulso)
         self._resultado(img, t)
         self._placar(img, t)
+        if L.vil and t >= L.vil[0] and self.bimg is not None:
+            self._cena_final(img, t)
         return img
+
+    def _cena_final(self, img, t):
+        t0, ta, dur = self.L.vil
+        B = self.bimg
+        k = _ease_io((t - t0) / 1.1)
+        # escurece a gravação (a mão sai de cena) e cobre o placar
+        escuro = Image.new("RGBA", (W, H), (5, 3, 10, int(245 * k)))
+        img.alpha_composite(escuro)
+        ta_rel = t - ta
+        abre = B.abertura(ta_rel)
+        rindo = ta_rel > float(self.L.dados["boss"]["fala_final"].get("inicio_risada", 1.6))
+        dy = math.sin(t * 2 * math.pi * 6.5) * 10 * abre if rindo else 0
+        dx = math.sin(t * 2 * math.pi * 3.1) * 4 * abre if rindo else 0
+        zoom = 1.0 + 0.32 * _ease_io((t - t0) / (ta - t0 + dur + 0.5))
+        quadro = B.quadro_vertical(B.pose(abre, 0.35 + 0.65 * abre), zoom, dx, dy).convert("RGBA")
+        # sai do ícone da barra e cresce até a tela cheia
+        w = int(lerp(180, W, k))
+        h = int(lerp(180, H, k))
+        cx = lerp(ICONE_C[0], W / 2, k)
+        cy = lerp(ICONE_C[1], H / 2, k)
+        fy = 600  # altura aproximada do rosto no quadro vertical
+        x0 = int(min(max(W / 2 - w / 2, 0), W - w))
+        y0 = int(min(max(fy - h / 2, 0), H - h))
+        peca = quadro.crop((x0, y0, x0 + w, y0 + h))
+        m = Image.new("L", (w, h), 0)
+        ImageDraw.Draw(m).rounded_rectangle([0, 0, w - 1, h - 1], radius=int(lerp(90, 0, k)), fill=255)
+        peca.putalpha(m)
+        img.alpha_composite(peca, (int(cx - w / 2), int(cy - h / 2)))
+        # legendas sincronizadas com a fala
+        for ini, fim, txt in self.L.dados["boss"]["fala_final"].get("legendas", []):
+            if ini <= ta_rel < fim + 0.15:
+                a = ease_out((ta_rel - ini) / 0.12) * (1 - ease_out((ta_rel - fim) / 0.15))
+                esc = back_out((ta_rel - ini) / 0.3) * (1 + 0.06 * abre)
+                bloco_texto(img, W / 2, 1600, txt, 112, OURO if "HA" in txt else BRANCO, alpha=a, escala=esc,
+                            largura=980)
 
     def _vinheta(self, img, forca):
         if not hasattr(self, "_vin"):
@@ -726,8 +784,14 @@ def gerar(dados_path, saida=None, frames=None, preview=False):
 
     for n in dados.get("narracao", []):
         n["_dur"] = sonda(pasta / n["arquivo"])[0]
+    ff = dados["boss"].get("fala_final")
+    if ff:
+        ff["_dur"] = sonda(pasta / ff["arquivo"])[0]
+    dados["_pasta"] = str(pasta)
     L = Linha(dados, eventos, resumo, dur_src)
     Q = Quadro(L)
+    if ff and Q.bimg is not None:
+        Q.bimg.carregar_audio(pasta / ff["arquivo"])
     dur = L.t_fim
     relatorio(pasta, eventos, resumo, L)
 
