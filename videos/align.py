@@ -1,0 +1,23 @@
+# Calcula os cues (início de cada cena) a partir das palavras transcritas.
+# Uso: python3 align.py ID  -> imprime "0,3.21,..."
+import json, sys, unicodedata, re, difflib
+ANCHORS = {
+ "C1": ["", "a sigla", "presentes em", "o apelido", "o resultado eles", "alguns pfas", "agora pesquisadores", "resultado mais", "ainda e caro", "as fontes"],
+ "C5": ["", "o telescopio", "nos sete a", "ela se explica", "ou seja a", "os cientistas", "e ai voce acha", "as fontes"],
+ "T1": ["", "e pode vir", "a carta no", "o gavin", "e tem quem", "e voce", "as fontes"],
+ "T2": ["", "a play booster", "segundo o", "e a collector", "pra quem joga", "e ai hora", "as fontes"],
+ "T3": ["", "no modern", "o motivo foi", "no pioneer", "com o meta", "qual deck", "as fontes"],
+}
+norm = lambda s: re.sub(r"[^a-z0-9 ]", "", unicodedata.normalize("NFKD", s.lower()).encode("ascii", "ignore").decode())
+vid = sys.argv[1]
+words = [w for w in json.load(open(f"audio/{vid}.words.json")) if norm(w["w"])]
+toks = [norm(w["w"]) for w in words]
+cues, cur = [0.0], 0
+for a in ANCHORS[vid][1:]:
+    at = a.split(); best = None
+    for i in range(cur, len(toks) - len(at) + 1):
+        sc = sum(difflib.SequenceMatcher(None, x, y).ratio() for x, y in zip(at, toks[i:i+len(at)])) / len(at)
+        if sc >= 0.8: best = i; break
+    if best is None: sys.exit(f"âncora não encontrada: {a}")
+    cues.append(round(max(0, words[best]["s"] - 0.12), 2)); cur = best + 1
+print(",".join(map(str, cues)))
