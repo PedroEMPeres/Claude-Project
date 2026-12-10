@@ -198,7 +198,7 @@ class Linha:
         self.suspense = None
         if len(eventos) >= 2 and not ultimo["sem_efeito"]:
             ant = eventos[-2]
-            ini = max(ant["Ti"] + 0.7, ultimo["T"] - 3.6)
+            ini = max(ant["Ti"] + 0.7, ultimo["T"] - 3.6, ant["rotulo_fim"] + 0.2)
             if ultimo["T"] - ini >= 1.2:
                 self.suspense = (ini, ultimo["T"], ultimo["vida_antes"])
 
@@ -603,8 +603,14 @@ class Quadro:
         lucro = f"Lucro de {reais(dif)}" if dif >= 0 else f"Prejuízo de {reais(-dif)}"
         texto(img, (W / 2, 655), lucro, 44, VERDE if dif >= 0 else VERMELHO, alpha=a3, peso="bold")
         a4 = ease_out((dt - 1.6) / 0.3)
-        prox = L.dados.get("proximo_boss_vida", L.vmax + 5)
-        cta = L.dados.get("textos", {}).get("chamada", f"O próximo boss tem {prox} de vida. Qual booster eu uso?")
+        # a vida do próximo boss só aumenta (+5) quando o booster vence
+        if L.res["venceu"]:
+            prox = L.dados.get("proximo_boss_vida", L.vmax + 5)
+            padrao = f"O próximo boss vai ter {prox} de vida."
+        else:
+            prox = L.dados.get("proximo_boss_vida", L.vmax)
+            padrao = f"O próximo boss continua com {prox} de vida."
+        cta = L.dados.get("textos", {}).get("chamada", padrao)
         bloco_texto(img, W / 2, 830, cta, 50, BRANCO, alpha=a4, largura=900)
 
 

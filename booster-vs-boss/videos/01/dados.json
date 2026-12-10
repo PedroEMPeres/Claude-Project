@@ -1,7 +1,7 @@
 {
   "boss": {
     "nome": "O Devorador de Boosters",
-    "vida": 35
+    "vida": 30
   },
   "booster": {
     "colecao": "Star Trek",
@@ -9,7 +9,7 @@
     "preco": 40.0
   },
   "video": "abertura.mp4",
-  "nota_precos": "PROVISÓRIOS (Scryfall em USD x 5,5). Trocar pelo menor preço da LigaMagic.",
+  "nota_precos": "Menor preço da LigaMagic, informado pelo Pedro. Land básica sem preço.",
   "volume_gravacao": 0.8,
   "volume_musica": 0.22,
   "cortes": [
@@ -123,7 +123,7 @@
       "tipo": "criatura",
       "poder": 4,
       "raridade": "comum",
-      "preco": 0.5
+      "preco": 0.15
     },
     {
       "t": 13.4,
@@ -131,14 +131,14 @@
       "tipo": "criatura",
       "poder": 2,
       "raridade": "comum",
-      "preco": 0.65
+      "preco": 0.15
     },
     {
       "t": 15.4,
       "nome": "Suurok-Class Science Vessel",
       "tipo": "artefato",
       "raridade": "comum",
-      "preco": 0.95
+      "preco": 0.15
     },
     {
       "t": 18.75,
@@ -146,7 +146,7 @@
       "tipo": "sorcery",
       "custo_mana": "1W",
       "raridade": "comum",
-      "preco": 0.9
+      "preco": 0.13
     },
     {
       "t": 20.75,
@@ -154,7 +154,7 @@
       "tipo": "criatura",
       "poder": 2,
       "raridade": "comum",
-      "preco": 0.4
+      "preco": 0.15
     },
     {
       "t": 23.5,
@@ -162,7 +162,7 @@
       "tipo": "sorcery",
       "custo_mana": "1R",
       "raridade": "comum",
-      "preco": 1.25
+      "preco": 0.18
     },
     {
       "t": 25.5,
@@ -170,7 +170,7 @@
       "tipo": "instant",
       "custo_mana": "2G",
       "raridade": "comum",
-      "preco": 0.65
+      "preco": 0.15
     },
     {
       "t": 28.5,
@@ -178,7 +178,7 @@
       "tipo": "criatura",
       "poder": 2,
       "raridade": "incomum",
-      "preco": 1.05
+      "preco": 0.09
     },
     {
       "t": 30.5,
@@ -186,7 +186,7 @@
       "tipo": "sorcery",
       "custo_mana": "U",
       "raridade": "incomum",
-      "preco": 1.0
+      "preco": 0.25
     },
     {
       "t": 34.25,
@@ -194,7 +194,7 @@
       "tipo": "sorcery",
       "custo_mana": "1W",
       "raridade": "incomum",
-      "preco": 1.4
+      "preco": 0.25
     },
     {
       "t": 39.25,
@@ -202,7 +202,7 @@
       "tipo": "criatura",
       "poder": "*",
       "raridade": "incomum",
-      "preco": 1.45
+      "preco": 0.22
     },
     {
       "t": 43.5,
@@ -210,7 +210,7 @@
       "tipo": "criatura",
       "poder": 4,
       "raridade": "rara",
-      "preco": 1.4
+      "preco": 1.37
     },
     {
       "t": 49.25,
@@ -218,15 +218,14 @@
       "tipo": "criatura",
       "poder": 1,
       "raridade": "incomum",
-      "preco": 1.7,
+      "preco": 0.47,
       "surpresa": true
     },
     {
       "t": 55.25,
       "nome": "Island",
       "tipo": "land",
-      "raridade": "comum",
-      "preco": 0.1
+      "raridade": "comum"
     },
     {
       "t": 57.0,
