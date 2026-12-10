@@ -1,0 +1,34 @@
+{
+  "boss": { "nome": "O Devorador de Boosters", "vida": 25 },
+  "booster": { "colecao": "Star Trek", "tipo": "Play Booster", "preco": 35.00 },
+  "video": "abertura.mp4",
+  "nota_precos": "PROVISÓRIOS (Scryfall em USD x 5,5). Trocar pelo menor preço da LigaMagic e confirmar o preço do booster.",
+  "volume_gravacao": 0.8,
+  "volume_musica": 0.22,
+  "cortes": [
+    { "de": 0.0,  "ate": 2.0,  "vel": 1.0 },
+    { "de": 2.0,  "ate": 8.6,  "vel": 1.65 },
+    { "de": 8.6,  "ate": 39.0, "vel": 1.4 },
+    { "de": 39.0, "ate": 43.2, "vel": 1.0 },
+    { "de": 43.2, "ate": 46.8, "vel": 1.5 },
+    { "de": 49.0, "ate": 52.0, "vel": 1.5 },
+    { "de": 55.0, "ate": 56.4, "vel": 1.2 }
+  ],
+  "cartas": [
+    { "t": 9.0,   "nome": "Silicate Surveyor",             "tipo": "criatura",   "poder": 4, "raridade": "comum",   "preco": 0.50 },
+    { "t": 13.4,  "nome": "Obsidian Order Operative",      "tipo": "criatura",   "poder": 2, "raridade": "comum",   "preco": 0.65 },
+    { "t": 15.4,  "nome": "Suurok-Class Science Vessel",   "tipo": "artefato",               "raridade": "comum",   "preco": 0.95 },
+    { "t": 18.75, "nome": "Command Decision",              "tipo": "sorcery",    "custo_mana": "1W", "raridade": "comum", "preco": 0.90 },
+    { "t": 20.75, "nome": "Astute Terraformer",            "tipo": "criatura",   "poder": 2, "raridade": "comum",   "preco": 0.40 },
+    { "t": 23.5,  "nome": "Reckless Impulse",              "tipo": "sorcery",    "custo_mana": "1R", "raridade": "comum", "preco": 1.25 },
+    { "t": 25.5,  "nome": "Dathon and Picard at El-Adrel", "tipo": "instant",    "custo_mana": "2G", "raridade": "comum", "preco": 0.65 },
+    { "t": 28.5,  "nome": "Cleveland Booker, Empath",      "tipo": "criatura",   "poder": 2, "raridade": "incomum", "preco": 1.05 },
+    { "t": 30.5,  "nome": "Vulcan Mind-Meld",              "tipo": "sorcery",    "custo_mana": "U",  "raridade": "incomum", "preco": 1.00 },
+    { "t": 34.25, "nome": "Test of Conviction",            "tipo": "sorcery",    "custo_mana": "1W", "raridade": "incomum", "preco": 1.40 },
+    { "t": 39.25, "nome": "Collective Drone",              "tipo": "criatura",   "poder": "*", "raridade": "incomum", "preco": 1.45 },
+    { "t": 43.5,  "nome": "Pah-Wraith",                    "tipo": "criatura",   "poder": 4, "raridade": "rara",    "preco": 1.40 },
+    { "t": 49.25, "nome": "Locutus, the One Who Speaks",   "tipo": "criatura",   "poder": 1, "raridade": "incomum", "preco": 1.70, "surpresa": true },
+    { "t": 55.25, "nome": "Island",                        "tipo": "land",                   "raridade": "comum",   "preco": 0.10 },
+    { "t": 57.0,  "nome": "Officer",                       "tipo": "token" }
+  ]
+}

@@ -1,0 +1,5 @@
+videos/*/abertura.mp4
+videos/*/conferencia_*.png
+videos/*/.*.mp4
+videos/*/.*.wav
+__pycache__/

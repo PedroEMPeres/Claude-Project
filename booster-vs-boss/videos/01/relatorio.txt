@@ -1,0 +1,21 @@
+Boss: O Devorador de Boosters (25 de vida)
+
+   9.0s ->    6.3s  Silicate Surveyor                -4         vida 25 -> 21  R$ 0,50
+  13.4s ->    9.4s  Obsidian Order Operative         -2         vida 21 -> 19  R$ 0,65
+  15.4s ->   10.9s  Suurok-Class Science Vessel      x2         vida 19 -> 19  R$ 0,95
+  18.8s ->   13.2s  Command Decision                 -2         vida 19 -> 17  R$ 0,90
+  20.8s ->   14.7s  Astute Terraformer               -4         vida 17 -> 13  R$ 0,40
+  23.5s ->   16.6s  Reckless Impulse                 -2         vida 13 -> 11  R$ 1,25
+  25.5s ->   18.1s  Dathon and Picard at El-Adrel    -3         vida 11 ->  8  R$ 0,65
+  28.5s ->   20.2s  Cleveland Booker, Empath         -2         vida  8 ->  6  R$ 1,05
+  30.5s ->   21.6s  Vulcan Mind-Meld                 -1         vida  6 ->  5  R$ 1,00
+  34.2s ->   24.3s  Test of Conviction               -2         vida  5 ->  3  R$ 1,40
+  39.2s ->   28.0s  Collective Drone                 -4         vida  3 ->  0  R$ 1,45
+  43.5s ->   32.1s  Pah-Wraith                       sem efeito (boss já caiu) vida  0 ->  0  R$ 1,40
+  49.2s ->   34.5s  Locutus, the One Who Speaks      sem efeito (boss já caiu) vida  0 ->  0  R$ 1,70
+  55.2s ->   36.5s  Island                           sem efeito (boss já caiu) vida  0 ->  0  R$ 0,10
+
+Resultado: VENCEU
+Booster: R$ 35,00   Cartas: R$ 13,40
+Duração do vídeo: 42.5 s
+AVISO: A carta rara/mítica 'Pah-Wraith' não é a última revelada.
