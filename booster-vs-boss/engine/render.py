@@ -193,6 +193,13 @@ class Linha:
             self.t_resultado = ultimo["Ti"] + 0.9
         self.t_placar = max(self.t_resultado + 2.6, ultimo["Ti"] + 1.2)
         self.t_fim = self.t_placar + 4.2
+        # narração: [(inicio, duracao, arquivo, legenda)]
+        self.narr = []
+        for n in dados.get("narracao", []):
+            base = self.t_placar if n.get("ancora") == "placar" else 0.0
+            self.narr.append((base + float(n.get("t", 0)), float(n["_dur"]), n["arquivo"], n.get("legenda")))
+        if self.narr:
+            self.t_fim = max(self.t_fim, max(a + d for a, d, _, _ in self.narr) + 0.7)
 
         # suspense antes da última carta (só se o boss ainda estiver vivo)
         self.suspense = None
@@ -204,8 +211,12 @@ class Linha:
 
         # texto de abertura e regras
         primeiro = eventos[0]["T"] if eventos else 6
-        self.gancho = (0.0, min(2.0, primeiro - 0.2))
-        self.regras = (self.gancho[1], min(6.0, primeiro - 0.15))
+        tx = dados.get("textos", {})
+        g = tx.get("tempo_gancho")
+        self.gancho = tuple(g) if g else (0.0, min(2.0, primeiro - 0.2))
+        tr = tx.get("tempo_regras")
+        self.regras_ini = tr
+        self.regras = (tr[0] if tr else self.gancho[1], primeiro - 0.15 if tr else min(6.0, primeiro - 0.15))
 
         self.dur_src = dur_src
 
@@ -448,7 +459,7 @@ class Quadro:
             ])
             linhas = [(x, BRANCO) if isinstance(x, str) else x for x in linhas]
             for i, (s, cor) in enumerate(linhas):
-                ini = r0 + i * 0.45
+                ini = L.regras_ini[i] if L.regras_ini and i < len(L.regras_ini) else r0 + i * 0.45
                 a = ease_out((t - ini) / 0.25) * (1 - ease_out((t - r1) / 0.2))
                 dx = (1 - ease_out((t - ini) / 0.3)) * 120
                 texto(img, (W / 2 + dx, Y_TXT - 95 + i * 95), s, 58, cor, alpha=a)
@@ -589,7 +600,7 @@ class Quadro:
         dt = t - t0
         a = ease_out(dt / 0.3)
         d = ImageDraw.Draw(img)
-        d.rounded_rectangle([60, 300, W - 60, 960], radius=40, fill=(10, 8, 20, int(215 * a)),
+        d.rounded_rectangle([60, 300, W - 60, 1010], radius=40, fill=(10, 8, 20, int(215 * a)),
                             outline=(255, 196, 40, int(255 * a)), width=5)
         pb, pc = L.res["preco_booster"], L.res["preco_cartas"]
         res = "VENCEU" if L.res["venceu"] else "PERDEU"
@@ -612,6 +623,11 @@ class Quadro:
             padrao = f"O próximo boss continua com {prox} de vida."
         cta = L.dados.get("textos", {}).get("chamada", padrao)
         bloco_texto(img, W / 2, 830, cta, 50, BRANCO, alpha=a4, largura=900)
+        for ini, dur_n, _, leg in L.narr:
+            if leg and ini <= t < ini + dur_n + 0.6:
+                a5 = ease_out((t - ini) / 0.25)
+                pulso = 1 + 0.04 * math.sin((t - ini) * 2 * math.pi * 1.5)
+                texto(img, (W / 2, 945), leg, 54, OURO, alpha=a5, escala=back_out((t - ini) / 0.35) * pulso)
 
 
 # ---------------------------------------------------------------- ffmpeg
@@ -708,6 +724,8 @@ def gerar(dados_path, saida=None, frames=None, preview=False):
     else:
         dur_src, tem_audio = 60.0, False
 
+    for n in dados.get("narracao", []):
+        n["_dur"] = sonda(pasta / n["arquivo"])[0]
     L = Linha(dados, eventos, resumo, dur_src)
     Q = Quadro(L)
     dur = L.t_fim
@@ -762,20 +780,34 @@ def gerar(dados_path, saida=None, frames=None, preview=False):
     audio.salvar_wav(tmp_sfx, audio.mixar(dur, L.sons()))
     audio.salvar_wav(tmp_mus, audio.musica(dur) * 0.9)
     vol_mus = float(dados.get("volume_musica", 0.22))
+    tmp_narr = pasta / ".narracao.wav"
+    narr = np.zeros(int(audio.SR * dur) + 1)
+    for ini, _, arq, _ in L.narr:
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(pasta / arq), "-ac", "1", "-ar", str(audio.SR),
+                              "-f", "f32le", "-"], capture_output=True, check=True).stdout
+        x = np.frombuffer(raw, np.float32) * float(dados.get("volume_narracao", 1.0))
+        i0 = int(ini * audio.SR)
+        x = x[: max(0, len(narr) - i0)]
+        narr[i0:i0 + len(x)] += x
+    audio.salvar_wav(tmp_narr, narr)
     if video and tem_audio:
         fc = (filtro_audio_original(L, dur, float(dados.get("volume_gravacao", 0.7))) + ";"
-              "[orig]asplit=2[voz][sc];"
+              "[4:a]asplit=2[nar][nsc];"
               f"[2:a]volume={vol_mus}[mus];"
-              "[mus][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[musd];"
-              "[voz][musd][3:a]amix=inputs=3:normalize=0:duration=first,alimiter=limit=0.95[a]")
-        inputs = ["-i", str(video), "-i", str(tmp_video), "-i", str(tmp_mus), "-i", str(tmp_sfx)]
+              "[mus][nsc]sidechaincompress=threshold=0.02:ratio=10:attack=15:release=350[musd];"
+              "[orig][nar][musd][3:a]amix=inputs=4:normalize=0:duration=first,alimiter=limit=0.95[a]")
+        inputs = ["-i", str(video), "-i", str(tmp_video), "-i", str(tmp_mus), "-i", str(tmp_sfx), "-i", str(tmp_narr)]
     else:
-        fc = f"[2:a]volume={vol_mus}[mus];[mus][3:a]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.95[a]"
-        inputs = ["-f", "lavfi", "-i", "anullsrc", "-i", str(tmp_video), "-i", str(tmp_mus), "-i", str(tmp_sfx)]
+        fc = ("[4:a]asplit=2[nar][nsc];"
+              f"[2:a]volume={vol_mus}[mus];"
+              "[mus][nsc]sidechaincompress=threshold=0.02:ratio=10:attack=15:release=350[musd];"
+              "[nar][musd][3:a]amix=inputs=3:normalize=0:duration=first,alimiter=limit=0.95[a]")
+        inputs = ["-f", "lavfi", "-i", "anullsrc", "-i", str(tmp_video), "-i", str(tmp_mus), "-i", str(tmp_sfx),
+                  "-i", str(tmp_narr)]
     subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", fc, "-map", "1:v", "-map", "[a]",
                     "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{dur:.3f}", "-movflags", "+faststart",
                     str(saida)], check=True)
-    for p in (tmp_video, tmp_sfx, tmp_mus):
+    for p in (tmp_video, tmp_sfx, tmp_mus, tmp_narr):
         p.unlink(missing_ok=True)
     print(f"pronto: {saida} ({dur:.1f} s)")
     if not 30 <= dur <= 45:

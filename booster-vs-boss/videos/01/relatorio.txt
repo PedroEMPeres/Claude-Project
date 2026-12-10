@@ -1,20 +1,20 @@
 Boss: O Devorador de Boosters (30 de vida)
 
-   9.0s ->    6.2s  Silicate Surveyor                -4         vida 30 -> 26  R$ 0,15
-  13.4s ->    7.7s  Obsidian Order Operative         -2         vida 26 -> 24  R$ 0,15
-  15.4s ->    9.2s  Suurok-Class Science Vessel      x2         vida 24 -> 24  R$ 0,15
-  18.8s ->   10.7s  Command Decision                 -2         vida 24 -> 22  R$ 0,13
-  20.8s ->   12.2s  Astute Terraformer               -4         vida 22 -> 18  R$ 0,15
-  23.5s ->   13.7s  Reckless Impulse                 -2         vida 18 -> 16  R$ 0,18
-  25.5s ->   15.2s  Dathon and Picard at El-Adrel    -3         vida 16 -> 13  R$ 0,15
-  28.5s ->   16.7s  Cleveland Booker, Empath         -2         vida 13 -> 11  R$ 0,09
-  30.5s ->   18.2s  Vulcan Mind-Meld                 -1         vida 11 -> 10  R$ 0,25
-  34.2s ->   19.7s  Test of Conviction               -2         vida 10 ->  8  R$ 0,25
-  39.2s ->   21.2s  Collective Drone                 -4         vida  8 ->  4  R$ 0,22
-  49.2s ->   22.7s  Locutus, the One Who Speaks      -1         vida  4 ->  3  R$ 0,47
-  55.2s ->   25.0s  Island                           +3         vida  3 ->  6
-  43.5s ->   28.1s  Pah-Wraith                       -4         vida  6 ->  2  R$ 1,37
+   9.0s ->    9.8s  Silicate Surveyor                -4         vida 30 -> 26  R$ 0,15
+  13.4s ->   11.1s  Obsidian Order Operative         -2         vida 26 -> 24  R$ 0,15
+  15.4s ->   12.4s  Suurok-Class Science Vessel      x2         vida 24 -> 24  R$ 0,15
+  18.8s ->   13.7s  Command Decision                 -2         vida 24 -> 22  R$ 0,13
+  20.8s ->   15.0s  Astute Terraformer               -4         vida 22 -> 18  R$ 0,15
+  23.5s ->   16.3s  Reckless Impulse                 -2         vida 18 -> 16  R$ 0,18
+  25.5s ->   17.6s  Dathon and Picard at El-Adrel    -3         vida 16 -> 13  R$ 0,15
+  28.5s ->   18.9s  Cleveland Booker, Empath         -2         vida 13 -> 11  R$ 0,09
+  30.5s ->   20.2s  Vulcan Mind-Meld                 -1         vida 11 -> 10  R$ 0,25
+  34.2s ->   21.5s  Test of Conviction               -2         vida 10 ->  8  R$ 0,25
+  39.2s ->   22.8s  Collective Drone                 -4         vida  8 ->  4  R$ 0,22
+  49.2s ->   24.2s  Locutus, the One Who Speaks      -1         vida  4 ->  3  R$ 0,47
+  55.2s ->   26.2s  Island                           +3         vida  3 ->  6
+  43.5s ->   29.3s  Pah-Wraith                       -4         vida  6 ->  2  R$ 1,37
 
 Resultado: PERDEU (boss ficou com 2)
 Booster: R$ 40,00   Cartas: R$ 3,71
-Duração do vídeo: 36.4 s
+Duração do vídeo: 44.7 s

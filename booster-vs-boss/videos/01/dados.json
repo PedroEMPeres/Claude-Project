@@ -15,86 +15,86 @@
   "cortes": [
     {
       "de": 0.0,
-      "ate": 2.0,
-      "vel": 1.0,
+      "ate": 3.0,
+      "vel": 0.75,
       "obs": "gancho"
     },
     {
-      "de": 2.0,
+      "de": 3.0,
       "ate": 8.6,
-      "vel": 1.65,
+      "vel": 1.0,
       "obs": "rasgando o pacote + regras"
     },
     {
       "de": 8.6,
       "ate": 11.0,
-      "vel": 1.6,
+      "vel": 1.84,
       "obs": "Silicate Surveyor"
     },
     {
       "de": 13.1,
       "ate": 15.1,
-      "vel": 1.33,
+      "vel": 1.529,
       "obs": "Obsidian Order Operative"
     },
     {
       "de": 15.1,
       "ate": 17.3,
-      "vel": 1.47,
+      "vel": 1.69,
       "obs": "Suurok-Class Science Vessel"
     },
     {
       "de": 18.45,
       "ate": 20.45,
-      "vel": 1.33,
+      "vel": 1.529,
       "obs": "Command Decision"
     },
     {
       "de": 20.45,
       "ate": 22.95,
-      "vel": 1.67,
+      "vel": 1.92,
       "obs": "Astute Terraformer"
     },
     {
       "de": 23.2,
       "ate": 25.2,
-      "vel": 1.33,
+      "vel": 1.529,
       "obs": "Reckless Impulse"
     },
     {
       "de": 25.2,
       "ate": 27.7,
-      "vel": 1.67,
+      "vel": 1.92,
       "obs": "Dathon and Picard"
     },
     {
       "de": 28.2,
       "ate": 30.2,
-      "vel": 1.33,
+      "vel": 1.529,
       "obs": "Cleveland Booker"
     },
     {
       "de": 30.2,
       "ate": 32.7,
-      "vel": 1.67,
+      "vel": 1.92,
       "obs": "Vulcan Mind-Meld"
     },
     {
       "de": 33.95,
       "ate": 36.45,
-      "vel": 1.67,
+      "vel": 1.92,
       "obs": "Test of Conviction"
     },
     {
       "de": 38.95,
       "ate": 41.45,
-      "vel": 1.67,
+      "vel": 1.92,
       "obs": "Collective Drone"
     },
     {
       "de": 48.95,
       "ate": 51.45,
-      "vel": 1.25,
+      "vel": 1.438,
       "obs": "Locutus foil"
     },
     {
@@ -231,6 +231,43 @@
       "t": 57.0,
       "nome": "Officer",
       "tipo": "token"
+    }
+  ],
+  "textos": {
+    "tempo_gancho": [
+      0.0,
+      4.8
+    ],
+    "tempo_regras": [
+      5.0,
+      6.4,
+      7.6
+    ]
+  },
+  "volume_narracao": 1.0,
+  "narracao": [
+    {
+      "arquivo": "narracao/01.mp3",
+      "t": 0.0,
+      "obs": "Se esse booster não causar 30 de dano, eu perco. Bora pra luta!"
+    },
+    {
+      "arquivo": "narracao/02.mp3",
+      "t": 5.0,
+      "obs": "Criatura bate com o poder, land cura o boss, artefato dobra o próximo golpe."
+    },
+    {
+      "arquivo": "narracao/09.mp3",
+      "ancora": "placar",
+      "t": 0.1,
+      "obs": "R$ 40 para R$ 3,70 em cartas, o Devorador venceu essa!"
+    },
+    {
+      "arquivo": "narracao/extra.mp3",
+      "ancora": "placar",
+      "t": 6.6,
+      "legenda": "SEGUE E COMPARTILHA!",
+      "obs": "Me segue e compartilha com alguém para me ajudar a derrotar esse boss, vai!"
     }
   ]
 }
