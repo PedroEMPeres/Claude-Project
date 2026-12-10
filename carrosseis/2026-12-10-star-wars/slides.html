@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Carrossel · Star Wars × Magic</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #222; font-family: 'Inter', 'Noto Color Emoji', sans-serif; display: flex; flex-direction: column; gap: 40px; align-items: center; padding: 40px 0; }
+  .slide {
+    width: 1080px; height: 1350px; position: relative; overflow: hidden; color: #fbf3ff;
+    background: radial-gradient(120% 70% at 50% 0%, #2a1748 0%, #120a22 55%, #07040e 100%);
+    padding: 150px 90px 140px; display: flex; flex-direction: column; justify-content: center; gap: 44px;
+  }
+  .slide::before { content: ''; position: absolute; inset: 0; pointer-events: none; background-image:
+    radial-gradient(2px 2px at 8% 12%, #fff9, transparent), radial-gradient(2px 2px at 82% 8%, #fff9, transparent),
+    radial-gradient(3px 3px at 28% 78%, #fff6, transparent), radial-gradient(2px 2px at 64% 42%, #fff8, transparent),
+    radial-gradient(2px 2px at 92% 84%, #fff6, transparent), radial-gradient(3px 3px at 14% 92%, #fff6, transparent),
+    radial-gradient(2px 2px at 46% 18%, #fff8, transparent), radial-gradient(2px 2px at 72% 66%, #fff6, transparent),
+    radial-gradient(2px 2px at 38% 55%, #fff5, transparent), radial-gradient(2px 2px at 88% 30%, #fff5, transparent); }
+  .top { position: absolute; top: 60px; left: 90px; right: 90px; display: flex; justify-content: space-between; font: 600 30px 'Inter'; color: #b9a6cf; letter-spacing: 1px; }
+  .top b { color: #e8b64c; }
+  .bottom { position: absolute; bottom: 60px; left: 90px; right: 90px; display: flex; justify-content: space-between; align-items: center; font: 600 28px 'Inter'; color: #8d7aa6; }
+  .dots { display: flex; gap: 10px; } .dots i { width: 14px; height: 14px; border-radius: 50%; background: #ffffff33; } .dots i.on { background: #e8b64c; }
+  .kicker { font: 800 34px 'Inter'; letter-spacing: 6px; color: #e8b64c; text-transform: uppercase; }
+  h1 { font: 900 128px/.98 'Inter Display', 'Inter'; letter-spacing: -3px; }
+  h2 { font: 900 84px/1.04 'Inter Display', 'Inter'; letter-spacing: -1.5px; }
+  p, li { font: 500 44px/1.38 'Inter'; color: #eadff7; }
+  .muted { color: #b9a6cf; }
+  .gold { color: #e8b64c; } .blue { color: #6fc3ff; } .red { color: #ff5d6c; } .green { color: #4dff9a; }
+  .card { background: rgba(255,255,255,.06); border: 3px solid rgba(232,182,76,.35); border-radius: 32px; padding: 40px 44px; }
+  .tag { align-self: flex-start; display: inline-block; font: 800 30px 'Inter'; padding: 12px 24px; border-radius: 999px; letter-spacing: 1px; }
+  .tag.ok { background: #1f8f4e; } .tag.spec { background: #8a5a12; } .tag.no { background: #6b2433; }
+  ul { list-style: none; display: flex; flex-direction: column; gap: 22px; }
+  ul li { padding-left: 80px; position: relative; }
+  .src ul li { padding-left: 0; }
+  ul li .ic { position: absolute; left: 0; top: 0; }
+  /* sabres */
+  .saber { position: absolute; height: 22px; border-radius: 12px; transform-origin: left center; }
+  .saber.blue { background: #dff4ff; box-shadow: 0 0 18px #6fc3ff, 0 0 50px #2f9bff, 0 0 90px #2f9bff; }
+  .saber.red { background: #ffe2e2; box-shadow: 0 0 18px #ff6b6b, 0 0 50px #ff1f3d, 0 0 90px #ff1f3d; }
+  .hilt { position: absolute; width: 120px; height: 34px; border-radius: 8px; background: linear-gradient(#cfd4da, #6c737b); }
+  /* calendário */
+  .cal { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .cal div { border-radius: 24px; padding: 26px 28px; font: 700 38px/1.25 'Inter'; background: rgba(255,255,255,.05); border: 3px solid rgba(255,255,255,.12); }
+  .cal div small { display: block; font: 600 28px 'Inter'; color: #b9a6cf; margin-top: 6px; }
+  .cal .ub { border-color: #e8b64c; background: rgba(232,182,76,.12); }
+  .cal .ub b { color: #e8b64c; }
+  .silhouette { font-size: 260px; line-height: 1; font-family: 'Noto Color Emoji'; text-align: center; }
+  .suns { position: absolute; right: 110px; top: 190px; display: flex; gap: 30px; }
+  .suns i { width: 120px; height: 120px; border-radius: 50%; background: radial-gradient(circle, #fff6cf, #ffb347 55%, #ff7a1a); box-shadow: 0 0 80px #ff9a3a; }
+  .dune { position: absolute; left: -10%; right: -10%; bottom: -260px; height: 620px; border-radius: 50%; background: linear-gradient(#c98a4b, #7a4a22); opacity: .5; }
+  .vs { display: flex; align-items: center; gap: 30px; justify-content: center; }
+  .vs .card { flex: 1; text-align: center; }
+  .vs .x { font: 900 80px 'Inter Display'; color: #e8b64c; }
+  .cta { font: 800 46px 'Inter'; padding: 28px 50px; border-radius: 999px; background: #e8b64c; color: #140a20; align-self: center; }
+  .src li { font-size: 34px; line-height: 1.35; }
+</style>
+</head>
+<body>
+
+<!-- 1 CAPA -->
+<section class="slide" id="s1" style="justify-content:flex-end;padding-bottom:200px">
+  <div class="saber blue" style="left:140px;top:300px;width:760px;transform:rotate(-28deg)"></div>
+  <div class="saber red" style="left:180px;top:620px;width:760px;transform:rotate(-152deg) translateY(-11px);left:940px"></div>
+  <div class="top"><span>@<b>sagarelictcg</b></span><span>10/12/2026</span></div>
+  <div class="kicker">Universes Beyond · 2027</div>
+  <h1>STAR WARS<br>chega ao <span class="gold">MAGIC</span></h1>
+  <p class="muted">O que já foi confirmado (e o que ainda é mistério) →</p>
+  <div class="bottom"><span>arrasta pro lado</span><div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+</section>
+
+<!-- 2 ANÚNCIO -->
+<section class="slide" id="s2">
+  <div class="top"><span>@<b>sagarelictcg</b></span><span>1 · o anúncio</span></div>
+  <span class="tag ok">✅ CONFIRMADO</span>
+  <h2>Wizards of the Coast + <span class="gold">Lucasfilm</span></h2>
+  <p>Anunciado em <b class="gold">8 de dezembro de 2026</b>: Star Wars vira uma colaboração <b>Universes Beyond</b>…</p>
+  <div class="card"><p>…e não é um set só: é uma parceria de <b class="gold">vários anos</b>. A primeira coleção sai em 2027.</p></div>
+  <div class="bottom"><span></span><div class="dots"><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+</section>
+
+<!-- 3 POR QUE 2027 -->
+<section class="slide" id="s3">
+  <div class="top"><span>@<b>sagarelictcg</b></span><span>2 · por que 2027?</span></div>
+  <span class="tag ok">✅ CONFIRMADO</span>
+  <h2>Na conta dos <span class="gold">50 anos</span> de Star Wars</h2>
+  <div class="vs">
+    <div class="card"><div style="font:900 110px 'Inter Display'" class="blue">1977</div><p class="muted">estreia de<br>Star Wars nos cinemas</p></div>
+    <div class="x">→</div>
+    <div class="card"><div style="font:900 110px 'Inter Display'" class="gold">2027</div><p class="muted">primeiro set<br>Star Wars no Magic</p></div>
+  </div>
+  <p>A coleção vem para o <b>papel</b> e para o <b class="gold">MTG Arena</b>.</p>
+  <div class="bottom"><span></span><div class="dots"><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+</section>
+
+<!-- 4 DATA -->
+<section class="slide" id="s4" style="gap:30px;padding-top:130px">
+  <div class="top"><span>@<b>sagarelictcg</b></span><span>3 · quando sai?</span></div>
+  <span class="tag spec">🔮 AINDA SEM DATA</span>
+  <h2 style="font-size:70px">O calendário de 2027 tem <span class="gold">3 vagas</span> de Universes Beyond</h2>
+  <div class="cal">
+    <div>05/fev<small>Nauctis: The Sunken Realm</small></div>
+    <div class="ub"><b>09/abr</b><small>Universes Beyond (sem nome)</small></div>
+    <div>04/jun<small>Kamigawa: Titanbreach</small></div>
+    <div class="ub"><b>06/ago</b><small>Universes Beyond (sem nome)</small></div>
+    <div>01/out<small>Zhalfir</small></div>
+    <div class="ub"><b>19/nov</b><small>Universes Beyond (sem nome)</small></div>
+  </div>
+  <p class="muted" style="font-size:36px">Star Wars deve ocupar uma das vagas douradas. Parte da imprensa aposta em <b class="gold">06/ago</b>, mas isso é <b>especulação</b>.</p>
+  <div class="bottom"><span></span><div class="dots"><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div></div>
+</section>
+
+<!-- 5 TEASER -->
+<section class="slide" id="s5">
+  <div class="suns"><i></i><i></i></div>
+  <div class="dune"></div>
+  <div class="top"><span>@<b>sagarelictcg</b></span><span>4 · o teaser</span></div>
+  <span class="tag ok">✅ CONFIRMADO</span>
+  <h2>Cartas formando o <span class="gold">Luke</span> em Tatooine</h2>
+  <p>O vídeo de anúncio mostra cartas de Magic penduradas que, juntas, formam a <b>silhueta do Luke Skywalker</b> sob os dois sóis de Tatooine.</p>
+  <p class="muted" style="font-size:36px">Nenhuma carta real foi revelada ainda.</p>
+  <div class="bottom"><span></span><div class="dots"><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
+</section>
+
+<!-- 6 FALA OFICIAL -->
+<section class="slide" id="s6">
+  <div class="top"><span>@<b>sagarelictcg</b></span><span>5 · o que a Wizards disse</span></div>
+  <div style="font:900 200px/0.6 'Inter Display'" class="gold">“</div>
+  <h2 style="font-size:70px">Os sets foram feitos com o mesmo cuidado que a Lucasfilm dá à galáxia há <span class="gold">cinco décadas</span>.</h2>
+  <p class="muted">Aaron Forsythe, vice-presidente sênior de design do Magic (em tradução livre)</p>
+  <div class="bottom"><span></span><div class="dots"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i></div></div>
+</section>
+
+<!-- 7 SW UNLIMITED -->
+<section class="slide" id="s6b">
+  <div class="top"><span>@<b>sagarelictcg</b></span><span>6 · e o outro TCG?</span></div>
+  <h2>E o <span class="blue">Star Wars: Unlimited</span>?</h2>
+  <p>Star Wars já tem um TCG oficial, da <b>Fantasy Flight Games</b>. Muita gente achava que isso impedia um set no Magic.</p>
+  <div class="card"><p>O Unlimited segue ativo. A pergunta da vez, levantada pela ICv2: <b class="gold">dois TCGs de Star Wars conseguem conviver?</b></p></div>
+  <div class="bottom"><span></span><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></div></div>
+</section>
+
+<!-- 8 NÃO SABEMOS -->
+<section class="slide" id="s7">
+  <div class="top"><span>@<b>sagarelictcg</b></span><span>7 · ainda não sabemos</span></div>
+  <span class="tag no">❓ SEM CONFIRMAÇÃO</span>
+  <h2>O que ainda é <span class="red">mistério</span></h2>
+  <ul>
+    <li><span class="ic">📛</span>Nome do set</li>
+    <li><span class="ic">📅</span>Data exata de lançamento</li>
+    <li><span class="ic">🃏</span>Cartas, mecânicas e personagens</li>
+    <li><span class="ic">👑</span>Se terá decks de <b class="gold">Commander</b></li>
+    <li><span class="ic">🗝️</span>Secret Lair: há notícias desencontradas</li>
+  </ul>
+  <div class="bottom"><span></span><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i></div></div>
+</section>
+
+<!-- 9 ENGAJAMENTO + FONTES -->
+<section class="slide" id="s8">
+  <div class="top"><span>@<b>sagarelictcg</b></span><span>e você?</span></div>
+  <h2>Quem você quer como <span class="gold">comandante</span>?</h2>
+  <p>Vader? Yoda? Mando com Grogu? Comenta aqui 👇</p>
+  <div class="card src"><p style="font:800 38px 'Inter';margin-bottom:14px">📚 Fontes</p><ul>
+    <li>Draftsim, 08/12/2026 · MTG Rocks · Engadget</li>
+    <li>Yahoo/Tech: colaboração de vários anos (inclui Arena)</li>
+    <li>Wizards: calendário oficial de 2027</li>
+    <li>ICv2: "Can Two Star Wars TCGs Coexist?"</li>
+  </ul><p class="muted" style="font-size:30px;margin-top:12px">links completos na legenda</p></div>
+  <div class="cta">Salva e segue a @sagarelictcg</div>
+  <div class="bottom"><span></span><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></div></div>
+</section>
+
+</body>
+</html>
