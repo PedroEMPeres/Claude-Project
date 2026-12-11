@@ -598,14 +598,19 @@ class Quadro:
             self._preco_pequeno(img, e, t, Ti)
 
     def _preco_pequeno(self, img, e, t, Ti):
-        """Preço pequeno logo depois do golpe (rara, mítica e surpresas)."""
-        if not self._mostra_preco(e):
+        """Preço pequeno logo acima do nome, aparece junto com o rótulo da carta."""
+        if e.get("preco") is None:
             return
-        p0 = Ti + 0.15 if not e["sem_efeito"] else e["T"] + 0.3
-        p1 = max(p0 + 0.8, min(p0 + 2.0, e["rotulo_fim"] + 0.15))
-        if p0 <= t < p1:
-            a = ease_out((t - p0) / 0.2) * (1 - ease_out((t - (p1 - 0.25)) / 0.25))
-            texto(img, (W / 2, Y_TXT + 62), reais(float(e["preco"])), 48, OURO, alpha=a)
+        if not self.L.dados.get("preco_todas", True) and not self._mostra_preco(e):
+            return
+        T = e["T"]
+        fim = e["rotulo_fim"]
+        if T < self.L.t_resultado:
+            fim = min(fim, self.L.t_resultado - 0.15)
+        if T <= t < fim + 0.15:
+            a = ease_out((t - T) / 0.15) * (1 - ease_out((t - fim) / 0.15))
+            destaque = self._mostra_preco(e)
+            texto(img, (W / 2, Y_TXT - 128), reais(float(e["preco"])), 46 if destaque else 38, OURO, alpha=a)
 
     def _mostra_preco(self, e):
         if e.get("preco") is None:
