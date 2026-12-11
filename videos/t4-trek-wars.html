@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>T4 · Star Trek flopou. Star Wars vai salvar o Magic?</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  /* fundo com arte em pixel art + Ken Burns */
+  .bg { position: absolute; inset: 0; overflow: hidden; z-index: 0; }
+  .bg img { position: absolute; height: 100%; left: 50%; top: 0; transform: translateX(-50%);
+    image-rendering: pixelated; animation: kb 14s ease-in-out both; }
+  @keyframes kb { from { transform: translateX(calc(-50% + var(--px, 0px))) scale(1.08) } to { transform: translateX(calc(-50% - var(--px, 0px))) scale(1.22) } }
+  .bg::after { content: ''; position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(8,4,16,.55) 0%, rgba(8,4,16,.15) 30%, rgba(8,4,16,.55) 60%, rgba(8,4,16,.95) 100%); }
+  .bg.dim::after { background: rgba(8,4,16,.78); }
+  .bg.mid::after { background: rgba(8,4,16,.6); }
+  .scanlines { position: absolute; inset: 0; z-index: 4; pointer-events: none;
+    background: repeating-linear-gradient(0deg, rgba(0,0,0,.18) 0 2px, transparent 2px 6px); }
+  .scene > *:not(.bg) { position: relative; z-index: 2; }
+  .scene.lowtext { justify-content: flex-end; padding-bottom: 300px; }
+  .pix { font-family: 'JetBrains Mono', monospace; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; }
+  .shadow { text-shadow: 0 6px 30px #000, 0 2px 4px #000; }
+  .hook { display: flex; align-items: center; gap: 36px; }
+  .hook .old { font: 900 130px 'Inter Display'; color: #cfc3dc; }
+  .hook .arrow { font: 900 110px 'Inter'; color: var(--warn); }
+  .hook .new { font: 900 170px 'Inter Display'; color: var(--accent); }
+  .eq { font: 800 64px 'JetBrains Mono'; background: rgba(0,0,0,.45); padding: 26px 40px; border-radius: 24px; border: 3px solid var(--line); }
+  /* gráfico de linha */
+  .chart { width: 920px; height: 760px; background: rgba(0,0,0,.45); border: 3px solid var(--line); border-radius: 30px; padding: 30px; }
+  .chart svg { width: 100%; height: 100%; overflow: visible; }
+  .draw { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 2.4s ease-out forwards; animation-delay: var(--d, 0s); }
+  @keyframes draw { to { stroke-dashoffset: 0 } }
+  /* barras de queda */
+  .bars { width: 920px; display: flex; flex-direction: column; gap: 26px; }
+  .bar { display: grid; grid-template-columns: 1fr 160px; align-items: center; gap: 20px; text-align: left; }
+  .bar .nm { font: 700 38px 'Inter'; margin-bottom: 10px; }
+  .bar .nm small { color: var(--muted); font-weight: 500; }
+  .bar .track { height: 44px; border-radius: 22px; background: rgba(255,255,255,.1); overflow: hidden; }
+  .bar .fill { height: 100%; border-radius: 22px; background: linear-gradient(90deg, #ff4d6a, #ff9a6a); transform-origin: left; }
+  .bar .pct { font: 900 56px 'Inter Display'; color: var(--warn); text-align: right; }
+  .pending { font: 700 40px 'Inter'; color: var(--accent2); background: rgba(0,0,0,.5); padding: 24px 34px; border-radius: 20px; border: 3px dashed var(--accent2); }
+  .sig { display: flex; flex-direction: column; gap: 30px; width: 100%; }
+  .sig .card { background: rgba(10,5,20,.75); font: 700 50px/1.25 'Inter'; text-align: left; display: flex; gap: 30px; align-items: center; }
+  .num { font: 900 200px/0.9 'Inter Display'; color: var(--accent); text-shadow: 0 0 60px #e8b64c88; }
+  .vote { display: flex; gap: 30px; }
+  .vote div { font: 900 64px 'Inter Display'; padding: 30px 50px; border-radius: 28px; }
+</style>
+</head>
+<body>
+<div id="stage" class="theme-saga" data-dur="70">
+  <div class="scanlines"></div>
+  <div class="handle" style="z-index:5">@<b>sagarelictcg</b></div>
+  <div id="progress-wrap"><div id="progress"></div></div>
+
+  <!-- 1 hook -->
+  <section class="scene" id="s1" data-w="17">
+    <div class="bg mid"><img src="img/starfleet.png" style="--px:60px"></div>
+    <div class="small a-fade shadow" style="color:#fff">Play Booster box · Star Trek</div>
+    <div class="hook shadow">
+      <div class="old a-strike a-up" style="--d:.1s;--d2:1.4s">210</div>
+      <div class="arrow a-pop" style="--d:1.6s">→</div>
+      <div class="new a-pop" style="--d:1.9s">107</div>
+    </div>
+    <div class="small a-fade shadow" style="--d:1.9s;color:#fff">em dólares (US$)</div>
+    <div class="title a-up shadow" style="--d:2.6s">O que aconteceu com<br><span class="acc">Star Trek</span>?</div>
+  </section>
+
+  <!-- 2 MSRP -->
+  <section class="scene" id="s2" data-w="30">
+    <div class="bg dim"><img src="img/starfleet.png" style="--px:-40px"></div>
+    <div class="chip a-pop">📖 o que é</div>
+    <div class="big a-pop pix" style="--d:.2s;font-size:180px">MSRP</div>
+    <div class="txt a-up" style="--d:.6s"><b class="acc">M</b>anufacturer's <b class="acc">S</b>uggested <b class="acc">R</b>etail <b class="acc">P</b>rice</div>
+    <div class="h2 a-up" style="--d:1.4s">= preço sugerido<br>pelo fabricante</div>
+    <div class="eq a-up" style="--d:3s">US$ 6,99 × 30 pacotes<br>= <span class="acc">US$ 209,70</span></div>
+    <div class="small a-fade" style="--d:5.5s">mercado pagando metade → <b class="warn">pouca procura</b></div>
+  </section>
+
+  <!-- 3 gráfico da caixa -->
+  <section class="scene" id="s3" data-w="21">
+    <div class="bg dim"><img src="img/klingon.png" style="--px:50px"></div>
+    <div class="h2 a-up">Play Booster box (US$)</div>
+    <div class="chart a-fade" style="--d:.2s">
+      <svg viewBox="0 0 860 700">
+        <!-- escala: y = 640 - (preço-80)*4 ; 80→640, 210→120 -->
+        <line x1="60" y1="640" x2="840" y2="640" stroke="#ffffff33" stroke-width="3"/>
+        <line x1="60" y1="121" x2="840" y2="121" stroke="#e8b64c" stroke-width="4" stroke-dasharray="16 12"/>
+        <text x="66" y="104" fill="#e8b64c" font-family="Inter" font-weight="800" font-size="34">MSRP ~US$ 210</text>
+        <polyline class="draw" style="--d:.6s" points="80,342 300,334 520,318 800,530" fill="none" stroke="#ff5d6c" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="300" cy="334" r="14" fill="#fff" class="a-pop" style="--d:1.4s"/>
+        <text x="200" y="300" fill="#fff" font-family="Inter" font-weight="800" font-size="40" class="a-fade" style="--d:1.4s">~US$ 155</text>
+        <text x="130" y="690" fill="#b9a6cf" font-family="Inter" font-size="32">ago–out (pré-venda)</text>
+        <circle cx="800" cy="530" r="18" fill="#ff5d6c" class="a-pop" style="--d:3s"/>
+        <text x="560" y="600" fill="#ff5d6c" font-family="Inter Display" font-weight="900" font-size="64" class="a-fade" style="--d:3s">US$ 107</text>
+        <text x="610" y="690" fill="#b9a6cf" font-family="Inter" font-size="32">lançamento</text>
+      </svg>
+    </div>
+    <div class="small a-fade" style="--d:3.4s">fonte: MTG Rocks (TCGplayer)</div>
+  </section>
+
+  <!-- 4 cartas que mais caíram -->
+  <section class="scene" id="s4" data-w="7">
+    <div class="bg dim"><img src="img/klingon.png" style="--px:-60px"></div>
+    <div class="h2 a-up">As cartas foram <span class="warn">junto</span> 📉</div>
+    <div class="bars" id="cardbars"></div>
+    <div class="small a-fade" id="cardsrc" style="--d:2s"></div>
+  </section>
+
+  <!-- 5 sinais -->
+  <section class="scene" id="s5" data-w="24">
+    <div class="bg dim"><img src="img/starfleet.png" style="--px:30px"></div>
+    <div class="h2 a-up">E mais sinais:</div>
+    <div class="sig">
+      <div class="card a-left" style="--d:.4s"><span class="emoji" style="font-size:90px">📦</span><span>Beginner Box de Star Trek <b class="warn">cancelado</b></span></div>
+      <div class="card a-left" style="--d:3s"><span class="emoji" style="font-size:90px">🧑‍💻</span><span>Mark Rosewater: <b class="warn">sem planos atuais</b> de outro set Star Trek</span></div>
+    </div>
+  </section>
+
+  <!-- 6 virada -->
+  <section class="scene lowtext" id="s6" data-w="13">
+    <div class="bg"><img src="img/deathstar.png" style="--px:40px"></div>
+    <div class="small a-fade shadow" style="color:#fff">a próxima aposta:</div>
+    <div class="title a-up shadow" style="--d:.3s"><span class="acc">Star Wars</span> vai salvar<br>o Magic?</div>
+  </section>
+
+  <!-- 7 motivo 1 -->
+  <section class="scene lowtext" id="s7" data-w="22">
+    <div class="bg"><img src="img/jedi.png" style="--px:70px"></div>
+    <div class="chip a-pop" style="background:rgba(0,0,0,.6)">3 motivos para ser diferente</div>
+    <div class="num a-pop" style="--d:.8s">1</div>
+    <div class="h2 a-up shadow" style="--d:1s">chega em 2027, nos<br><span class="acc">50 anos</span> de Star Wars</div>
+  </section>
+
+  <!-- 8 motivo 2 -->
+  <section class="scene lowtext" id="s8" data-w="21">
+    <div class="bg"><img src="img/deathstar.png" style="--px:-50px"></div>
+    <div class="num a-pop">2</div>
+    <div class="h2 a-up shadow" style="--d:.3s">parceria de <span class="acc">vários anos</span><br>com a Lucasfilm</div>
+    <div class="row a-up" style="--d:.9s"><div class="chip" style="background:rgba(0,0,0,.6)">🃏 papel</div><div class="chip" style="background:rgba(0,0,0,.6)">💻 MTG Arena</div></div>
+  </section>
+
+  <!-- 9 motivo 3 -->
+  <section class="scene lowtext" id="s9" data-w="20">
+    <div class="bg"><img src="img/sith.png" style="--px:60px"></div>
+    <div class="num a-pop">3</div>
+    <div class="h2 a-up shadow" style="--d:.3s">Star Wars já tem<br><span class="acc">público de card game</span></div>
+    <div class="txt a-up shadow" style="--d:.9s">Star Wars: Unlimited (Fantasy Flight)<br>segue lançando coleções</div>
+  </section>
+
+  <!-- 10 ressalva -->
+  <section class="scene" id="s10" data-w="10">
+    <div class="bg dim"><img src="img/deathstar.png" style="--px:20px"></div>
+    <div class="emoji a-pop">⚠️</div>
+    <div class="title a-up" style="--d:.2s">Mas calma…</div>
+    <div class="txt a-up" style="--d:.6s">ainda <b class="warn">sem data</b> e <b class="warn">sem cartas</b> reveladas</div>
+  </section>
+
+  <!-- 11 CTA -->
+  <section class="scene lowtext" id="s11" data-w="26">
+    <div class="bg"><img src="img/jedi.png" style="--px:-50px"></div>
+    <div class="h2 a-up shadow">Qual personagem você quer<br>como <span class="acc">comandante</span>? 👇</div>
+    <div class="small a-fade shadow" style="--d:3s;color:#fff">nos stories:</div>
+    <div class="vote a-up" style="--d:3.2s"><div style="background:#1d5fbf">⚔️ JEDI</div><div style="background:#2d6b3a">🟩 BORG</div></div>
+  </section>
+
+  <!-- 12 fontes -->
+  <section class="scene sources" id="s12" data-w="9">
+    <div class="bg dim"><img src="img/starfleet.png"></div>
+    <div class="h2 a-up">📚 Fontes</div>
+    <div class="card a-up" style="--d:.2s;background:rgba(10,5,20,.8)"><ul>
+      <li>MTG Rocks · NerdSnack (preços TCGplayer)</li>
+      <li>Wizards: Star Trek Buyer's Guide</li>
+      <li>CardGamer · GamesRadar · CGMagazine</li>
+      <li>Draftsim · Yahoo Tech · ICv2</li>
+    </ul></div>
+    <div class="small a-fade" style="--d:.6s">links completos na legenda</div>
+    <div class="cta a-pop" style="--d:.9s">Segue a @sagarelictcg</div>
+  </section>
+</div>
+<script>
+  // Dados do gráfico de cartas: preencher só com UMA fonte e UM período.
+  // Formato: {nome, versao, pct (negativo), de, para}
+  const CARDS = [];
+  const CARD_SRC = '';
+  const box = document.getElementById('cardbars');
+  if (!CARDS.length) {
+    box.innerHTML = '<div class="pending a-pop">gráfico aguardando dados de preço<br>(fonte única a confirmar)</div>';
+  } else {
+    const max = Math.max(...CARDS.map(c => Math.abs(c.pct)));
+    box.innerHTML = CARDS.map((c, i) => `
+      <div class="bar a-left" style="--d:${0.2 + i * 0.25}s">
+        <div><div class="nm">${c.nome} <small>${c.versao || ''} · US$ ${c.de} → ${c.para}</small></div>
+          <div class="track"><div class="fill a-grow" style="--d:${0.4 + i * 0.25}s;width:${(Math.abs(c.pct) / max) * 100}%"></div></div></div>
+        <div class="pct">${c.pct}%</div>
+      </div>`).join('');
+    document.getElementById('cardsrc').textContent = 'fonte: ' + CARD_SRC;
+  }
+</script>
+<script src="engine.js"></script>
+</body>
+</html>
