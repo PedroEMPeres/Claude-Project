@@ -102,6 +102,7 @@
   <section class="scene" id="s4" data-w="7">
     <div class="bg dim"><img src="img/klingon.png" style="--px:-60px"></div>
     <div class="h2 a-up">As cartas foram <span class="warn">junto</span> 📉</div>
+    <div class="small a-fade" style="--d:.2s">queda em 30 dias, em dólar</div>
     <div class="bars" id="cardbars"></div>
     <div class="small a-fade" id="cardsrc" style="--d:2s"></div>
   </section>
@@ -111,8 +112,8 @@
     <div class="bg dim"><img src="img/starfleet.png" style="--px:30px"></div>
     <div class="h2 a-up">E mais sinais:</div>
     <div class="sig">
-      <div class="card a-left" style="--d:.4s"><span class="emoji" style="font-size:90px">📦</span><span>Beginner Box de Star Trek <b class="warn">cancelado</b></span></div>
-      <div class="card a-left" style="--d:3s"><span class="emoji" style="font-size:90px">🧑‍💻</span><span>Mark Rosewater: <b class="warn">sem planos atuais</b> de outro set Star Trek</span></div>
+      <div class="card a-left" style="--d:.2s"><span class="emoji" style="font-size:90px">📦</span><span>Beginner Box de Star Trek <b class="warn">cancelado</b></span></div>
+      <div class="card a-left" style="--d:.8s"><span class="emoji" style="font-size:90px">🧑‍💻</span><span>Mark Rosewater: <b class="warn">sem planos atuais</b> de outro set Star Trek</span></div>
     </div>
   </section>
 
@@ -180,8 +181,13 @@
 <script>
   // Dados do gráfico de cartas: preencher só com UMA fonte e UM período.
   // Formato: {nome, versao, pct (negativo), de, para}
-  const CARDS = [];
-  const CARD_SRC = '';
+  const CARDS = [
+    { nome: 'Captain James T. Kirk', versao: 'Showcase · Surge Foil', pct: -47.6, agora: '89,00' },
+    { nome: 'Captain Jean-Luc Picard', versao: 'Showcase · Surge Foil', pct: -45.3, agora: '161,92' },
+    { nome: 'Q, Stacking the Deck', versao: 'Showcase · Surge Foil', pct: -40.3, agora: '49,05' },
+    { nome: 'Steam Vents', versao: 'Showcase · Surge Foil', pct: -21.0, agora: '48,19' },
+  ];
+  const CARD_SRC = 'TCGIndex (preço de mercado TCGplayer, US$), 11/12/2026 · variação em 30 dias · set inteiro: −21,5%';
   const box = document.getElementById('cardbars');
   if (!CARDS.length) {
     box.innerHTML = '<div class="pending a-pop">gráfico aguardando dados de preço<br>(fonte única a confirmar)</div>';
@@ -189,9 +195,9 @@
     const max = Math.max(...CARDS.map(c => Math.abs(c.pct)));
     box.innerHTML = CARDS.map((c, i) => `
       <div class="bar a-left" style="--d:${0.2 + i * 0.25}s">
-        <div><div class="nm">${c.nome} <small>${c.versao || ''} · US$ ${c.de} → ${c.para}</small></div>
+        <div><div class="nm">${c.nome} <small>${c.versao} · hoje US$ ${c.agora}</small></div>
           <div class="track"><div class="fill a-grow" style="--d:${0.4 + i * 0.25}s;width:${(Math.abs(c.pct) / max) * 100}%"></div></div></div>
-        <div class="pct">${c.pct}%</div>
+        <div class="pct">${String(c.pct).replace('.', ',')}%</div>
       </div>`).join('');
     document.getElementById('cardsrc').textContent = 'fonte: ' + CARD_SRC;
   }
