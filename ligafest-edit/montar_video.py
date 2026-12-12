@@ -5,6 +5,7 @@ import subprocess, os, sys
 U = "/root/.claude/uploads/1fd6b972-c817-57eb-b2e1-f406a998e404"
 S = "/tmp/claude-0/s/851000774547/scratchpad"
 OUT = sys.argv[1]
+VO = f"{U}/8a9b4eb9-s_bado__14h24min.m4a"  # narracao gravada
 W, H, FPS = 1080, 1920, 30
 T = 0.35  # duracao das transicoes
 FONT = "/usr/share/fonts/opentype/inter/InterDisplay-BlackItalic.otf"
@@ -85,57 +86,75 @@ def endcard(name, dur):
          "-r", str(FPS), "-t", str(dur), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
          f"{S}/seg/{name}.mp4"])
 
-# ---------------- ROTEIRO (nome, duracao, transicao de ENTRADA no proximo, sfx no inicio) ----------------
+# ---------------- ROTEIRO ----------------
+# Cada segmento: nome, duracao, transicao de saida, sfx, falas [(offset_no_segmento, vo_inicio, vo_fim)], som_original
+# Os tempos vo_* vem da transcricao da narracao (whisper, tempo por palavra).
 segs = []
-def add(name, dur, trans, sfx):
-    segs.append((name, dur, trans, sfx))
+def add(name, dur, trans, sfx, vo=(), orig=None):
+    segs.append(dict(name=name, dur=dur, trans=trans, sfx=sfx, vo=list(vo), orig=orig))
 
-# 1 HOOK - pasta abrindo, ja com o tapete da LigaFest
-add("01_hook", clip("01_hook", PASTA, 0.5, 4.0, 1.6, caption(["O QUE EU TROUXE", "DA LIGA FEST?"], y=1300)), "fadewhite", "boom")
-# 2 selfie no painel
-photo("02_selfie", IMG["selfie"], 2.6, caption(["LIGA FEST 2026"], y=230), zoom=(1.0, 1.15)); add("02_selfie", 2.6, "slideleft", "whoosh")
-# 3 cartas novas na mao (pasta)
-add("03_mao", clip("03_mao", PASTA, 4.0, 5.0, 1.4, caption(["SINGLES DE AVATAR"], y=1500)), "circleopen", "whoosh")
-# 4 compras / trocas no evento
-photo("04_epic", IMG["epic"], 2.8, caption(["TROCAS & COMPRAS"], y=230)); add("04_epic", 2.8, "slideup", "whoosh")
-# 5 colocando carta na pasta
-add("05_pasta", clip("05_pasta", PASTA, 54.0, 6.0, 1.6, []), "wipeleft", "whoosh")
-# 6-8 cartas assinadas (sequencia rapida, "flash" de camera)
-photo("06_monteiro", IMG["monteiro"], 2.6, caption(["ASSINADAS NA HORA", "CAIO MONTEIRO"], y=200), zoom=(1.05, 1.18)); add("06_monteiro", 2.6, "fadewhite", "shutter")
-photo("07_storm", IMG["storm"], 2.2, caption(["FILIPE PAGLIUSO"], y=200), zoom=(1.25, 1.45)); add("07_storm", 2.2, "fadewhite", "shutter")
-photo("08_leo", IMG["leo"], 2.2, caption(["LEONARDO SANTANNA"], y=200), zoom=(1.0, 1.12), rot="ccw"); add("08_leo", 2.2, "fadewhite", "shutter")
-# 9 pasta de novo
-add("09_pasta", clip("09_pasta", PASTA, 64.0, 6.0, 1.6, []), "slideright", "whoosh")
-# 10-11 brindes
-photo("10_kit", IMG["kit"], 2.6, caption(["BRINDES"], y=1560)); add("10_kit", 2.6, "zoomin", "pop")
-photo("11_gem", IMG["gem"], 2.2, caption(["+ KIT DA GEM"], y=1560)); add("11_gem", 2.2, "slideleft", "pop")
-# 12-13 Pikachus 30 anos
-add("12_evento", clip("12_evento", EVENTO, 2.0, 8.0, 1.6, caption(["MISSÃO PIKACHU 30 ANOS"], y=230, size=66)), "radial", "whoosh")
-photo("13_pika", IMG["pika"], 3.0, caption(["COMPLETA!"], y=860, size=120), zoom=(1.0, 1.1)); add("13_pika", 3.0, "fadewhite", "ding")
-# 14-15 fechamento na pasta de Avatar
-add("14_pasta", clip("14_pasta", PASTA, 110.0, 8.0, 1.6, caption(["MAS O PRINCIPAL..."], y=230)), "smoothup", "whoosh")
-add("15_pasta", clip("15_pasta", PASTA, 128.0, 16.0, 2.0, []), "fade", "riser")
-endcard("16_end", 3.0); add("16_end", 3.0, None, "boom")
+def clipd(name, src, ss, dur, speed, texts):
+    clip(name, src, ss, dur * speed, speed, texts)
+    return dur
+
+# 1 HOOK: "O que eu trouxe da LigaFest?"
+add("01_hook", clipd("01_hook", PASTA, 0.5, 2.5, 1.6, caption(["O QUE EU TROUXE", "DA LIGA FEST?"], y=1300)),
+    "fadewhite", "boom", vo=[(0.3, 3.00, 4.90)])
+# 2 selfie: "hoje foi o dia do evento."  (cortado o "Bom,")
+photo("02_selfie", IMG["selfie"], 2.0, caption(["LIGA FEST 2026"], y=230), zoom=(1.0, 1.15))
+add("02_selfie", 2.0, "slideleft", "whoosh", vo=[(0.25, 5.80, 6.90)])
+# 3 cartas na mao: "Eu voltei com o motivo desse perfil existir, que sao as singles de Avatar."
+add("03_mao", clipd("03_mao", PASTA, 4.0, 3.9, 1.4, caption(["SINGLES DE AVATAR"], y=1500, start=2.6)),
+    "circleopen", "whoosh", vo=[(0.25, 7.25, 10.60)])
+# 4 trocas/compras: "Eu rodei o evento inteiro, troquei e comprei."
+photo("04_epic", IMG["epic"], 3.25, caption(["TROCAS & COMPRAS"], y=230, start=1.2))
+add("04_epic", 3.25, "slideup", "whoosh", vo=[(0.25, 11.05, 13.75)])
+# 5 respiro na pasta (som original do sleeve)
+add("05_pasta", clipd("05_pasta", PASTA, 54.5, 2.4, 1.0, []), "wipeleft", "whoosh", orig=(54.5, 1.0))
+# 6-8 assinadas, cada foto entra no nome do artista (cortado "E bom," e "Por exemplo,")
+photo("06_monteiro", IMG["monteiro"], 3.6, caption(["ASSINADAS NA HORA"], y=200) +
+      caption(["CAIO MONTEIRO"], y=336, color=PURPLE, start=2.5), zoom=(1.05, 1.18))
+add("06_monteiro", 3.6, "fadewhite", "shutter", vo=[(0.25, 15.55, 17.75), (2.55, 18.78, 19.62)])
+photo("07_storm", IMG["storm"], 1.9, caption(["FILIPE PAGLIUSO"], y=200), zoom=(1.25, 1.45))
+add("07_storm", 1.9, "fadewhite", "shutter", vo=[(0.3, 19.62, 20.90)])
+photo("08_leo", IMG["leo"], 2.1, caption(["LEONARDO SANTANNA"], y=200), zoom=(1.0, 1.12), rot="ccw")
+add("08_leo", 2.1, "fadewhite", "shutter", vo=[(0.3, 20.95, 22.45)])
+# 9 respiro na pasta
+add("09_pasta", clipd("09_pasta", PASTA, 88.0, 2.4, 1.0, []), "slideright", "whoosh", orig=(88.0, 1.0))
+# 10-11 brindes: "eu voltei carregado de brindes, tipo o kit da LigaFest" / "e o da GEM."
+photo("10_kit", IMG["kit"], 3.6, caption(["BRINDES"], y=1560) + caption(["KIT LIGA FEST"], y=1696, color=PURPLE, start=2.2))
+add("10_kit", 3.6, "zoomin", "pop", vo=[(0.25, 23.70, 25.40), (2.05, 26.00, 27.35)])
+photo("11_gem", IMG["gem"], 1.6, caption(["+ KIT DA GEM"], y=1560))
+add("11_gem", 1.6, "slideleft", "pop", vo=[(0.25, 27.35, 28.30)])
+# 12-13 Pikachus: "E a missao do dia," / "completei os Pikachu de 30 anos tambem."
+add("12_evento", clipd("12_evento", EVENTO, 2.0, 2.4, 1.6, caption(["MISSÃO PIKACHU 30 ANOS"], y=230, size=66)),
+    "fadewhite", "whoosh", vo=[(0.25, 28.65, 30.45)])
+photo("13_pika", IMG["pika"], 2.9, caption(["COMPLETA!"], y=860, size=120, start=0.3), zoom=(1.0, 1.1))
+add("13_pika", 2.9, "smoothup", "ding", vo=[(0.2, 30.45, 32.60)])
+# 14-15 fechamento: "Mas o principal mesmo e isso aqui." / "Cada carta de Avatar ... Sagarelic."
+add("14_pasta", clipd("14_pasta", PASTA, 110.0, 2.3, 1.6, caption(["MAS O PRINCIPAL..."], y=230)),
+    "fade", "whoosh", vo=[(0.25, 32.95, 34.65)])
+add("15_pasta", clipd("15_pasta", PASTA, 128.0, 6.3, 2.0, []), "fade", "riser", vo=[(0.15, 34.75, 40.60)])
+# 16 end card: "Segue ai pra ve-la crescer. Valeu."
+endcard("16_end", 3.4)
+add("16_end", 3.4, None, "boom", vo=[(0.2, 40.95, 43.90)])
 
 # ---------------- MONTAGEM COM XFADE ----------------
-inputs, fc, t_acc, starts = [], [], 0.0, []
-for i, (name, dur, trans, sfx) in enumerate(segs):
-    inputs += ["-i", f"{S}/seg/{name}.mp4"]
-    starts.append(0.0 if i == 0 else t_acc - T)
-    t_acc = (dur if i == 0 else t_acc + dur - T)
-prev = "[0:v]"
-acc = segs[0][1]
-for i in range(1, len(segs)):
-    trans = segs[i - 1][2]
-    off = acc - T
-    lab = f"[x{i}]"
-    fc.append(f"{prev}[{i}:v]xfade=transition={trans}:duration={T}:offset={off:.3f}{lab}")
-    prev, acc = lab, acc + segs[i][1] - T
+inputs, fc, starts = [], [], []
+acc = 0.0
+for i, s in enumerate(segs):
+    inputs += ["-i", f"{S}/seg/{s['name']}.mp4"]
+    starts.append(0.0 if i == 0 else acc - T)
+    acc = s["dur"] if i == 0 else acc + s["dur"] - T
 total = acc
-# marca d'agua discreta
+prev, acc = "[0:v]", segs[0]["dur"]
+for i in range(1, len(segs)):
+    lab = f"[x{i}]"
+    fc.append(f"{prev}[{i}:v]xfade=transition={segs[i-1]['trans']}:duration={T}:offset={acc - T:.3f}{lab}")
+    prev, acc = lab, acc + segs[i]["dur"] - T
 fc.append(f"{prev}drawtext=fontfile={FONT2}:text='SAGARELIC TCG':fontsize=34:fontcolor=white@0.55:x=(W-tw)/2:y=H-110[v]")
 
-# ---------------- EFEITOS SONOROS (sinteticos) ----------------
+# ---------------- AUDIO: narracao + SFX + som original ----------------
 SFX = {
     "whoosh": "anoisesrc=color=pink:d=0.45:a=0.9,highpass=f=400,lowpass=f=5000,afade=t=in:d=0.25:curve=exp,afade=t=out:st=0.25:d=0.2,volume=0.7",
     "boom": "aevalsrc='0.9*sin(2*PI*(70-30*t)*t)*exp(-4*t)':d=1.2:s=48000,lowpass=f=300,volume=1.4",
@@ -144,27 +163,66 @@ SFX = {
     "ding": "aevalsrc='0.35*(sin(2*PI*1318*t)+sin(2*PI*1760*t)+0.5*sin(2*PI*2637*t))*exp(-3.5*t)':d=1.4:s=48000",
     "riser": "anoisesrc=color=pink:d=2.2:a=0.6,highpass=f=800,afade=t=in:d=2.1:curve=exp,afade=t=out:st=2.1:d=0.1,volume=0.6",
 }
-a_parts, a_labels = [], []
-for i, (name, dur, trans, sfx) in enumerate(segs):
-    if not sfx:
+SFX_VOL = 0.45  # efeitos mais baixos pra nao brigar com a voz
+STEREO = "aformat=sample_rates=48000:channel_layouts=stereo"
+n_vid = len(segs)
+inputs += ["-i", VO]
+vo_idx = n_vid
+a_labels = []
+# narracao tratada uma vez e dividida em pedacos
+pieces = [(i, off, a, b) for i, s in enumerate(segs) for (off, a, b) in s["vo"]]
+fc.append(f"[{vo_idx}:a]highpass=f=80,acompressor=threshold=0.1:ratio=3:attack=5:release=120:makeup=2,{STEREO},"
+          f"asplit={len(pieces)}" + "".join(f"[vos{k}]" for k in range(len(pieces))))
+for k, (i, off, a, b) in enumerate(pieces):
+    ms = int((starts[i] + off) * 1000)
+    fc.append(f"[vos{k}]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.03,afade=t=out:st={b - a - 0.06:.3f}:d=0.06,"
+              f"adelay={ms}|{ms}[vo{k}]")
+    a_labels.append(f"[vo{k}]")
+# som original do sleeve nos respiros
+for i, s in enumerate(segs):
+    if not s["orig"]:
+        continue
+    ss, spd = s["orig"]
+    inputs += ["-ss", str(ss), "-t", str(s["dur"] * spd), "-i", PASTA]
+    idx = len([x for x in inputs if x == "-i"]) - 1
+    ms = int(starts[i] * 1000)
+    fc.append(f"[{idx}:a]atempo={spd},{STEREO},volume=1.6,afade=t=in:d=0.2,afade=t=out:st={s['dur'] - 0.3:.3f}:d=0.3,"
+              f"adelay={ms}|{ms}[or{i}]")
+    a_labels.append(f"[or{i}]")
+for i, s in enumerate(segs):
+    if not s["sfx"]:
         continue
     st = starts[i]
-    if sfx == "riser":  # sobe ate o corte do end card
+    if s["sfx"] == "riser":
         st = starts[i + 1] - 2.1
-    if sfx in ("whoosh",):
-        st = max(0, st - 0.2)  # whoosh centrado na transicao
+    if s["sfx"] == "whoosh":
+        st = max(0, st - 0.2)
     ms = int(st * 1000)
-    a_parts.append(f"{SFX[sfx]},aformat=sample_rates=48000:channel_layouts=stereo,adelay={ms}|{ms}[a{i}]")
-    a_labels.append(f"[a{i}]")
-fc += a_parts
-fc.append(f"{''.join(a_labels)}amix=inputs={len(a_labels)}:normalize=0,apad,atrim=duration={total:.3f},alimiter=limit=0.9[a]")
+    fc.append(f"{SFX[s['sfx']]},{STEREO},volume={SFX_VOL},adelay={ms}|{ms}[sf{i}]")
+    a_labels.append(f"[sf{i}]")
+fc.append(f"anullsrc=r=48000:cl=stereo:d={total:.3f}[base]")
+fc.append(f"[base]{''.join(a_labels)}amix=inputs={len(a_labels) + 1}:duration=first:normalize=0,"
+          f"alimiter=limit=0.9[a]")
 
-run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]",
-     "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-profile:v", "high", "-level", "4.2", "-c:a", "aac", "-b:a", "192k",
-     "-movflags", "+faststart", OUT])
+# video e audio em passos separados (no mesmo grafo o ffmpeg acumula buffer e trava)
+vid_in = inputs[: 2 * n_vid]
+aud_in = inputs[2 * n_vid:]
+vfc = [x for x in fc if x.endswith("[v]") or "xfade=" in x]
+afc = [x for x in fc if x not in vfc]
+def shift(chain):  # reindexa entradas de audio para comecar em 0
+    import re
+    return re.sub(r"\[(\d+):a\]", lambda m: f"[{int(m.group(1)) - n_vid}:a]", chain)
+run(["ffmpeg", "-v", "error", "-y", *vid_in, "-filter_complex", ";".join(vfc), "-map", "[v]",
+     "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-profile:v", "high", "-level", "4.2",
+     f"{S}/v_only.mp4"])
+run(["ffmpeg", "-v", "error", "-y", *aud_in, "-filter_complex", ";".join(shift(x) for x in afc), "-map", "[a]", "-t", f"{total:.3f}",
+     "-c:a", "pcm_s16le", f"{S}/a_only.wav"])
+run(["ffmpeg", "-v", "error", "-y", "-i", f"{S}/v_only.mp4", "-i", f"{S}/a_only.wav", "-map", "0:v", "-map", "1:a",
+     "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", OUT])
 
 with open(f"{S}/timeline.txt", "w") as f:
-    for (name, dur, trans, sfx), st in zip(segs, starts):
-        f.write(f"{st:6.2f}s  {name:12s} {dur:4.1f}s  sfx={sfx}  -> {trans}\n")
+    for s, st in zip(segs, starts):
+        falas = " ".join(f"[{st + o:5.2f}s <- vo {a:.2f}-{b:.2f}]" for o, a, b in s["vo"])
+        f.write(f"{st:6.2f}s  {s['name']:12s} {s['dur']:4.2f}s  sfx={s['sfx']}  {falas}\n")
     f.write(f"TOTAL {total:.2f}s\n")
 print(open(f"{S}/timeline.txt").read())

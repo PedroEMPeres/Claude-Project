@@ -68,3 +68,36 @@ O rascunho já tem whoosh, boom, clique de câmera, pop, ding e riser **sintéti
 - `ligafest-rascunho.mp4`: o corte montado (sem voz e sem música, com SFX provisórios).
 - `previa-frames.jpg`: 12 frames do corte.
 - `montar_video.py`: o script que monta o vídeo (ffmpeg). Mude os tempos/textos na seção ROTEIRO e rode de novo.
+
+---
+
+## Versão com narração: `ligafest-com-voz.mp4` (41 s)
+
+A narração gravada foi transcrita (tempo de cada palavra), cortada em frases e encaixada em cada cena. Os segmentos foram re-cronometrados para acompanhar a fala.
+
+- Cortados: "Bom," (2x), "E bom," e "Por exemplo,", pra deixar mais ágil.
+- A foto de cada artista entra quando você fala o nome (Caio ~14,9 s · Filipe ~15,9 s · Leonardo ~17,6 s).
+- "COMPLETA!" aparece em "completei"; "KIT LIGA FEST" em "kit da LigaFest".
+- Respiros (10,3 s e 18,9 s): só o som original do sleeve, sem fala.
+- Voz com filtro passa-alta e compressão leve; efeitos sonoros ~55% mais baixos que antes pra não brigar com a voz.
+
+| Tempo | Cena | Fala |
+|---|---|---|
+| 0:00 | Pasta abrindo | "O que eu trouxe da LigaFest?" |
+| 0:02 | Selfie no painel | "Hoje foi o dia do evento." |
+| 0:04 | Cartas na mão | "Eu voltei com o motivo desse perfil existir…" |
+| 0:07 | Epic One | "Eu rodei o evento inteiro, troquei e comprei." |
+| 0:10 | Pasta (respiro) | — |
+| 0:12 | Caio Monteiro | "E ainda assinei cartas… o Caio Monteiro," |
+| 0:15 | Filipe Pagliuso | "Felipe Pagliuso" |
+| 0:17 | Leonardo Santanna | "e o Leonardo Santana." |
+| 0:19 | Pasta (respiro) | — |
+| 0:21 | Kit Liga Fest | "Eu voltei carregado de brindes, tipo o kit da LigaFest" |
+| 0:24 | Kit GEM | "e o da GEM." |
+| 0:25 | Vídeo Pikachus | "E a missão do dia," |
+| 0:27 | Pasta Pikachus | "completei os Pikachu de 30 anos também." |
+| 0:30 | Pasta Avatar | "Mas o principal mesmo é isso aqui." |
+| 0:32 | Pasta acelerada | "Cada carta de Avatar que entra nessa pasta…" |
+| 0:38 | End card | "Segue aí pra ver ela crescer. Valeu." |
+
+Ainda dá pra colocar uma música de fundo baixinha (~15%) e legendas automáticas no CapCut.
