@@ -160,7 +160,7 @@ fc += a_parts
 fc.append(f"{''.join(a_labels)}amix=inputs={len(a_labels)}:normalize=0,apad,atrim=duration={total:.3f},alimiter=limit=0.9[a]")
 
 run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]",
-     "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-c:a", "aac", "-b:a", "192k",
+     "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-profile:v", "high", "-level", "4.2", "-c:a", "aac", "-b:a", "192k",
      "-movflags", "+faststart", OUT])
 
 with open(f"{S}/timeline.txt", "w") as f:
