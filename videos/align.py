@@ -7,6 +7,7 @@ ANCHORS = {
  "T1": ["", "e pode vir", "a carta no", "o gavin", "e tem quem", "e voce", "as fontes"],
  "T2": ["", "a play booster", "segundo o", "e a collector", "pra quem joga", "e ai hora", "as fontes"],
  "T4": ["", "esse 210", "antes do lancamento", "e as cartas", "e o mark", "agora a proxima", "tres motivos", "2 nao e", "tres star", "mas calma", "e voce qual", "as fontes"],
+ "C6": ["", "a denuncia saiu", "168 desses", "quem levantou", "num artigo da", "e tudo comecou", "mas atencao", "e existe outra", "em muitos dados", "mas benford", "ciencia se corrige"],
  "T3": ["", "no modern", "o motivo foi", "no pioneer", "com o meta", "qual deck", "as fontes"],
 }
 norm = lambda s: re.sub(r"[^a-z0-9 ]", "", unicodedata.normalize("NFKD", s.lower()).encode("ascii", "ignore").decode())
