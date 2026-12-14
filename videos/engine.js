@@ -40,6 +40,8 @@
     // animações globais (fora das cenas), ex.: barra de progresso
     document.querySelectorAll('.global').forEach(g =>
       g.getAnimations({ subtree: true }).forEach(an => { an.pause(); an.currentTime = t * 1000; }));
+    // ganchos para animações em JS (recebem o tempo global e o início de cada cena)
+    (window.SEEK_HOOKS || []).forEach(h => h(t, starts, scenes.map(x => x.id)));
     const bar = document.getElementById('progress');
     if (bar) bar.style.transform = `scaleX(${Math.min(1, t / total)})`;
   }

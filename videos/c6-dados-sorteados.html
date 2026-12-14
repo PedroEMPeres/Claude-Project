@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>C6 · Dados sorteados na ciência</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  /* ---- prints de notícia com zoom e destaque ---- */
+  .print { width: 960px; height: var(--h, 600px); border-radius: 26px; overflow: hidden; position: relative;
+    box-shadow: 0 30px 80px #000c, 0 0 0 4px rgba(45,226,196,.4); background: #fff; }
+  .print .in { position: absolute; left: 0; top: 0; transform-origin: 0 0;
+    animation: pz var(--zt, 3s) cubic-bezier(.45,0,.2,1) both; animation-delay: var(--zd, .3s); }
+  @keyframes pz { from { transform: translate(var(--x0), var(--y0)) scale(var(--s0)) } to { transform: translate(var(--x1), var(--y1)) scale(var(--s1)) } }
+  .print img { display: block; }
+  .hl { position: absolute; background: rgba(255,210,63,.55); mix-blend-mode: multiply; border-radius: 6px;
+    transform-origin: left; animation: grow .6s ease-out both; animation-delay: var(--d, 1s); }
+  .box { position: absolute; border: 8px solid #ff3d5a; border-radius: 14px; animation: pop .5s cubic-bezier(.3,1.6,.4,1) both; animation-delay: var(--d, 1s); }
+  .src-tag { font: 700 32px 'Inter'; color: var(--muted); }
+  .src-tag b { color: var(--accent); }
+  .counter { font: 900 260px/1 'Inter Display'; color: var(--accent); letter-spacing: -8px; }
+  .hbars { width: 920px; display: flex; flex-direction: column; gap: 30px; }
+  .hb { display: grid; grid-template-columns: 1fr 130px; gap: 20px; align-items: center; text-align: left; }
+  .hb .nm { font: 800 44px 'Inter'; margin-bottom: 10px; }
+  .hb .t { height: 56px; border-radius: 16px; background: linear-gradient(90deg, var(--accent), #8affea); transform-origin: left; }
+  .hb .v { font: 900 80px 'Inter Display'; color: var(--accent2); text-align: right; }
+  .code { width: 940px; font: 600 40px/1.55 'JetBrains Mono'; background: #050b14; border: 3px solid #1d3a5c; border-radius: 26px; padding: 34px 40px; text-align: left; white-space: pre; color: #cfe6ff; }
+  .code .k { color: #ff9ad5; } .code .n { color: #ffd23f; } .code .o { color: #2de2c4; }
+  .eq { font: 900 120px 'Inter Display'; color: var(--accent2); }
+  .why { display: flex; flex-direction: column; gap: 26px; width: 100%; }
+  .why .card { display: flex; gap: 28px; align-items: center; text-align: left; font: 700 48px/1.25 'Inter'; }
+  /* ---- simulação de Benford ---- */
+  .sim { display: flex; gap: 24px; width: 980px; }
+  .panel { flex: 1; min-width: 0; background: rgba(255,255,255,.05); border: 3px solid var(--line); border-radius: 28px; padding: 26px 22px 20px; display: flex; flex-direction: column; gap: 14px; }
+  .panel h3 { font: 800 32px/1.2 'Inter'; } .panel small { font: 500 28px 'Inter'; color: var(--muted); }
+  .bins { position: relative; height: 520px; display: flex; align-items: flex-end; gap: 8px; border-bottom: 3px solid #ffffff44; }
+  .bin { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; position: relative; }
+  .bin .b { width: 100%; border-radius: 10px 10px 0 0; background: linear-gradient(var(--c1), var(--c2)); height: 0; }
+  .bin .p { font: 800 20px 'Inter'; color: var(--fg); margin-bottom: 6px; min-height: 28px; }
+  .bin .exp { position: absolute; left: -4px; right: -4px; height: 6px; background: var(--accent2); border-radius: 3px; box-shadow: 0 0 12px var(--accent2); }
+  .digits { display: flex; gap: 8px; } .digits span { flex: 1; text-align: center; font: 900 34px 'Inter Display'; }
+  .ticker { font: 700 34px 'JetBrains Mono'; color: var(--accent); height: 52px; }
+  .ticker b { color: var(--accent2); font-size: 52px; }
+  .legend { font: 600 30px 'Inter'; color: var(--muted); }
+  .legend i { display: inline-block; width: 40px; height: 6px; background: var(--accent2); vertical-align: middle; margin-right: 10px; border-radius: 3px; }
+  .simtag { font: 800 28px 'Inter'; color: #0a1729; background: var(--accent2); padding: 8px 18px; border-radius: 999px; }
+</style>
+</head>
+<body>
+<div id="stage" class="theme-reagentes" data-dur="75">
+  <div class="bgfx global">
+    <i style="left:8%;--d:-2s"></i><i style="left:22%;--d:-9s"></i><i style="left:37%;--d:-5s"></i>
+    <i style="left:55%;--d:-12s"></i><i style="left:71%;--d:-3s"></i><i style="left:88%;--d:-7s"></i>
+  </div>
+  <div class="handle">@<b>reagentes_educa</b></div>
+  <div id="progress-wrap"><div id="progress"></div></div>
+
+  <!-- 1 gancho -->
+  <section class="scene" id="s1" data-w="14">
+    <div class="counter a-pop">500</div>
+    <div class="h2 a-up" style="--d:.3s">artigos com dados<br><span class="acc2">sorteados por computador?</span></div>
+    <div class="print a-up" style="--d:.8s;--h:330px">
+      <div class="in" style="--x0:-19px;--y0:-19px;--s0:.96;--x1:-30px;--y1:-36px;--s1:1.22;--zd:1.4s">
+        <img src="prints/mlq-top.png">
+        <div class="hl" style="--d:2.4s;left:36px;top:40px;width:724px;height:78px"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 imprensa -->
+  <section class="scene" id="s2" data-w="10">
+    <div class="src-tag a-fade">a denúncia se espalhou · <b>Wccftech</b>, 13/12/2026</div>
+    <div class="print a-pop" style="--h:620px">
+      <div class="in" style="--x0:0px;--y0:0px;--s0:.889;--x1:-28px;--y1:-30px;--s1:.99;--zd:.4s">
+        <img src="prints/wcc-top.png">
+        <div class="hl" style="--d:1.6s;left:30px;top:44px;width:960px;height:96px;mix-blend-mode:screen;background:rgba(255,210,63,.35)"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 revistas -->
+  <section class="scene" id="s3" data-w="22">
+    <div class="h2 a-up">Onde estão os casos</div>
+    <div class="hbars">
+      <div class="hb a-left" style="--d:.3s"><div><div class="nm">Nature Communications</div><div class="t a-grow" style="--d:.5s;width:100%"></div></div><div class="v">168</div></div>
+      <div class="hb a-left" style="--d:2.2s"><div><div class="nm">PLOS One</div><div class="t a-grow" style="--d:2.4s;width:28%"></div></div><div class="v">47</div></div>
+      <div class="hb a-left" style="--d:3.4s"><div><div class="nm">Nature</div><div class="t a-grow" style="--d:3.6s;width:12%"></div></div><div class="v">20</div></div>
+    </div>
+    <div class="small a-fade" style="--d:4.4s">de ~500 artigos sinalizados · fonte: Blacklight via MLQ.ai</div>
+  </section>
+
+  <!-- 4 semente -->
+  <section class="scene" id="s4" data-w="50">
+    <div class="chip a-pop">🔍 Blacklight vasculhou <b class="acc">+1 milhão</b> de artigos</div>
+    <div class="h2 a-up" style="--d:.4s">O truque: a <span class="acc2">semente</span></div>
+    <div class="code a-up" style="--d:.9s"><span class="k">np.random.seed</span>(<span class="n">42</span>)
+np.random.randn(<span class="n">3</span>)
+<span class="o a-fade" style="--d:2.2s">→  0.4967  -0.1383   0.6477</span>
+
+<span class="k">np.random.seed</span>(<span class="n">42</span>)
+np.random.randn(<span class="n">3</span>)
+<span class="o a-fade" style="--d:3.6s">→  0.4967  -0.1383   0.6477</span></div>
+    <div class="txt a-up" style="--d:4.2s">mesma semente = <b class="acc">mesma sequência</b>, sempre</div>
+  </section>
+
+  <!-- 5 exemplo PLOS -->
+  <section class="scene" id="s5" data-w="40">
+    <div class="src-tag a-fade">exemplo citado pela Blacklight · <b>MLQ.ai</b></div>
+    <div class="print a-pop" style="--h:380px">
+      <div class="in" style="--x0:-19px;--y0:-1310px;--s0:.96;--x1:-26px;--y1:-1560px;--s1:1.17;--zd:.6s">
+        <img src="prints/mlq-top.png">
+        <div class="hl" style="--d:2s;left:36px;top:1424px;width:760px;height:26px"></div>
+        <div class="hl" style="--d:3s;left:36px;top:1452px;width:800px;height:26px"></div>
+        <div class="hl" style="--d:5s;left:36px;top:1480px;width:470px;height:26px"></div>
+      </div>
+    </div>
+    <div class="txt a-up" style="--d:1.2s">oxigênio de <b class="acc">15 atletas</b> = semente 42 × 0,25 + 3,58</div>
+    <div class="small a-fade" style="--d:2.4s">igual até a <b class="acc2">14ª casa decimal</b></div>
+    <div class="eq a-pop" style="--d:5.4s">1 em 10²⁰⁰</div>
+  </section>
+
+  <!-- 6 PubPeer / gráfico -->
+  <section class="scene" id="s6" data-w="25">
+    <div class="src-tag a-fade">como começou · <b>Glonce</b>, 12/12/2026</div>
+    <div class="print a-pop" style="--h:600px">
+      <div class="in" style="--x0:-10px;--y0:-40px;--s0:.96;--x1:-12px;--y1:-345px;--s1:1.23;--zd:.5s">
+        <img src="prints/glonce-top.png">
+        <div class="box" style="--d:2s;left:62px;top:392px;width:306px;height:246px"></div>
+        <div class="box" style="--d:2.8s;left:362px;top:392px;width:306px;height:246px;border-color:#2de2c4"></div>
+      </div>
+    </div>
+    <div class="txt a-up" style="--d:2.4s"><b class="warn">sequência da semente 42</b> × <b class="acc">gráfico publicado</b></div>
+    <div class="small a-fade" style="--d:3.4s">um comentário anônimo no PubPeer mostrou que eram a mesma sequência</div>
+  </section>
+
+  <!-- 7 não é prova -->
+  <section class="scene" id="s7" data-w="36">
+    <div class="chip a-pop" style="border-color:var(--warn)">⚠️ <b class="warn">não é fraude comprovada</b></div>
+    <div class="print a-up" style="--d:.3s;--h:230px">
+      <div class="in" style="--x0:-19px;--y0:-950px;--s0:.96;--x1:-26px;--y1:-1180px;--s1:1.17;--zd:.6s">
+        <img src="prints/mlq-top.png">
+        <div class="hl" style="--d:1.6s;left:36px;top:1030px;width:800px;height:26px"></div>
+        <div class="hl" style="--d:2.2s;left:36px;top:1058px;width:700px;height:26px"></div>
+      </div>
+    </div>
+    <div class="small a-fade" style="--d:1.8s">“Não sabemos como esses números foram parar em cada artigo, e não fazemos afirmações sobre intenção.” · Blacklight</div>
+    <div class="why">
+      <div class="card a-left" style="--d:4s"><span class="emoji" style="font-size:80px">📝</span>dados provisórios nunca trocados</div>
+      <div class="card a-left" style="--d:5s"><span class="emoji" style="font-size:80px">🖥️</span>simulações não declaradas</div>
+      <div class="card a-left" style="--d:6s"><span class="emoji" style="font-size:80px">💾</span>dados perdidos</div>
+    </div>
+  </section>
+
+  <!-- 8 Benford -->
+  <section class="scene" id="s8" data-w="13">
+    <div class="emoji a-pop">🔢</div>
+    <div class="small a-fade" style="--d:.2s">outra ferramenta clássica</div>
+    <div class="title a-up" style="--d:.4s">Lei de <span class="acc">Benford</span></div>
+  </section>
+
+  <!-- 9 simulação -->
+  <section class="scene" id="s9" data-w="52">
+    <div class="row"><span class="simtag">SIMULAÇÃO</span><span class="h2" style="font-size:60px">Primeiro dígito</span></div>
+    <div class="sim">
+      <div class="panel" style="--c1:#2de2c4;--c2:#13866f">
+        <h3>📈 dados que crescem multiplicando</h3><small>ex.: população de cidades</small>
+        <div class="ticker" id="tkA"></div>
+        <div class="bins" id="binsA"></div>
+        <div class="digits"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></div>
+      </div>
+      <div class="panel" style="--c1:#ff7b8a;--c2:#a3253e">
+        <h3>✍️ números inventados</h3><small>dígitos espalhados por igual</small>
+        <div class="ticker" id="tkB"></div>
+        <div class="bins" id="binsB"></div>
+        <div class="digits"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></div>
+      </div>
+    </div>
+    <div class="legend"><i></i>curva de Benford: 1 → 30,1% … 9 → 4,6%</div>
+  </section>
+
+  <!-- 10 limites -->
+  <section class="scene" id="s10" data-w="27">
+    <div class="h2 a-up">Benford também <span class="warn">não é prova</span></div>
+    <div class="why">
+      <div class="card a-left" style="--d:.6s"><span class="emoji" style="font-size:80px">📏</span>só vale para dados que variam em várias ordens de grandeza</div>
+      <div class="card a-left" style="--d:2.4s"><span class="emoji" style="font-size:80px">🔎</span>desvio = sinal para olhar mais de perto</div>
+    </div>
+  </section>
+
+  <!-- 11 fecho -->
+  <section class="scene sources" id="s11" data-w="15">
+    <div class="h2 a-up">Ciência se corrige com <span class="acc">mais ciência</span> 🔬</div>
+    <div class="card a-up" style="--d:.3s"><ul>
+      <li>MLQ.ai · Wccftech · Glonce (dez/2026)</li>
+      <li>Blacklight: relatório sobre RNG não declarado</li>
+      <li>Durtschi et al. (2004): lei de Benford</li>
+      <li>animação de Benford: dados simulados</li>
+    </ul></div>
+    <div class="small a-fade" style="--d:.6s">📚 links completos na legenda</div>
+    <div class="cta a-pop" style="--d:.9s">Segue o @reagentes_educa</div>
+  </section>
+</div>
+<script>
+  // ---------- simulação de Benford (determinística, semente fixa) ----------
+  function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a);
+    t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  const N = 400, rA = mulberry32(7), rB = mulberry32(11);
+  const A = Array.from({ length: N }, () => Math.round(Math.pow(10, 1 + rA() * 5)));      // log-uniforme 10 … 1.000.000
+  const B = Array.from({ length: N }, () => 100 + Math.floor(rB() * 900));                // 100 … 999, 1º dígito uniforme
+  const first = n => +String(n)[0];
+  const BENF = [1,2,3,4,5,6,7,8,9].map(d => Math.log10(1 + 1 / d));
+  const MAXP = 0.36; // escala do eixo (36%)
+  function build(id, withExp) {
+    const el = document.getElementById(id);
+    el.innerHTML = BENF.map(p => `<div class="bin"><span class="p"></span><div class="b"></div>${withExp ? `<div class="exp" style="bottom:${p / MAXP * 100}%"></div>` : ''}</div>`).join('');
+    return [...el.querySelectorAll('.bin')];
+  }
+  const binsA = build('binsA', true), binsB = build('binsB', true);
+  function paint(bins, data, k) {
+    const c = Array(9).fill(0); for (let i = 0; i < k; i++) c[first(data[i]) - 1]++;
+    bins.forEach((b, i) => { const p = k ? c[i] / k : 0;
+      b.querySelector('.b').style.height = (p / MAXP * 100) + '%';
+      b.querySelector('.p').textContent = k > 20 ? (p * 100).toFixed(0) + '%' : ''; });
+  }
+  const fmt = n => n.toLocaleString('pt-BR');
+  (window.SEEK_HOOKS = window.SEEK_HOOKS || []).push((t, starts, ids) => {
+    const i = ids.indexOf('s9'); const a = starts[i], b = starts[i + 1] ?? a + 15;
+    const local = t - a, span = Math.max(4, (b - a) * 0.72);
+    // começa devagar (dá para ver número por número) e acelera
+    const x = Math.min(1, Math.max(0, (local - 0.6) / span));
+    const k = Math.round(N * Math.pow(x, 2.2));
+    paint(binsA, A, k); paint(binsB, B, k);
+    const show = (el, data) => { el.innerHTML = k ? `${fmt(data[k - 1]).replace(/^(\d)/, '<b>$1</b>')} <span style="color:#8fb0cc;font-size:30px">(${k} números)</span>` : ''; };
+    show(document.getElementById('tkA'), A); show(document.getElementById('tkB'), B);
+  });
+</script>
+<script src="engine.js"></script>
+</body>
+</html>

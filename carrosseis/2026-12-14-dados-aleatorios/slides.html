@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Carrossel · Dados sorteados em artigos científicos</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #222; font-family: 'Inter', 'Noto Color Emoji', sans-serif; display: flex; flex-direction: column; gap: 40px; align-items: center; padding: 40px 0; }
+  .slide { width: 1080px; height: 1350px; position: relative; overflow: hidden; color: #eaf6ff;
+    background: radial-gradient(120% 70% at 50% 0%, #12345a 0%, #0a1729 55%, #060d18 100%);
+    padding: 150px 90px 140px; display: flex; flex-direction: column; justify-content: center; gap: 40px; }
+  .slide::before { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: .5;
+    background-image: linear-gradient(rgba(45,226,196,.06) 2px, transparent 2px), linear-gradient(90deg, rgba(45,226,196,.06) 2px, transparent 2px);
+    background-size: 60px 60px; }
+  .slide > * { position: relative; }
+  .top { position: absolute; top: 60px; left: 90px; right: 90px; display: flex; justify-content: space-between; font: 600 30px 'Inter'; color: #8fb0cc; }
+  .top b { color: #2de2c4; }
+  .bottom { position: absolute; bottom: 60px; left: 90px; right: 90px; display: flex; justify-content: space-between; align-items: center; font: 600 28px 'Inter'; color: #6f8fab; }
+  .dots { display: flex; gap: 10px; } .dots i { width: 14px; height: 14px; border-radius: 50%; background: #ffffff2a; } .dots i.on { background: #2de2c4; }
+  .kicker { font: 800 32px 'Inter'; letter-spacing: 5px; color: #2de2c4; text-transform: uppercase; }
+  h1 { font: 900 112px/1 'Inter Display', 'Inter'; letter-spacing: -3px; }
+  h2 { font: 900 78px/1.05 'Inter Display', 'Inter'; letter-spacing: -1.5px; }
+  p, li { font: 500 42px/1.4 'Inter'; color: #d6e8f7; }
+  .muted { color: #8fb0cc; } .acc { color: #2de2c4; } .y { color: #ffd23f; } .r { color: #ff5d6c; }
+  .card { background: rgba(255,255,255,.06); border: 3px solid rgba(45,226,196,.35); border-radius: 30px; padding: 38px 44px; }
+  .mono { font-family: 'JetBrains Mono', monospace; }
+  .tag { align-self: flex-start; font: 800 30px 'Inter'; padding: 12px 24px; border-radius: 999px; }
+  .tag.w { background: #8a5a12; } .tag.ok { background: #1f8f6e; } .tag.b { background: #2a4f86; }
+  .code { font: 600 34px/1.5 'JetBrains Mono'; background: #050b14; border: 3px solid #1d3a5c; border-radius: 22px; padding: 30px 36px; color: #cfe6ff; white-space: pre; }
+  .code .k { color: #ff9ad5; } .code .n { color: #ffd23f; } .code .c { color: #6f8fab; }
+  .hbars { display: flex; flex-direction: column; gap: 22px; }
+  .hb { display: grid; grid-template-columns: 420px 1fr 90px; align-items: center; gap: 20px; font: 700 36px 'Inter'; }
+  .hb .t { height: 46px; border-radius: 12px; background: linear-gradient(90deg, #2de2c4, #7fffe8); }
+  .hb .v { font: 900 46px 'Inter Display'; text-align: right; }
+  .benford { display: flex; align-items: flex-end; gap: 18px; }
+  .benford > div { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+  .benford .bar { width: 100%; border-radius: 14px 14px 0 0; background: linear-gradient(#2de2c4, #13866f); }
+  .benford .pc { font: 800 30px 'Inter'; color: #ffd23f; }
+  .benford .d { font: 900 52px 'Inter Display'; }
+  ul { list-style: none; display: flex; flex-direction: column; gap: 20px; }
+  ul li { padding-left: 74px; position: relative; } ul li .ic { position: absolute; left: 0; }
+  .src li { font-size: 31px; line-height: 1.35; padding-left: 0; }
+  .cta { align-self: center; font: 800 44px 'Inter'; padding: 26px 48px; border-radius: 999px; background: #2de2c4; color: #06121f; }
+</style>
+</head>
+<body>
+
+<!-- 1 capa -->
+<section class="slide">
+  <div class="top"><span>@<b>reagentes_educa</b></span><span>integridade científica</span></div>
+  <div class="kicker">Ciência sob suspeita</div>
+  <h1><span class="acc">500</span> artigos com dados que um <span class="y">computador sorteou</span>?</h1>
+  <p><b class="r">168</b> deles na Nature Communications. Como descobriram, e por que isso ainda não é prova de fraude →</p>
+  <div class="bottom"><span>arrasta pro lado</span><div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+</section>
+
+<!-- 2 o que aconteceu -->
+<section class="slide">
+  <div class="top"><span>@<b>reagentes_educa</b></span><span>1 · o caso</span></div>
+  <h2>O que aconteceu</h2>
+  <p>Em <b class="acc">dezembro de 2026</b>, a <b>Blacklight</b>, uma startup de integridade científica, analisou os dados-fonte de <b class="y">mais de 1 milhão</b> de artigos publicados.</p>
+  <div class="card"><p>Resultado: cerca de <b class="r">500 artigos</b> trazem "medidas" idênticas a sequências de <b>números aleatórios</b> gerados por computador, sem dizer em lugar nenhum que eram simulações.</p></div>
+  <div class="bottom"><span></span><div class="dots"><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+</section>
+
+<!-- 3 seed 42 -->
+<section class="slide">
+  <div class="top"><span>@<b>reagentes_educa</b></span><span>2 · como pegaram</span></div>
+  <h2>A pista: a <span class="y">semente 42</span></h2>
+  <p>Computadores não sorteiam "de verdade": partem de uma <b>semente</b>. Com a mesma semente, sai <b class="acc">sempre a mesma sequência</b>.</p>
+  <div class="code"><span class="k">import</span> numpy <span class="k">as</span> np
+np.random.<span class="k">seed</span>(<span class="n">42</span>)   <span class="c"># semente popular</span>
+np.random.randn()      <span class="c"># → sempre igual</span></div>
+  <p class="muted" style="font-size:36px">Bastou gerar as sequências das sementes mais comuns e procurar por elas nos dados publicados.</p>
+  <div class="bottom"><span></span><div class="dots"><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+</section>
+
+<!-- 4 exemplo -->
+<section class="slide">
+  <div class="top"><span>@<b>reagentes_educa</b></span><span>3 · um exemplo</span></div>
+  <span class="tag b">📄 PLOS One, março de 2026</span>
+  <h2>Consumo de oxigênio de <span class="acc">15 atletas</span>…</h2>
+  <div class="card"><p class="mono" style="font-size:40px;line-height:1.6">semente 42 × 0,25 + 3,58</p>
+  <p>…batem com essa conta <b class="y">até a 14ª casa decimal</b>.</p></div>
+  <p class="muted" style="font-size:36px">Chance de coincidir assim por acaso, segundo a Blacklight: cerca de <b class="y">1 em 10²⁰⁰</b>.</p>
+  <div class="bottom"><span></span><div class="dots"><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div></div>
+</section>
+
+<!-- 5 onde -->
+<section class="slide">
+  <div class="top"><span>@<b>reagentes_educa</b></span><span>4 · onde</span></div>
+  <h2>Revistas com mais casos</h2>
+  <div class="hbars">
+    <div class="hb"><span>Nature Communications</span><div class="t" style="width:100%"></div><span class="v">168</span></div>
+    <div class="hb"><span>PLOS One</span><div class="t" style="width:28%"></div><span class="v">47</span></div>
+    <div class="hb"><span>Nature</span><div class="t" style="width:12%"></div><span class="v">20</span></div>
+    <div class="hb"><span>PeerJ</span><div class="t" style="width:11.3%"></div><span class="v">19</span></div>
+    <div class="hb"><span>Communications Biology</span><div class="t" style="width:8.3%"></div><span class="v">14</span></div>
+  </div>
+  <p class="muted" style="font-size:34px">⚠️ A Nature Communications aparece tanto em parte porque <b>exige dados-fonte em formato legível por máquina</b>: é mais fácil de escanear do que revistas que não exigem.</p>
+  <div class="bottom"><span></span><div class="dots"><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
+</section>
+
+<!-- 6 não é prova -->
+<section class="slide">
+  <div class="top"><span>@<b>reagentes_educa</b></span><span>5 · calma</span></div>
+  <span class="tag w">⚠️ NÃO É FRAUDE COMPROVADA</span>
+  <h2>Possíveis explicações</h2>
+  <ul>
+    <li><span class="ic">📝</span>dados provisórios que nunca foram trocados pelos reais</li>
+    <li><span class="ic">🖥️</span>simulações que não foram declaradas</li>
+    <li><span class="ic">💾</span>dados brutos perdidos</li>
+  </ul>
+  <p class="muted" style="font-size:36px">A própria Blacklight diz que os casos <b>precisam de verificação</b>. Cada um será investigado.</p>
+  <div class="bottom"><span></span><div class="dots"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i></div></div>
+</section>
+
+<!-- 7 benford -->
+<section class="slide">
+  <div class="top"><span>@<b>reagentes_educa</b></span><span>6 · outra ferramenta</span></div>
+  <span class="tag ok">🔢 LEI DE BENFORD</span>
+  <h2>Em muitos dados reais, o <span class="y">1</span> vem primeiro</h2>
+  <div class="benford">
+    <div><span class="pc">30,1%</span><div class="bar" style="height:400px"></div><span class="d">1</span></div>
+    <div><span class="pc">17,6%</span><div class="bar" style="height:234px"></div><span class="d">2</span></div>
+    <div><span class="pc">12,5%</span><div class="bar" style="height:166px"></div><span class="d">3</span></div>
+    <div><span class="pc">9,7%</span><div class="bar" style="height:129px"></div><span class="d">4</span></div>
+    <div><span class="pc">7,9%</span><div class="bar" style="height:105px"></div><span class="d">5</span></div>
+    <div><span class="pc">6,7%</span><div class="bar" style="height:89px"></div><span class="d">6</span></div>
+    <div><span class="pc">5,8%</span><div class="bar" style="height:77px"></div><span class="d">7</span></div>
+    <div><span class="pc">5,1%</span><div class="bar" style="height:68px"></div><span class="d">8</span></div>
+    <div><span class="pc">4,6%</span><div class="bar" style="height:61px"></div><span class="d">9</span></div>
+  </div>
+  <p class="muted" style="font-size:34px">Frequência do <b>primeiro dígito</b>: P(d) = log₁₀(1 + 1/d)</p>
+  <div class="bottom"><span></span><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></div></div>
+</section>
+
+<!-- 8 uso e limites -->
+<section class="slide">
+  <div class="top"><span>@<b>reagentes_educa</b></span><span>7 · como se usa</span></div>
+  <h2>Por que pega números <span class="r">inventados</span>?</h2>
+  <p>Quem inventa números tende a espalhar os dígitos <b>por igual</b>, e foge da curva de Benford. Auditores usam isso há décadas para triar contas suspeitas.</p>
+  <div class="card"><p style="font-size:38px"><b class="y">Limites:</b> só vale para dados que variam em várias ordens de grandeza; não serve para números atribuídos (como notas fiscais em sequência); e um desvio é <b>sinal para investigar</b>, não prova.</p></div>
+  <p class="muted" style="font-size:34px">No caso dos 500 artigos, o método foi outro: a busca pelas sementes.</p>
+  <div class="bottom"><span></span><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i></div></div>
+</section>
+
+<!-- 9 fecho + fontes -->
+<section class="slide">
+  <div class="top"><span>@<b>reagentes_educa</b></span><span>e você?</span></div>
+  <h2>Ciência se corrige com <span class="acc">mais ciência</span> 🔬</h2>
+  <p>Você confiaria num estudo sem acesso aos dados brutos? Comenta 👇</p>
+  <div class="card src"><p style="font:800 36px 'Inter';margin-bottom:12px">📚 Fontes</p><ul>
+    <li>Blacklight: relatório sobre geração de números aleatórios não declarada (dez/2026)</li>
+    <li>MLQ.ai · Wccftech · Glonce: cobertura do caso</li>
+    <li>Durtschi, Hillison &amp; Pacini (2004): lei de Benford em auditoria</li>
+    <li>Lei de Benford: P(d) = log₁₀(1 + 1/d)</li>
+  </ul><p class="muted" style="font-size:28px;margin-top:10px">links completos na legenda</p></div>
+  <div class="cta">Salva e segue o @reagentes_educa</div>
+  <div class="bottom"><span></span><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></div></div>
+</section>
+
+</body>
+</html>
