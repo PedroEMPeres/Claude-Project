@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>C7 · Projeto CETI: a linguagem dos cachalotes</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="spot.css">
+<link rel="stylesheet" href="bench.css">
+<style>
+  .title, .h2 { color: #eef6fb; }
+  /* baleia 2D */
+  .whale { width: 760px; height: 300px; animation: swim 4s ease-in-out infinite; }
+  @keyframes swim { 0%,100% { transform: translateY(0) rotate(-1deg) } 50% { transform: translateY(-18px) rotate(1deg) } }
+  .tail { transform-origin: 640px 150px; animation: tail 1.6s ease-in-out infinite; }
+  @keyframes tail { 0%,100% { transform: rotate(-8deg) } 50% { transform: rotate(8deg) } }
+  .wave { fill: none; stroke: var(--accent); stroke-width: 6; opacity: 0; animation: ripple 1.6s ease-out infinite; animation-delay: var(--d, 0s); transform-origin: 80px 140px; }
+  @keyframes ripple { 0% { opacity: .9; transform: scale(.3) } 100% { opacity: 0; transform: scale(1.6) } }
+  /* coda: cliques */
+  .coda { display: flex; align-items: flex-end; gap: 0; height: 200px; width: 940px; position: relative; border-bottom: 3px solid rgba(255,255,255,.3); }
+  .clk { position: absolute; bottom: 0; width: 14px; border-radius: 7px 7px 0 0; background: var(--accent); box-shadow: 0 0 18px var(--accent);
+    transform-origin: bottom; animation: growup .25s ease-out both; animation-delay: var(--d); }
+  .legend2 { font: 600 32px 'Inter'; color: var(--muted); }
+  /* tag: rótulos */
+  .tagwrap { position: relative; }
+  .pin { position: absolute; font: 800 30px 'Inter'; color: #0b2330; background: #fff; border-radius: 999px; padding: 8px 18px;
+    box-shadow: 0 6px 16px rgba(0,0,0,.4); white-space: nowrap; }
+  /* drone 2D */
+  .scene2d { position: relative; width: 960px; height: 520px; border-radius: 24px; overflow: hidden;
+    background: linear-gradient(180deg, #bfe6f5 0 38%, #1b6c96 38%, #0b3a5a 100%); box-shadow: 0 20px 50px rgba(0,0,0,.5); }
+  .sea-wave { position: absolute; left: -50px; right: -50px; top: 36%; height: 30px; background: radial-gradient(circle at 25px -8px, transparent 22px, #1b6c96 23px) repeat-x; background-size: 50px 30px; animation: seamove 3s linear infinite; }
+  @keyframes seamove { to { transform: translateX(50px) } }
+  .drone { position: absolute; left: 380px; top: 20px; animation: dronefly 4.5s ease-in-out both; animation-delay: var(--d, .3s); }
+  @keyframes dronefly { 0% { transform: translate(-360px, 0) } 40% { transform: translate(0, 0) } 60% { transform: translate(0, 120px) } 70% { transform: translate(0, 120px) } 100% { transform: translate(380px, -20px) } }
+  .tagdrop { position: absolute; left: 440px; top: 190px; width: 60px; height: 30px; border-radius: 10px; background: #ffd23f; border: 4px solid #333;
+    animation: tagdrop 4.5s ease-in-out both; animation-delay: var(--d, .3s); }
+  @keyframes tagdrop { 0% { transform: translate(-360px, -110px) } 40% { transform: translate(0, -110px) } 60% { transform: translate(0, 10px) } 100% { transform: translate(0, 10px) } }
+  .whaleback { position: absolute; left: 200px; top: 205px; width: 560px; height: 120px; border-radius: 60% 40% 40% 60% / 70% 70% 30% 30%; background: #4e5862; }
+  /* vogais */
+  .vow { display: flex; gap: 60px; align-items: flex-end; }
+  .vbar { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+  .vbar .b { width: 200px; border-radius: 16px 16px 0 0; transform-origin: bottom; animation: growup 1s ease-out both; animation-delay: var(--d); }
+  .vbar .k { font: 900 120px 'Inter Display'; }
+  /* marcadores de baleias */
+  .mark { position: absolute; width: 46px; height: 46px; border-radius: 50%; border: 6px solid #ffd23f; box-shadow: 0 0 16px #ffd23f; animation: pop .4s cubic-bezier(.3,1.6,.4,1) both; animation-delay: var(--d); }
+  .props span { position: absolute; font-family: "Noto Color Emoji"; opacity: .9; filter: drop-shadow(0 14px 10px rgba(0,0,0,.55)); z-index: 0; }
+  .qmark { font: 900 300px/1 'Inter Display'; color: var(--accent2); text-shadow: 0 0 60px #ffd23f66; animation: float 3s ease-in-out infinite; }
+</style>
+</head>
+<body class="bench">
+<div id="stage" data-dur="76">
+  <div class="tiles"></div>
+  <div class="props global">
+    <span style="left:30px;bottom:40px;font-size:150px">🔬</span>
+    <span style="right:40px;bottom:46px;font-size:120px">🧪</span>
+    <span style="right:170px;bottom:40px;font-size:100px">⚗️</span>
+    <span style="left:200px;bottom:36px;font-size:90px">🧫</span>
+  </div>
+  <div class="handle">@<b>reagentes_educa</b></div>
+  <div id="progress-wrap"><div id="progress"></div></div>
+
+  <!-- 1 gancho -->
+  <section class="scene" id="s1" data-w="8">
+    <svg class="whale a-pop" viewBox="0 0 760 300">
+      <g>
+        <circle class="wave" cx="80" cy="140" r="60" style="--d:0s"/><circle class="wave" cx="80" cy="140" r="60" style="--d:.5s"/><circle class="wave" cx="80" cy="140" r="60" style="--d:1s"/>
+        <path d="M120 90 Q130 60 260 62 L520 80 Q600 95 640 140 Q600 190 520 200 L260 214 Q140 216 122 190 Q108 150 120 90 Z" fill="#5d6b78"/>
+        <path d="M120 150 Q118 190 150 200 L260 206 Q170 200 140 175 Z" fill="#46525d"/>
+        <circle cx="200" cy="120" r="7" fill="#1a1f24"/>
+        <g class="tail"><path d="M630 140 Q690 100 740 90 Q715 140 740 190 Q690 180 630 140 Z" fill="#5d6b78"/></g>
+      </g>
+    </svg>
+    <div class="title a-up" style="--d:.4s;font-size:96px">Dá pra entender o que as <span class="acc">baleias</span> dizem?</div>
+    <div class="label a-pop" style="--d:1.4s">PROJETO CETI 🐋</div>
+  </section>
+
+  <!-- 2 o projeto -->
+  <section class="scene" id="s2" data-w="22">
+    <div class="sheet a-drop" style="--rot:-2deg;width:900px">
+      <img src="prints/ceti/fig-ceti-sobre.png" style="width:100%;display:block">
+      <div class="cap">projectceti.org · <b>Cetacean Translation Initiative</b></div>
+    </div>
+    <div class="row a-up" style="--d:1.6s">
+      <div class="chip">🧬 biologia</div><div class="chip">🤖 robótica</div><div class="chip">🧠 IA</div>
+    </div>
+    <div class="row a-up" style="--d:3s"><div class="label" style="--rot:1.5deg">desde 2020</div><div class="label" style="--rot:-1.5deg">📍 Dominica, Caribe</div></div>
+  </section>
+
+  <!-- 3 codas -->
+  <section class="scene" id="s3" data-w="8">
+    <div class="h2 a-up">Cachalotes conversam com <span class="acc">cliques</span></div>
+    <div class="panel a-fade" style="--d:.3s">
+      <div class="coda">
+        <span class="clk" style="left:60px;height:150px;--d:.6s"></span><span class="clk" style="left:170px;height:150px;--d:.9s"></span>
+        <span class="clk" style="left:280px;height:150px;--d:1.2s"></span><span class="clk" style="left:390px;height:150px;--d:1.5s"></span>
+        <span class="clk" style="left:560px;height:150px;--d:1.9s"></span>
+        <span class="clk" style="left:700px;height:110px;--d:2.4s;background:var(--accent2);box-shadow:0 0 18px var(--accent2)"></span>
+        <span class="clk" style="left:770px;height:110px;--d:2.6s;background:var(--accent2);box-shadow:0 0 18px var(--accent2)"></span>
+        <span class="clk" style="left:840px;height:110px;--d:2.8s;background:var(--accent2);box-shadow:0 0 18px var(--accent2)"></span>
+      </div>
+      <div class="legend2" style="margin-top:14px">sequências de cliques = <b class="acc">codas</b></div>
+    </div>
+  </section>
+
+  <!-- 4 a tag -->
+  <section class="scene" id="s4" data-w="22">
+    <div class="h2 a-up" style="font-size:64px">O equipamento: a <span class="acc">tag</span></div>
+    <div class="tagwrap sheet a-drop" style="--rot:1.5deg;--d:.2s">
+      <img src="prints/ceti/fig-tag.png" style="width:880px;display:block">
+      <div class="cap">Fig. 1 · CETI Bio-Logger · <b>PLOS One</b></div>
+    </div>
+    <div class="row" style="max-width:960px">
+      <div class="pin a-pop" style="position:static;--d:1.4s">🫧 ventosas, sem furar a pele</div>
+      <div class="pin a-pop" style="position:static;--d:3.6s">🎙️ hidrofones</div>
+      <div class="pin a-pop" style="position:static;--d:4.4s">📏 profundidade</div>
+      <div class="pin a-pop" style="position:static;--d:5.2s">🧭 movimento</div>
+      <div class="pin a-pop" style="position:static;--d:6s">📍 GPS</div>
+    </div>
+  </section>
+
+  <!-- 5 drone -->
+  <section class="scene" id="s5" data-w="10">
+    <div class="scene2d a-pop">
+      <div class="sea-wave"></div>
+      <div class="whaleback"></div>
+      <div class="tagdrop" style="--d:.4s"></div>
+      <svg class="drone" style="--d:.4s" width="200" height="90" viewBox="0 0 200 90">
+        <rect x="70" y="35" width="60" height="26" rx="8" fill="#2b2f36"/>
+        <line x1="20" y1="30" x2="180" y2="30" stroke="#2b2f36" stroke-width="8"/>
+        <ellipse cx="20" cy="22" rx="22" ry="5" fill="#9aa4ad"/><ellipse cx="180" cy="22" rx="22" ry="5" fill="#9aa4ad"/>
+        <circle cx="100" cy="66" r="6" fill="#ff3d5a"/>
+      </svg>
+    </div>
+    <div class="row">
+      <div class="sheet a-left" style="--rot:-2deg;--d:2.4s;padding:12px"><img src="prints/ceti/fig-drone.png" style="width:440px;display:block"><div class="cap" style="font-size:22px">drone com tag · <b>PLOS One</b></div></div>
+      <div class="sheet a-right" style="--rot:2deg;--d:3s;padding:12px"><img src="prints/ceti/fig-ceti-barco.png" style="width:330px;display:block"><div class="cap" style="font-size:22px"><b>projectceti.org</b></div></div>
+    </div>
+  </section>
+
+  <!-- 6 alfabeto fonético -->
+  <section class="scene" id="s6" data-w="27">
+    <div class="row a-up"><div class="label">2024 · Nature Communications</div></div>
+    <div class="h2 a-up" style="--d:.2s;font-size:60px"><span class="counter" style="display:inline"><span class="n" style="font-size:72px;color:var(--accent)" data-count="0,0,0,.1;0,8719,.6,2.4"></span></span> codas analisadas</div>
+    <div class="sheet a-drop" style="--rot:-1deg;--d:.6s;padding:12px">
+      <div class="zframe" data-w="900" data-h="665" style="box-shadow:none;border-radius:6px">
+        <div class="in" data-from="0,0,1070,790" data-to="0,0,1070,790" style="--zt:.1s">
+          <img src="prints/ceti/fig-alfabeto.png">
+          <div class="ring" style="--d:4.6s;left:40px;top:575px;width:245px;height:205px"></div>
+          <div class="ring" style="--d:5.2s;left:286px;top:575px;width:250px;height:205px"></div>
+          <div class="ring" style="--d:6.2s;left:537px;top:575px;width:262px;height:205px"></div>
+          <div class="ring" style="--d:5.7s;left:800px;top:575px;width:218px;height:205px"></div>
+        </div>
+      </div>
+      <div class="cap">Fig. 1 · Sharma et al., 2024 · <b>Nature Communications</b></div>
+    </div>
+    <div class="txt a-up" style="--d:7s">um <b class="acc">alfabeto fonético</b>: muito mais codas do que se imaginava</div>
+  </section>
+
+  <!-- 7 vogais -->
+  <section class="scene" id="s7" data-w="6">
+    <div class="h2 a-up">Padrões parecidos com <span class="acc">vogais</span></div>
+    <div class="vow">
+      <div class="vbar"><div class="b" style="height:340px;background:var(--accent);--d:.4s"></div><div class="k acc">“a”</div></div>
+      <div class="vbar"><div class="b" style="height:200px;background:var(--accent2);--d:.7s"></div><div class="k" style="color:var(--accent2)">“i”</div></div>
+    </div>
+    <div class="small a-fade" style="--d:1.2s">nas codas do tipo “a”, o som dura mais que nas do tipo “i”</div>
+  </section>
+
+  <!-- 8 parto -->
+  <section class="scene" id="s8" data-w="21">
+    <div class="row a-up"><div class="label" style="--rot:2deg">🚁 registro aéreo · Scientific Reports</div></div>
+    <div class="sheet a-drop" style="--rot:1deg;--d:.3s;padding:12px">
+      <div class="zframe" data-w="860" data-h="860" style="box-shadow:none;border-radius:6px">
+        <div class="in" data-from="0,0,1210,1220" data-to="150,280,760,760" style="--zd:1s;--zt:5s">
+          <img src="prints/ceti/fig-parto.png">
+        </div>
+      </div>
+      <div class="cap">Fig. 1 · encontro antes do parto · <b>Scientific Reports</b></div>
+    </div>
+    <div class="txt a-up" style="--d:4.4s"><b class="acc"><span data-count="0,0,0,.1;0,11,4.4,1.2"></span> baleias</b> ajudaram, inclusive fêmeas sem parentesco</div>
+  </section>
+
+  <!-- 9 ainda sem tradução -->
+  <section class="scene" id="s9" data-w="10">
+    <div class="qmark">?</div>
+    <div class="h2 a-up" style="--d:.3s">Nenhuma frase traduzida <span class="warn">ainda</span></div>
+    <div class="txt a-up" style="--d:.8s">o significado das codas continua um mistério</div>
+  </section>
+
+  <!-- 10 fontes -->
+  <section class="scene sources" id="s10" data-w="7">
+    <div class="h2 a-up">📚 Fontes</div>
+    <div class="card a-up" style="--d:.2s;background:rgba(10,16,22,.8)"><ul>
+      <li>Sharma et al., Nature Communications (2024)</li>
+      <li>CETI Bio-Logger, PLOS One</li>
+      <li>Parto colaborativo, Scientific Reports</li>
+      <li>projectceti.org · National Geographic</li>
+    </ul></div>
+    <div class="small a-fade" style="--d:.5s">links completos na legenda</div>
+    <div class="cta a-pop" style="--d:.8s">Segue o @reagentes_educa</div>
+  </section>
+</div>
+<script src="spot.js"></script>
+<script src="engine.js"></script>
+</body>
+</html>

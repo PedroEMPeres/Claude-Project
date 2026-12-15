@@ -1,0 +1,37 @@
+/* Fundo "bancada de laboratório": parede de azulejo no alto + bancada de resina epóxi escura. Use <body class="bench">. */
+.bench #stage {
+  --fg: #eef6fb; --accent: #38d6f5; --accent2: #ffd23f; --warn: #ff6b6b; --muted: #9fb3c2;
+  --card: rgba(255,255,255,.07); --line: rgba(56,214,245,.45);
+  background:
+    /* rodapé da parede (borda da bancada) */
+    linear-gradient(180deg, transparent 0 318px, #c9cfd4 318px 326px, #3b4148 326px 340px, transparent 340px),
+    /* azulejos */
+    linear-gradient(180deg, #e9eef1 0 320px, transparent 320px),
+    /* bancada: resina escura com leve brilho */
+    radial-gradient(120% 50% at 50% 30%, rgba(255,255,255,.07), transparent 60%),
+    repeating-linear-gradient(115deg, rgba(255,255,255,.012) 0 2px, transparent 2px 9px),
+    linear-gradient(180deg, #23292f 0%, #1a1f24 60%, #14181c 100%);
+}
+.bench .tiles { position: absolute; left: 0; right: 0; top: 0; height: 320px; z-index: 0;
+  background-image:
+    linear-gradient(90deg, rgba(120,135,145,.35) 2px, transparent 2px),
+    linear-gradient(180deg, rgba(120,135,145,.35) 2px, transparent 2px);
+  background-size: 120px 60px; background-color: #eef2f4; }
+.bench .tiles::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(255,255,255,0) 40%, rgba(0,0,0,.18)); }
+.bench .handle { color: #4a5763; top: 60px; }
+.bench .handle b { color: #0f8fb0; }
+.bench #progress-wrap { top: 120px; background: rgba(0,0,0,.12); }
+.bench .scene { padding-top: 380px; z-index: 1; }
+
+/* folha de papel com print, presa por clipe */
+.sheet { position: relative; background: #fff; border-radius: 10px; padding: 18px; box-shadow: 0 30px 60px rgba(0,0,0,.6), 0 2px 0 #ddd;
+  transform: rotate(var(--rot, -1.5deg)); }
+.sheet::before { content: ''; position: absolute; top: -26px; left: 50%; width: 120px; height: 46px; margin-left: -60px; border-radius: 10px 10px 4px 4px;
+  background: linear-gradient(#b9c2c9, #7d8891); box-shadow: 0 6px 12px rgba(0,0,0,.4); z-index: 3; }
+.sheet .cap { font: 700 26px 'Inter'; color: #33414c; margin-top: 12px; text-align: left; }
+.sheet .cap b { color: #0f8fb0; }
+
+/* elementos de laboratório */
+.label { display: inline-block; font: 800 30px 'JetBrains Mono'; color: #0b2330; background: #ffe680; padding: 8px 16px; border-radius: 6px;
+  transform: rotate(var(--rot, -2deg)); box-shadow: 0 4px 10px rgba(0,0,0,.35); }
+.panel { background: rgba(10,16,22,.75); border: 3px solid var(--line); border-radius: 26px; padding: 28px 34px; }
