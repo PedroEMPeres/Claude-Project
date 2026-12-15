@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>T6 · Griselbrand voltou</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="mtg.css">
+<link rel="stylesheet" href="spot.css">
+<link rel="stylesheet" href="mesa.css">
+<style>
+  .theme-saga { --accent: #e8b64c; }
+  .big7 { font: 900 200px/1 'Inter Display'; color: #ff6b81; text-shadow: 0 0 50px #ff3d5a88; }
+  .eqrow { display: flex; gap: 60px; align-items: center; }
+  .bolt { position: absolute; font-size: 150px; font-family: 'Noto Color Emoji'; animation: bolt 1.1s ease-in both; animation-delay: var(--d, 0s); }
+  @keyframes bolt { from { transform: translate(-420px, -380px) rotate(-30deg); opacity: 0 } 20% { opacity: 1 } to { transform: translate(0, 0) rotate(0); opacity: 1 } }
+  .shield { animation: shieldfade 1s ease both; animation-delay: var(--d, 0s); }
+  @keyframes shieldfade { 0% { opacity: 1 } 100% { opacity: 0; transform: scale(1.6) } }
+  .fadeaway { animation: fadeaway .4s ease both; animation-delay: var(--fd, 3s); }
+  @keyframes fadeaway { to { opacity: 0 } }
+  .attack { animation: atk 1s cubic-bezier(.5,0,.2,1) both; animation-delay: var(--d, 0s); }
+  @keyframes atk { 0% { transform: none } 40% { transform: translateY(-180px) rotate(6deg) scale(1.08) } 100% { transform: none } }
+</style>
+</head>
+<body class="mesa">
+<div id="stage" class="theme-saga" style="--mat:#24272c" data-dur="80">
+  <div class="playmat"></div>
+  <div class="handle" style="z-index:5">@<b>sagarelictcg</b></div>
+  <div id="progress-wrap" style="z-index:5"><div id="progress"></div></div>
+
+  <!-- 1 gancho: arte -->
+  <section class="scene low" id="s1" data-w="12">
+    <div class="artbg"><img src="cards/griselbrand-art.jpg" style="--px:80px"></div>
+    <div class="chip a-pop" style="background:rgba(0,0,0,.55)">🔓 UNBANNED · Commander</div>
+    <div class="title a-up shadow" style="--d:.3s;font-size:130px">GRISELBRAND<br><span class="acc">voltou</span></div>
+    <div class="txt a-up shadow" style="--d:.8s">por que ele ficou <b class="warn">14 anos banido</b>?</div>
+  </section>
+
+  <!-- 2 custo -->
+  <section class="scene" id="s2" data-w="8">
+    <div class="zframe a-pop" data-w="900" data-h="760">
+      <div class="in" data-from="0,0,744,1040" data-to="470,30,260,90" style="--zd:.4s">
+        <img src="cards/griselbrand-hd.png">
+        <div class="ring" style="--d:1.6s;left:488px;top:44px;width:220px;height:66px"></div>
+      </div>
+    </div>
+    <div class="h2 a-up" style="--d:1.4s"><span class="acc">8 manas</span>: 4 genéricas + 4 pretas</div>
+  </section>
+
+  <!-- 3 corpo -->
+  <section class="scene" id="s3" data-w="9">
+    <div class="zframe a-pop" data-w="900" data-h="760">
+      <div class="in" data-from="470,30,260,90" data-to="40,640,700,370" style="--zd:.2s">
+        <img src="cards/griselbrand-hd.png">
+        <div class="ring" style="--d:1.2s;left:590px;top:925px;width:104px;height:62px"></div>
+        <div class="hl" style="--d:1.8s;left:62px;top:672px;width:245px;height:40px"></div>
+      </div>
+    </div>
+    <div class="row a-up" style="--d:1.4s">
+      <div class="chip">💪 7/7</div><div class="chip">🪽 voar</div><div class="chip">❤️ vínculo com a vida</div>
+    </div>
+  </section>
+
+  <!-- 4 habilidade -->
+  <section class="scene" id="s4" data-w="9">
+    <div class="zframe a-pop" data-w="900" data-h="520">
+      <div class="in" data-from="40,640,700,370" data-to="45,700,520,70" style="--zd:.2s">
+        <img src="cards/griselbrand-hd.png">
+        <div class="hl" style="--d:1.2s;left:58px;top:713px;width:482px;height:44px"></div>
+      </div>
+    </div>
+    <div class="eqrow a-up" style="--d:1.6s">
+      <div class="counter life"><div class="n">−7</div><div class="l">vida</div></div>
+      <div class="big7" style="font-size:120px;color:var(--fg)">→</div>
+      <div class="counter cards"><div class="n">+7</div><div class="l">cartas</div></div>
+    </div>
+  </section>
+
+  <!-- 5 por que é forte no Commander -->
+  <section class="scene" id="s5" data-w="16">
+    <div class="h2 a-up">No Commander: <span class="acc">40 de vida</span></div>
+    <div class="eqrow">
+      <div class="counter life a-pop" style="--d:.3s"><div class="n" data-count="40,40,0,0.1;40,33,1.6,.6;33,26,2.6,.6;26,19,3.6,.6"></div><div class="l">❤️ vida</div></div>
+      <div class="counter cards a-pop" style="--d:.5s"><div class="n" data-count="0,0,0,0.1;0,7,1.6,.6;7,14,2.6,.6;14,21,3.6,.6"></div><div class="l">🃏 cartas compradas</div></div>
+    </div>
+    <div class="txt a-up" style="--d:4.4s">pagar 21 de vida por 21 cartas <b class="warn">vira rotina</b></div>
+  </section>
+
+  <!-- 6 linha do tempo do ban -->
+  <section class="scene" id="s6" data-w="17">
+    <div class="h2 a-up">Um dos bans <span class="warn">mais rápidos</span> da história</div>
+    <div class="timeline">
+      <div class="tl a-left" style="--d:.5s"><div class="d">mai/2012</div><div class="e">lançado em Avacyn Restored</div></div>
+      <div class="tl a-left" style="--d:1.6s"><div class="d warn" style="color:var(--warn)">jun/2012</div><div class="e">banido no Commander, <b>1 mês depois</b> 🔨</div></div>
+      <div class="tl a-left" style="--d:3.2s"><div class="d" style="color:#4dff9a">dez/2026</div><div class="e">desbanido, 14 anos depois 🔓</div></div>
+    </div>
+  </section>
+
+  <!-- 7 Entomb + Reanimate -->
+  <section class="scene" id="s7" data-w="18">
+    <div class="h2 a-up" style="font-size:64px">Combo 1: <span class="acc">Entomb + Reanimate</span></div>
+    <div class="board">
+      <div class="zone" style="left:0;top:20px;width:300px;height:380px"><span>grimório</span></div>
+      <div class="zone" style="right:0;top:20px;width:300px;height:380px"><span>cemitério</span></div>
+      <div class="zone" style="left:180px;top:560px;width:620px;height:520px"><span>campo</span></div>
+      <!-- grimório (pilha) -->
+      <div class="tok" style="left:35px;top:70px;--t:.1s"><img src="cards/griselbrand.jpg" style="filter:brightness(.25)"></div>
+      <!-- Entomb aparece -->
+      <div class="fadeaway" style="--fd:3.3s"><div class="tok glowin" style="left:375px;top:40px;--d:.4s;width:230px"><img src="cards/entomb.jpg"></div></div>
+      <!-- Griselbrand: grimório → cemitério → campo -->
+      <div class="fadeaway" style="--fd:4.8s"><div class="tok" style="left:35px;top:70px;--d:1.4s;--t:1.1s;--tx:645px;--tr:12deg"><img src="cards/griselbrand.jpg"></div></div>
+      <div class="tok glowin" style="left:375px;top:40px;--d:3.6s"><img src="cards/reanimate.jpg"></div>
+      <div class="tok" style="left:680px;top:70px;--d:4.8s;--t:1.2s;--fr:12deg;--tx:-320px;--ty:600px;--ts:1.35;--fo:0;--to:1"><img src="cards/griselbrand.jpg"></div>
+    </div>
+    <div class="row a-fade" style="--d:4.6s;margin-top:-60px">
+      <div class="counter life"><div class="n" data-count="40,40,0,.1;40,32,5.4,.8"></div><div class="l">❤️ Reanimate: perde 8 de vida</div></div>
+    </div>
+  </section>
+
+  <!-- 8 Sneak Attack -->
+  <section class="scene" id="s8" data-w="18">
+    <div class="h2 a-up" style="font-size:64px">Combo 2: <span class="acc">Sneak Attack</span></div>
+    <div class="row">
+      <div class="mtg sm a-left" style="--d:.2s;width:260px"><img src="cards/sneak-attack.jpg"></div>
+      <div style="position:relative;width:340px;height:470px">
+        <div class="attack" style="--d:2s;position:absolute;left:20px;top:20px;width:300px"><div class="tok glowin" style="position:relative;width:300px;--d:.9s"><img src="cards/griselbrand.jpg"></div></div>
+      </div>
+    </div>
+    <div class="eqrow">
+      <div class="counter life"><div class="n" data-count="40,40,0,.1;40,47,2.8,.6;47,40,4.6,.6"></div><div class="l">❤️ vida</div></div>
+      <div class="counter cards"><div class="n" data-count="0,0,0,.1;0,7,4.6,.6"></div><div class="l">🃏 cartas</div></div>
+    </div>
+    <div class="row" style="height:60px">
+      <span class="delta" style="--d:2.8s;color:#4dff9a">+7 vínculo</span>
+      <span class="delta" style="--d:4.6s;color:#ff6b81">−7 → compra 7</span>
+    </div>
+  </section>
+
+  <!-- 9 resposta à remoção -->
+  <section class="scene" id="s9" data-w="8">
+    <div class="h2 a-up" style="font-size:64px">Tentaram remover? <span class="acc">Compra antes</span></div>
+    <div style="position:relative;width:420px;height:560px">
+      <div class="tok" style="left:60px;top:40px;width:320px"><img src="cards/griselbrand.jpg"></div>
+      <div class="bolt" style="left:120px;top:180px;--d:.3s">⚡</div>
+    </div>
+    <div class="fan">
+      <div class="f" style="--r:-30deg;--d:1.2s"></div><div class="f" style="--r:-20deg;--d:1.3s"></div><div class="f" style="--r:-10deg;--d:1.4s"></div>
+      <div class="f" style="--r:0deg;--d:1.5s"></div><div class="f" style="--r:10deg;--d:1.6s"></div><div class="f" style="--r:20deg;--d:1.7s"></div><div class="f" style="--r:30deg;--d:1.8s"></div>
+    </div>
+  </section>
+
+  <!-- 10 Game Changer / bracket 3 -->
+  <section class="scene" id="s10" data-w="14">
+    <div class="chip a-pop">⚡ agora é <b class="acc">Game Changer</b></div>
+    <div class="h2 a-up" style="--d:.3s">Bracket 3: até <span class="acc">3</span> Game Changers</div>
+    <div class="slots">
+      <div class="slot a-pop" style="--d:1.6s"><img src="cards/entomb.jpg"></div>
+      <div class="slot a-pop" style="--d:2.2s"><img src="cards/griselbrand.jpg"></div>
+      <div class="slot a-fade" style="--d:2.6s">livre</div>
+    </div>
+    <div class="txt a-up" style="--d:2.8s">o combo já ocupa <b class="warn">2 dos 3 espaços</b></div>
+  </section>
+
+  <!-- 11 citação + CTA -->
+  <section class="scene low" id="s11" data-w="20">
+    <div class="artbg"><img src="cards/griselbrand-art.jpg" style="--px:-60px"></div>
+    <div class="pt a-up" style="--d:.2s">“Desbanir o Griselbrand é o nosso <b class="warn">unban mais arriscado até agora</b>.” · Wizards</div>
+    <div class="h2 a-up shadow" style="--d:1.2s">Vai botar no deck? 👇</div>
+    <div class="small a-fade shadow" style="--d:1.6s;color:#fff">📚 fontes na legenda</div>
+    <div class="cta a-pop" style="--d:2s">Segue a @sagarelictcg</div>
+  </section>
+</div>
+<script src="spot.js"></script>
+<script src="engine.js"></script>
+</body>
+</html>

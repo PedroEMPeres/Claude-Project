@@ -1,0 +1,29 @@
+/* Fundo "mesa de madeira + playmat monocromático". Use com <body class="mesa"> e defina --mat (cor do playmat). */
+.mesa #stage {
+  background:
+    /* veios da madeira */
+    repeating-linear-gradient(92deg, rgba(0,0,0,.10) 0 3px, transparent 3px 22px),
+    repeating-linear-gradient(88deg, rgba(255,220,170,.06) 0 2px, transparent 2px 37px),
+    repeating-linear-gradient(90deg, rgba(0,0,0,.18) 0 1px, transparent 1px 140px),
+    radial-gradient(ellipse 30% 4% at 30% 22%, rgba(0,0,0,.25), transparent 70%),
+    radial-gradient(ellipse 25% 3% at 70% 64%, rgba(0,0,0,.22), transparent 70%),
+    radial-gradient(ellipse 20% 3% at 20% 86%, rgba(0,0,0,.2), transparent 70%),
+    linear-gradient(90deg, #5a3519, #7a4a26 30%, #6a3f20 55%, #83522b 80%, #5e381b);
+}
+/* o playmat */
+.mesa .playmat {
+  position: absolute; left: 36px; right: 36px; top: 36px; bottom: 36px; z-index: 0; border-radius: 44px;
+  background:
+    radial-gradient(120% 80% at 50% 40%, transparent 55%, rgba(0,0,0,.45) 100%),
+    repeating-radial-gradient(circle at 30% 30%, rgba(255,255,255,.012) 0 1px, transparent 1px 3px),
+    var(--mat, #22262b);
+  box-shadow: 0 18px 50px rgba(0,0,0,.55), inset 0 0 0 2px rgba(0,0,0,.4);
+}
+/* costura da borda */
+.mesa .playmat::after { content: ''; position: absolute; inset: 12px; border-radius: 34px;
+  border: 3px dashed rgba(255,255,255,.16); }
+/* a arte de abertura/encerramento fica dentro do playmat */
+.mesa .artbg { left: 36px; right: 36px; top: 36px; bottom: 36px; border-radius: 44px; }
+.mesa .scene { z-index: 1; }
+.mesa .handle { top: 84px; }
+.mesa #progress-wrap { top: 142px; }

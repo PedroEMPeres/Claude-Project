@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>T7 · Sylvan Primordial voltou</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="mtg.css">
+<link rel="stylesheet" href="spot.css">
+<link rel="stylesheet" href="mesa.css">
+<style>
+  .theme-saga { --accent: #7ee07a; --line: rgba(126,224,122,.45); }
+  .twofaces { display: flex; gap: 26px; }
+  .twofaces .card { width: 440px; text-align: center; font: 800 46px/1.2 'Inter'; }
+  .twofaces small { display: block; font: 500 32px 'Inter'; color: var(--muted); margin-top: 8px; }
+  .table { position: relative; width: 980px; height: 1080px; }
+  .seat { position: absolute; font: 800 30px 'Inter'; color: var(--muted); text-transform: uppercase; letter-spacing: 2px; }
+  .blinkfx { position: absolute; inset: -20px; border-radius: 24px; border: 6px solid #9ad8ff; box-shadow: 0 0 40px #4aa3ff;
+    opacity: 0; animation: ring 1s ease-out both; animation-delay: var(--d, 0s); animation-iteration-count: var(--n, 1); }
+  @keyframes ring { 0% { opacity: 0; transform: scale(.8) } 30% { opacity: 1 } 100% { opacity: 0; transform: scale(1.15) } }
+  .trio { display: flex; flex-direction: column; gap: 26px; width: 100%; }
+  .trio .card { display: flex; gap: 30px; align-items: center; text-align: left; padding: 22px 30px; }
+  .trio .mtg { width: 190px; flex: none; }
+  .trio .t { font: 800 50px 'Inter'; } .trio small { display: block; font: 500 34px 'Inter'; color: var(--muted); }
+  .typepos { position: absolute; left: 0; right: 0; bottom: 34%; display: flex; justify-content: center; }
+  .typechip { white-space: nowrap; font: 900 25px 'Inter';
+    background: #0d0816ee; color: var(--accent); border: 4px solid var(--accent); padding: 10px 20px; border-radius: 14px; }
+  .vs { font: 900 110px 'Inter Display'; color: var(--accent2); }
+</style>
+</head>
+<body class="mesa">
+<div id="stage" class="theme-saga" style="--mat:#1f3527" data-dur="68">
+  <div class="playmat"></div>
+  <div class="handle" style="z-index:5">@<b>sagarelictcg</b></div>
+  <div id="progress-wrap" style="z-index:5"><div id="progress"></div></div>
+
+  <!-- 1 gancho -->
+  <section class="scene low" id="s1" data-w="12">
+    <div class="artbg"><img src="cards/sylvan-primordial-art.jpg" style="--px:70px"></div>
+    <div class="chip a-pop" style="background:rgba(0,0,0,.55)">🔓 UNBANNED · Commander</div>
+    <div class="title a-up shadow" style="--d:.3s;font-size:112px">SYLVAN<br>PRIMORDIAL <span class="acc">voltou</span></div>
+    <div class="twofaces a-up" style="--d:1.4s">
+      <div class="card">😇 justa<small>baixada no turno 7</small></div>
+      <div class="card">😈 brutal<small>quando entra cedo</small></div>
+    </div>
+  </section>
+
+  <!-- 2 custo e corpo -->
+  <section class="scene" id="s2" data-w="7">
+    <div class="zframe a-pop" data-w="860" data-h="1100">
+      <div class="in" data-from="0,0,745,1040" data-to="40,640,680,380" style="--zd:1.4s;--zt:1.8s">
+        <img src="cards/sylvan-primordial-hd.png">
+        <div class="ring" style="--d:.6s;left:560px;top:58px;width:140px;height:56px"></div>
+        <div class="ring" style="--d:3.2s;left:560px;top:925px;width:140px;height:64px"></div>
+        <div class="hl" style="--d:3.6s;left:64px;top:660px;width:104px;height:36px"></div>
+      </div>
+    </div>
+    <div class="row a-up" style="--d:.8s"><div class="chip">💎 7 manas</div><div class="chip">💪 6/8</div><div class="chip">🏹 alcance</div></div>
+  </section>
+
+  <!-- 3 texto -->
+  <section class="scene" id="s3" data-w="34">
+    <div class="zframe a-pop" data-w="940" data-h="420">
+      <div class="in" data-from="40,690,680,260" data-to="40,690,680,260" style="--zt:.1s">
+        <img src="cards/sylvan-primordial-hd.png">
+        <div class="hl" style="--d:.8s;left:64px;top:736px;width:620px;height:34px"></div>
+        <div class="hl" style="--d:1.4s;left:64px;top:771px;width:620px;height:34px"></div>
+        <div class="hl" style="--d:5.4s;left:64px;top:806px;width:620px;height:34px"></div>
+        <div class="hl" style="--d:5.9s;left:64px;top:842px;width:620px;height:34px"></div>
+        <div class="hl" style="--d:6.4s;left:64px;top:878px;width:620px;height:34px"></div>
+      </div>
+    </div>
+    <div class="pt a-up" style="--d:1s">Pra <b class="acc">cada oponente</b>: destrói 1 permanente <b>não-criatura</b> dele</div>
+    <div class="row a-up" style="--d:2.6s"><div class="chip">🏞️ terreno</div><div class="chip">⚙️ artefato</div><div class="chip">📜 encantamento</div></div>
+    <div class="pt a-up" style="--d:5.6s;border-color:var(--accent2)">Pra cada destruída: busca <b class="acc">1 Floresta</b> e coloca no campo</div>
+  </section>
+
+  <!-- 4 mesa de 4 -->
+  <section class="scene" id="s4" data-w="14">
+    <div class="table">
+      <span class="seat" style="left:40px;top:0">oponente 1</span>
+      <span class="seat" style="left:380px;top:0">oponente 2</span>
+      <span class="seat" style="right:40px;top:0">oponente 3</span>
+      <div class="tok boom" style="left:40px;top:50px;width:240px;--d:1.4s"><img src="cards/gemstone-caverns.jpg"></div>
+      <div class="tok boom" style="left:370px;top:50px;width:240px;--d:1.7s"><img src="cards/mox-opal.jpg"></div>
+      <div class="tok boom" style="left:700px;top:50px;width:240px;--d:2s"><img src="cards/rhystic-study.jpg"></div>
+      <div class="tok glowin" style="left:350px;top:430px;width:280px;--d:.2s"><img src="cards/sylvan-primordial.jpg"></div>
+      <span class="seat" style="left:440px;top:850px;color:var(--accent)">você</span>
+      <div class="tok" style="left:40px;top:50px;width:200px;--d:2.8s;--t:.9s;--fo:0;--to:1;--tx:20px;--ty:640px"><img src="cards/forest.jpg"></div>
+      <div class="tok" style="left:370px;top:50px;width:200px;--d:3.1s;--t:.9s;--fo:0;--to:1;--tx:-110px;--ty:680px;--tr:-6deg"><img src="cards/forest.jpg"></div>
+      <div class="tok" style="left:700px;top:50px;width:200px;--d:3.4s;--t:.9s;--fo:0;--to:1;--tx:30px;--ty:640px"><img src="cards/forest.jpg"></div>
+    </div>
+    <div class="row a-up" style="--d:3.6s;margin-top:-40px"><div class="chip" style="border-color:var(--warn)">eles: <b class="warn">−3</b></div><div class="chip">você: <b class="acc">+3 terrenos</b></div></div>
+  </section>
+
+  <!-- 5 ban de 2014 + Deadeye -->
+  <section class="scene" id="s5" data-w="22">
+    <div class="timeline a-up">
+      <div class="tl"><div class="d">2013</div><div class="e">lançada em Gatecrash</div></div>
+      <div class="tl"><div class="d" style="color:var(--warn)">2014</div><div class="e">banida no Commander: <b>o problema era o blink</b></div></div>
+    </div>
+    <div class="row" style="gap:60px">
+      <div class="mtg sm a-left" style="--d:1.6s;width:280px"><img src="cards/deadeye-navigator.jpg"></div>
+      <div style="position:relative;--d:1.6s" class="a-right">
+        <div class="mtg sm blink" style="width:300px;--d:3s;--t:1s;--n:4"><img src="cards/sylvan-primordial.jpg"></div>
+        <div class="blinkfx" style="--d:3s;--n:4"></div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="counter"><div class="n" style="color:var(--accent)" data-count="0,0,0,.1;0,1,3.5,.2;1,2,4.5,.2;2,3,5.5,.2;3,4,6.5,.2"></div><div class="l">gatilhos no mesmo turno</div></div>
+    </div>
+  </section>
+
+  <!-- 6 interações de hoje -->
+  <section class="scene" id="s6" data-w="15">
+    <div class="h2 a-up" style="font-size:64px">Interações que <span class="acc">continuam</span></div>
+    <div class="trio">
+      <div class="card a-left" style="--d:.5s"><div class="mtg"><img src="cards/ephemerate.jpg"></div><div><div class="t">Ephemerate</div><small>exila e devolve: repete o efeito</small></div></div>
+      <div class="card a-left" style="--d:2.2s"><div class="mtg"><img src="cards/panharmonicon.jpg"></div><div><div class="t">Panharmonicon <span class="acc">×2</span></div><small>o gatilho dispara duas vezes</small></div></div>
+      <div class="card a-left" style="--d:3.9s"><div class="mtg"><img src="cards/natural-order.jpg"></div><div><div class="t">Natural Order</div><small>busca ela direto do grimório pro campo</small></div></div>
+    </div>
+  </section>
+
+  <!-- 7 tipo Floresta -->
+  <section class="scene" id="s7" data-w="17">
+    <div class="h2 a-up" style="font-size:62px">Busca carta com tipo <span class="acc">Floresta</span></div>
+    <div class="row" style="gap:40px">
+      <div style="position:relative;--d:1.2s" class="a-pop"><div class="mtg" style="width:400px"><img src="cards/dryad-arbor.jpg"></div><div class="typepos"><div class="typechip a-pop" style="--d:2s">Land Creature — Forest Dryad</div></div></div>
+      <div style="position:relative;--d:2.6s" class="a-pop"><div class="mtg" style="width:400px"><img src="cards/breeding-pool.jpg"></div><div class="typepos"><div class="typechip a-pop" style="--d:3.4s">Land — Forest Island</div></div></div>
+    </div>
+    <div class="txt a-up" style="--d:3.8s">não só a Floresta básica 🌲</div>
+  </section>
+
+  <!-- 8 Game Changer + Craterhoof -->
+  <section class="scene" id="s8" data-w="15">
+    <div class="chip a-pop">⚡ agora é <b class="acc">Game Changer</b></div>
+    <div class="row" style="gap:30px">
+      <div class="mtg sm a-left" style="--d:1.2s;width:330px"><img src="cards/sylvan-primordial.jpg"></div>
+      <div class="vs a-pop" style="--d:1.8s">vs</div>
+      <div class="mtg sm a-right" style="--d:2.2s;width:330px"><img src="cards/craterhoof-behemoth.jpg"></div>
+    </div>
+    <div class="txt a-up" style="--d:2.6s">disputa espaço com 7-drops <b class="acc">bem mais fortes</b></div>
+  </section>
+
+  <!-- 9 CTA -->
+  <section class="scene low" id="s9" data-w="12">
+    <div class="artbg"><img src="cards/sylvan-primordial-art.jpg" style="--px:-60px"></div>
+    <div class="h2 a-up shadow">Ela entra no seu<br><span class="acc">deck verde</span>? 👇</div>
+    <div class="small a-fade shadow" style="--d:.6s;color:#fff">📚 fontes na legenda</div>
+    <div class="cta a-pop" style="--d:1s">Segue a @sagarelictcg</div>
+  </section>
+</div>
+<script src="spot.js"></script>
+<script src="engine.js"></script>
+</body>
+</html>
