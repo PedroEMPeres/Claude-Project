@@ -12,6 +12,7 @@ ANCHORS = {
  "T6": ["", "ele custa oito", "e um 7x7", "e tem a", "no commander a", "por isso ele", "agora as interacoes", "com sneak attack", "e se tentarem", "hoje ele e", "a propria wizards"],
  "T7": ["", "ela custa 7", "quando entra para", "em uma mesa", "ela foi banida", "e as interacoes", "e um detalhe", "ela tambem e", "e ai ela"],
  "C7": ["", "set e a", "os cachalotes conversam", "para gravar", "e muitas vezes", "em 2024", "depois os", "e os drones", "mas atencao", "as fontes"],
+ "T8": ["", "no mercado americano", "e no brasil", "mas ele nao", "nos brackets 1", "e voce"],
  "T3": ["", "no modern", "o motivo foi", "no pioneer", "com o meta", "qual deck", "as fontes"],
 }
 norm = lambda s: re.sub(r"[^a-z0-9 ]", "", unicodedata.normalize("NFKD", s.lower()).encode("ascii", "ignore").decode())

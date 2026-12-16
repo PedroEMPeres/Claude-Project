@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>T8 · Griselbrand: 14 anos banido, preço quase ×7 em horas</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="mtg.css">
+<link rel="stylesheet" href="spot.css">
+<link rel="stylesheet" href="mesa.css">
+<style>
+  .theme-saga { --accent: #e8b64c; }
+  /* carimbo BANNED rasgando */
+  .stampwrap { position: absolute; left: 0; right: 0; top: 46%; display: flex; justify-content: center; z-index: 3; }
+  .ban { position: relative; width: 600px; height: 140px; transform: rotate(-14deg); }
+  .ban .half { position: absolute; inset: 0; display: grid; place-items: center; font: 900 96px 'Inter Display'; letter-spacing: 6px;
+    color: #ff3d5a; border: 12px solid #ff3d5a; border-radius: 18px; background: rgba(20,0,5,.55); }
+  .ban .l { clip-path: polygon(0 0, 52% 0, 46% 30%, 53% 55%, 47% 80%, 50% 100%, 0 100%); animation: tearL 1s cubic-bezier(.5,0,.2,1) both; animation-delay: var(--d, 1.8s); }
+  .ban .r { clip-path: polygon(52% 0, 100% 0, 100% 100%, 50% 100%, 47% 80%, 53% 55%, 46% 30%); animation: tearR 1s cubic-bezier(.5,0,.2,1) both; animation-delay: var(--d, 1.8s); }
+  @keyframes tearL { to { transform: translate(-520px, 260px) rotate(-35deg); opacity: 0 } }
+  @keyframes tearR { to { transform: translate(520px, 300px) rotate(40deg); opacity: 0 } }
+  .stampin { animation: stampin .35s cubic-bezier(.3,1.6,.4,1) both; animation-delay: .4s; }
+  @keyframes stampin { from { transform: scale(2.4); opacity: 0 } to { transform: none; opacity: 1 } }
+  /* gráfico com foguete */
+  .rocketchart { position: relative; width: 900px; height: 420px; }
+  .rocketchart svg { position: absolute; inset: 0; overflow: visible; }
+  @keyframes draw { to { stroke-dashoffset: 0 } }
+  .rline { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 2s ease-in both; animation-delay: var(--d, 2.4s); }
+  .rocket { position: absolute; left: 0; top: 0; font-size: 90px; font-family: 'Noto Color Emoji';
+    offset-path: path('M20 390 L250 380 L480 372 L640 330 L760 160 L860 20'); offset-rotate: auto 45deg;
+    animation: fly 2s ease-in both; animation-delay: var(--d, 2.4s); }
+  @keyframes fly { from { offset-distance: 0% } to { offset-distance: 100% } }
+  /* barras de preço */
+  .cmp { display: flex; gap: 70px; align-items: flex-end; height: 640px; }
+  .cmp .c { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+  .cmp .b { width: 230px; border-radius: 20px 20px 0 0; transform-origin: bottom; animation: growup 1s cubic-bezier(.2,.9,.2,1) both; animation-delay: var(--d); }
+  .cmp .v { font: 900 92px 'Inter Display'; }
+  .cmp .t { font: 700 34px 'Inter'; color: var(--muted); }
+  .mult { font: 900 150px 'Inter Display'; color: #4dff9a; text-shadow: 0 0 50px #4dff9a66; }
+  /* barras agrupadas (LigaMagic) */
+  .gb { width: 960px; display: flex; flex-direction: column; gap: 22px; }
+  .gr { display: grid; grid-template-columns: 300px 1fr; gap: 20px; align-items: center; text-align: left; }
+  .gr .nm { font: 800 32px/1.15 'Inter'; } .gr .nm small { display: block; font: 500 24px 'Inter'; color: var(--muted); }
+  .gr .bars { display: flex; flex-direction: column; gap: 6px; }
+  .gr .bar { height: 34px; border-radius: 10px; transform-origin: left; animation: grow .9s cubic-bezier(.2,.9,.2,1) both; animation-delay: var(--d);
+    display: flex; align-items: center; justify-content: flex-end; padding-right: 12px; font: 800 26px 'Inter'; color: #0d0816; min-width: 90px; }
+  .gr .nov { background: #8b93a1; } .gr .dez { background: var(--accent); }
+  .key { display: flex; gap: 30px; font: 700 28px 'Inter'; color: var(--muted); }
+  .key i { display: inline-block; width: 26px; height: 26px; border-radius: 6px; vertical-align: middle; margin-right: 8px; }
+  /* brackets */
+  .ladder { display: flex; flex-direction: column; gap: 16px; width: 100%; }
+  .step { display: grid; grid-template-columns: 110px 1fr 210px; align-items: center; gap: 20px; background: var(--card); border: 3px solid var(--line);
+    border-radius: 20px; padding: 16px 24px; text-align: left; }
+  .step .n { font: 900 76px 'Inter Display'; color: var(--accent); }
+  .step .nm { font: 800 40px 'Inter'; } .step .nm small { display: block; font: 500 28px 'Inter'; color: var(--muted); }
+  .step .gc { font: 900 46px 'Inter Display'; text-align: right; }
+  .gcchips { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; max-width: 980px; }
+  .vote { display: flex; gap: 30px; } .vote div { font: 900 70px 'Inter Display'; padding: 30px 56px; border-radius: 28px; }
+</style>
+</head>
+<body class="mesa">
+<div id="stage" class="theme-saga" style="--mat:#24272c" data-dur="65">
+  <div class="playmat"></div>
+  <div class="handle" style="z-index:5">@<b>sagarelictcg</b></div>
+  <div id="progress-wrap" style="z-index:5"><div id="progress"></div></div>
+
+  <!-- 1 gancho: BANNED rasgando + foguete -->
+  <section class="scene" id="s1" data-w="12">
+    <div class="h2 a-up shadow">14 anos <span class="warn">banido</span>…</div>
+    <div style="position:relative">
+      <div class="mtg glowin" style="width:470px;--d:.1s"><img src="cards/griselbrand.jpg"></div>
+      <div class="stampwrap"><div class="ban stampin"><div class="half l">BANNED</div><div class="half r">BANNED</div></div></div>
+    </div>
+    <div class="rocketchart a-fade" style="--d:2.2s;transform:scale(.8);margin-top:-40px">
+      <svg viewBox="0 0 900 420">
+        <path class="rline" d="M20 390 L250 380 L480 372 L640 330 L760 160 L860 20" fill="none" stroke="#4dff9a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="rocket" style="margin:-45px 0 0 -45px">🚀</div>
+    </div>
+  </section>
+
+  <!-- 2 EUA: US$ 8 → US$ 54 -->
+  <section class="scene" id="s2" data-w="16">
+    <div class="chip a-pop">🇺🇸 mercado americano · cópia mais barata</div>
+    <div class="cmp">
+      <div class="c"><div class="v" style="color:#c9ced6">US$ 8</div><div class="b" style="height:62px;background:#8b93a1;--d:.6s"></div><div class="t">antes do anúncio</div></div>
+      <div class="c"><div class="v acc">US$ 54</div><div class="b" style="height:420px;background:var(--accent);--d:2.4s"></div><div class="t">horas depois</div></div>
+    </div>
+    <div class="mult a-pop" style="--d:4.2s">≈ ×7</div>
+    <div class="small a-fade" style="--d:4.6s">TCGplayer · MTG Rocks · MTGOracle</div>
+  </section>
+
+  <!-- 3 Brasil: LigaMagic -->
+  <section class="scene" id="s3" data-w="38">
+    <div class="chip a-pop">🇧🇷 LigaMagic · histórico de menor preço</div>
+    <div class="zframe a-pop" data-w="960" data-h="472" style="--d:.2s;background:#fff">
+      <div class="in" data-from="0,0,1080,531" data-to="540,150,600,295" style="--zd:1.4s;--zt:2s">
+        <img src="prints/liga/liga-griselbrand.png">
+        <div class="ring" style="--d:3.6s;left:780px;top:80px;width:110px;height:420px"></div>
+      </div>
+    </div>
+    <div class="gb">
+      <div class="key a-fade" style="--d:4.2s"><span><i style="background:#8b93a1"></i>nov/26</span><span><i style="background:var(--accent)"></i>dez/26</span><span style="margin-left:auto">R$ (aprox.)</span></div>
+      <div class="gr a-left" style="--d:4.6s"><div class="nm">Avacyn Restored<small>a mais barata</small></div>
+        <div class="bars"><div class="bar nov" style="width:16%;--d:4.9s">33</div><div class="bar dez" style="width:18%;--d:5.4s">73</div></div></div>
+      <div class="gr a-left" style="--d:5.8s"><div class="nm">MagicFest / GP<small>promo</small></div>
+        <div class="bars"><div class="bar nov" style="width:16%;--d:6s">37</div><div class="bar dez" style="width:22%;--d:6.2s">88</div></div></div>
+      <div class="gr a-left" style="--d:6.6s"><div class="nm">Innistrad Remastered<small>movie poster</small></div>
+        <div class="bars"><div class="bar nov" style="width:36%;--d:6.8s">143</div><div class="bar dez" style="width:53%;--d:7s">212</div></div></div>
+      <div class="gr a-left" style="--d:9s"><div class="nm">Secret Lair<small>Read the Fine Print</small></div>
+        <div class="bars"><div class="bar nov" style="width:17%;--d:9.4s">68</div><div class="bar dez" style="width:100%;--d:10.4s">~400</div></div></div>
+    </div>
+    <div class="small a-fade" style="--d:5s">valores aproximados, lidos do gráfico da LigaMagic</div>
+  </section>
+
+  <!-- 4 o que é Game Changer -->
+  <section class="scene" id="s4" data-w="22">
+    <div class="h2 a-up">Voltou como <span class="acc">Game Changer</span></div>
+    <div class="txt a-up" style="--d:.8s">cartas que <b class="acc">desequilibram o jogo</b> sozinhas</div>
+    <div class="gcchips">
+      <div class="chip a-pop" style="--d:2.4s">🔍 tutores</div>
+      <div class="chip a-pop" style="--d:3s">💎 fast mana</div>
+      <div class="chip a-pop" style="--d:3.6s">♾️ peças de combo</div>
+    </div>
+  </section>
+
+  <!-- 5 brackets -->
+  <section class="scene" id="s5" data-w="22">
+    <div class="h2 a-up" style="font-size:60px">Game Changers por bracket</div>
+    <div class="ladder">
+      <div class="step a-left" style="--d:.4s"><div class="n">1</div><div class="nm">Exhibition</div><div class="gc warn">proibido</div></div>
+      <div class="step a-left" style="--d:.8s"><div class="n">2</div><div class="nm">Battlecruiser</div><div class="gc warn">proibido</div></div>
+      <div class="step a-left" style="--d:2.4s"><div class="n">3</div><div class="nm">Clash</div><div class="gc acc">até 3</div></div>
+      <div class="step a-left" style="--d:3.8s"><div class="n">4</div><div class="nm">High-Power</div><div class="gc acc">até 6</div></div>
+      <div class="step a-left" style="--d:5s"><div class="n">5</div><div class="nm">Unlimited</div><div class="gc" style="color:#4dff9a">sem limite</div></div>
+    </div>
+  </section>
+
+  <!-- 6 enquete + CTA -->
+  <section class="scene sources" id="s6" data-w="18">
+    <div class="mtg sm a-pop" style="width:250px"><img src="cards/griselbrand.jpg"></div>
+    <div class="h2 a-up" style="--d:.2s;font-size:62px">Griselbrand na sua mesa:</div>
+    <div class="vote a-up" style="--d:.6s"><div style="background:#1f8f4e">✅ ACEITA</div><div style="background:#a3253e">🚫 VETA</div></div>
+    <div class="small a-fade" style="--d:1s">vota nos stories 👆 · fontes na legenda</div>
+    <div class="cta a-pop" style="--d:1.6s">Segue a @sagarelictcg</div>
+  </section>
+</div>
+<script src="spot.js"></script>
+<script src="engine.js"></script>
+</body>
+</html>
