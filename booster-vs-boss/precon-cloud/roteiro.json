@@ -1,7 +1,7 @@
 {
  "video": "dl/bruto.mp4",
  "saida": "saida.mp4",
- "congelar_fim": 4.2,
+ "congelar_fim": 5.4,
  "y_rotulo": 1600,
  "volume_original": 1.0,
  "musica_sintetizada": 0.12,
@@ -112,6 +112,28 @@
   },
   {
    "de": 112.0,
+   "ate": 149.6,
+   "vel": 1.4,
+   "zoom": 1.75,
+   "centro": [
+    440,
+    680
+   ],
+   "obs": "cartas"
+  },
+  {
+   "de": 149.6,
+   "ate": 151.0,
+   "vel": 0.8,
+   "zoom": 1.75,
+   "centro": [
+    440,
+    680
+   ],
+   "obs": "Sephiroth (mais lento)"
+  },
+  {
+   "de": 151.0,
    "ate": 175.0,
    "vel": 1.4,
    "zoom": 1.75,
@@ -135,6 +157,28 @@
   },
   {
    "de": 197.0,
+   "ate": 209.5,
+   "vel": 1.4,
+   "zoom": 1.75,
+   "centro": [
+    440,
+    680
+   ],
+   "obs": "cartas"
+  },
+  {
+   "de": 209.5,
+   "ate": 212.9,
+   "vel": 0.65,
+   "zoom": 1.75,
+   "centro": [
+    440,
+    680
+   ],
+   "obs": "Colossus Hammer -> Buster Sword (lento)"
+  },
+  {
+   "de": 212.9,
    "ate": 229.0,
    "vel": 1.4,
    "zoom": 1.75,
@@ -456,7 +500,7 @@
    "max": 2.2
   },
   {
-   "t": 211.8,
+   "t": 212.05,
    "nome": "Hero's Blade",
    "max": 2.2,
    "sub": "a Buster Sword"
@@ -513,11 +557,115 @@
   }
  ],
  "placar": {
-  "seg": 12,
+  "seg": 16,
   "offset": 0.5,
   "titulo": "PRECON LIMIT BREAK",
   "pago": 345.0,
   "hoje": 499.75,
   "rodape": "Mesmo amassado, valeu?"
- }
+ },
+ "narracao": [
+  {
+   "arquivo": "audio/n1_caixa.mp3",
+   "t": 0.3,
+   "volume": 1.0
+  },
+  {
+   "arquivo": "audio/n2_abrindo.mp3",
+   "t": 10.8,
+   "volume": 1.0
+  },
+  {
+   "arquivo": "audio/n3_pack.mp3",
+   "t": 41.579,
+   "volume": 1.0
+  },
+  {
+   "arquivo": "audio/n4_cloud.mp3",
+   "t": 64.496,
+   "volume": 1.0
+  },
+  {
+   "arquivo": "audio/n5_tifa.mp3",
+   "t": 72.246,
+   "volume": 1.0
+  },
+  {
+   "arquivo": "audio/n6_sephiroth.mp3",
+   "t": 97.134,
+   "volume": 1.0
+  },
+  {
+   "arquivo": "audio/n7_equipamentos.mp3",
+   "t": 103.587,
+   "volume": 1.0
+  },
+  {
+   "arquivo": "audio/n8_hammer.mp3",
+   "t": 135.353,
+   "volume": 1.0
+  },
+  {
+   "arquivo": "audio/n9_placar.mp3",
+   "t": 159.277,
+   "volume": 1.0
+  }
+ ],
+ "efeitos": [
+  {
+   "arquivo": "audio/sfx_caixa.mp3",
+   "t": 1.2,
+   "volume": 0.6
+  },
+  {
+   "arquivo": "audio/sfx_brilho.mp3",
+   "t": 51.913,
+   "volume": 0.5
+  },
+  {
+   "arquivo": "audio/sfx_powerup.mp3",
+   "t": 70.623,
+   "volume": 0.3
+  },
+  {
+   "arquivo": "audio/sfx_martelo.mp3",
+   "t": 135.242,
+   "volume": 0.7
+  },
+  {
+   "arquivo": "audio/sfx_espada.mp3",
+   "t": 138.653,
+   "volume": 0.7
+  },
+  {
+   "arquivo": "audio/sfx_registradora.mp3",
+   "t": 159.827,
+   "volume": 0.6
+  },
+  {
+   "arquivo": "audio/sfx_whoosh.mp3",
+   "t": 5.8,
+   "volume": 0.35
+  },
+  {
+   "arquivo": "audio/sfx_whoosh.mp3",
+   "t": 10.3,
+   "volume": 0.35
+  },
+  {
+   "arquivo": "audio/sfx_whoosh.mp3",
+   "t": 40.646,
+   "volume": 0.35
+  },
+  {
+   "arquivo": "audio/sfx_whoosh.mp3",
+   "t": 63.563,
+   "volume": 0.35
+  },
+  {
+   "arquivo": "audio/sfx_whoosh.mp3",
+   "t": 158.177,
+   "volume": 0.35
+  }
+ ]
 }
