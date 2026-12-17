@@ -120,6 +120,7 @@
     },
     "pop_minima": 0.05,
     "combos_contados": 10,
-    "saturacao": 2.0
+    "saturacao": 2.0,
+    "taxa_min_comandante": 0.01
   }
 }

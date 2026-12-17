@@ -1,0 +1,15 @@
+n,t,carta,foil,raridade,funcoes,nota,carimbo,insercao_%,percentil_set,s_insercao,s_sinergia,s_funcao,bonus_tribo,preco_brl,referencia,motivo,preliminar
+1,9.0,Fateshaper Aspirant,False,comum,recursão/proteção,24,BULK,0.09,20,25,0,42,1,0.13,Monk Idealist,"em 0,1% dos decks brancos",False
+2,16.5,Rampart Hunter,False,comum,outra,12,BULK,0.065,13,17,0,18,0,0.09,Ravenous Chupacabra,"em 0,1% dos decks pretos",False
+3,19.0,Inspired Tethermage,False,comum,outra,27,BULK,0.147,33,40,0,20,5,0.14,Oath of Nissa,"em 0,1% dos decks verdes",False
+4,20.75,Eardrum Rattler,False,comum,outra,11,BULK,0.045,8,11,0,18,1,0.14,Rogue's Passage,"em 0,0% dos decks vermelhos",False
+5,23.0,Sphinx's Approach,False,comum,compra,56,FILLER,0.515,77,89,0,68,0,0.34,Fact or Fiction,"compra 2 instantânea, 6 mil decks",False
+6,25.0,Afterthought Sentry,False,comum,remoção,19,BULK,0.038,3,8,0,52,0,0.13,Scavenging Ooze,"em 0,0% dos decks",False
+7,27.0,Terminal Criticism,False,incomum,remoção,23,BULK,0.082,6,12,0,60,0,0.17,Infernal Grasp,"em 0,1% dos decks pretos",False
+8,29.25,Konstrari Charm,False,incomum,remoção/ramp,57,FILLER,1.257,88,94,0,65,0,0.3,Gruul Charm,1.919 decks de Aerid Konstrari,False
+9,32.0,"Ruric Thar, Biomagus",False,incomum,finalizador/compra,37,BULK,0.203,24,35,9,58,3,0.17,Consecrated Sphinx,"em 0,2% dos decks azuis",False
+10,34.5,"Proft, Sinister Mastermind",False,incomum,outra/remoção,21,BULK,0.078,4,11,0,52,1,0.15,Murderous Rider,"em 0,1% dos decks pretos",False
+11,37.0,"Proft, Consulting Detective",False,incomum,compra,39,BULK,0.268,38,47,0,62,1,0.17,Faerie Mastermind,"em 0,3% dos decks azuis",False
+12,39.75,Return to the Light Realms,False,mítica,recursão/finalizador,58,FILLER,1.761,83,91,13,58,0,19.75,Open the Vaults,5ª mítica mais jogada do set,False
+13,42.0,Living Library,True,comum,remoção,19,BULK,0.042,6,10,0,50,0,0.19,Meteor Golem,"em 0,0% dos decks",False
+14,45.25,Meticulous Commons,True,comum,land utilitária,54,FILLER,1.236,91,95,6,48,0,0.28,Scoured Barrens,8ª comum mais jogada do set,False

@@ -42,9 +42,13 @@ def bonus_tribo(type_line):
 def sinergia(nome, dados, top100):
     S = CFG["sinergia"]
     nomes_top = {c["nome"] for c in top100}
-    em_pagina = [c["nome"] for c in top100 if nome in c["cartas"]]
-    via_carta = [t["nome"] for t in dados["edhrec"].get("top_commanders", []) if t["nome"] in nomes_top and t["nome"] not in em_pagina]
-    n = len(em_pagina) + 0.5 * len(via_carta)
+    decks_cmd = {c["nome"]: c["decks"] for c in top100}
+    em_pagina = [c["nome"] for c in top100 if nome in c["cartas"] and c["cartas"][nome]["lista"] != "New Cards"]
+    # via página da carta: só conta se a carta está em ≥ taxa_min dos decks daquele comandante
+    via_carta = [t["nome"] for t in dados["edhrec"].get("top_commanders", [])
+                 if t["nome"] in nomes_top and t["nome"] not in em_pagina
+                 and (t["decks"] or 0) / decks_cmd[t["nome"]] >= S["taxa_min_comandante"]]
+    n = len(em_pagina) + len(via_carta)
     s_cmd = min(100.0, 100 * n / S["comandantes_para_100"])
     pts = []
     for c in dados["spellbook"].get("combos", []):
@@ -69,8 +73,8 @@ def desempate(nota, preco):
     D = CFG["desempate_preco"]
     for corte, abaixo, acima in ((40, "BULK", "FILLER"), (70, "FILLER", "DECK")):
         if abs(nota - corte) <= D["margem"] and preco is not None:
-            if preco >= D["alto_brl"]: return acima, f"preço alto (R$ {preco:.2f}) sobe"
-            if preco <= D["baixo_brl"]: return abaixo, f"preço baixo (R$ {preco:.2f}) desce"
+            if preco >= D["alto_brl"]: return acima, f"preço alto (R$ {preco:.2f}) sobe".replace(".", ",")
+            if preco <= D["baixo_brl"]: return abaixo, f"preço baixo (R$ {preco:.2f}) desce".replace(".", ",")
     return carimbo_por_nota(nota), None
 
 def main(pasta):
@@ -110,8 +114,8 @@ def main(pasta):
         else:
             carimbo, obs = desempate(nota, preco)
         # motivo automático (até 6 palavras); pode ser sobrescrito em motivos.json
-        if sin["top100_pagina"]:
-            auto = f"em {len(sin['top100_pagina'])} dos top 100 comandantes"
+        if sin["top100_pagina"] or sin["top100_via_carta"]:
+            auto = f"em {len(sin['top100_pagina']) + len(sin['top100_via_carta'])} dos top 100 comandantes"
         elif e.get("top_commanders") and e["top_commanders"][0]["decks"] and ins and rel >= 80:
             auto = f"{e['top_commanders'][0]['decks']} decks de {e['top_commanders'][0]['nome'].split(',')[0]}"
         else:

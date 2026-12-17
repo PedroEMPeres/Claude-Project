@@ -1,0 +1,1682 @@
+[
+{
+"nome": "Academic Ascent",
+"raridade": "common",
+"insercao": 0.0015363536823760741,
+"potential_decks": 1221073
+},
+{
+"nome": "Aerid Konstrari",
+"raridade": "mythic",
+"insercao": 0.01609176955346879,
+"potential_decks": 535864
+},
+{
+"nome": "Afterthought Sentry",
+"raridade": "common",
+"insercao": 0.0003754195476316605,
+"potential_decks": 2455919
+},
+{
+"nome": "Ajani Resolute",
+"raridade": "mythic",
+"insercao": 0.013939635287667089,
+"potential_decks": 1692512
+},
+{
+"nome": "Ajani's Anguish",
+"raridade": "rare",
+"insercao": 0.019123476543939505,
+"potential_decks": 1191206
+},
+{
+"nome": "Ajani Unrelenting",
+"raridade": "mythic",
+"insercao": 0.0142895241797508,
+"potential_decks": 1769828
+},
+{
+"nome": "Apex Witchstalker",
+"raridade": "common",
+"insercao": 0.0013734639488452898,
+"potential_decks": 1209351
+},
+{
+"nome": "Arcane Amphisbaena",
+"raridade": "common",
+"insercao": 0.0017511967680466658,
+"potential_decks": 1140363
+},
+{
+"nome": "Archive Arbiter",
+"raridade": "uncommon",
+"insercao": 0.00221860597382521,
+"potential_decks": 2394747
+},
+{
+"nome": "Arni, Humble Scribe",
+"raridade": "uncommon",
+"insercao": 0.003141884130094011,
+"potential_decks": 1179547
+},
+{
+"nome": "Arni, Renowned Champion",
+"raridade": "uncommon",
+"insercao": 0.001128476117026275,
+"potential_decks": 1181239
+},
+{
+"nome": "Artifist Acumen",
+"raridade": "common",
+"insercao": 0.005139181502046116,
+"potential_decks": 1161469
+},
+{
+"nome": "Avatar of Burgeoning Echoes",
+"raridade": "mythic",
+"insercao": 0.011050507656304704,
+"potential_decks": 542690
+},
+{
+"nome": "Awaken the Inferno",
+"raridade": "common",
+"insercao": 0.0012673133887384348,
+"potential_decks": 1181239
+},
+{
+"nome": "Bestial Incursion",
+"raridade": "common",
+"insercao": 0.0006907220203619096,
+"potential_decks": 1111880
+},
+{
+"nome": "Blazing Crescendo",
+"raridade": "common",
+"insercao": 0.009856320201743568,
+"potential_decks": 5440570
+},
+{
+"nome": "Blessed Ghoul",
+"raridade": "common",
+"insercao": 0.0025694980866384325,
+"potential_decks": 563145
+},
+{
+"nome": "Bloodline Recollector // Ancestral Craving",
+"raridade": "mythic",
+"insercao": 0.006392380308910385,
+"potential_decks": 2439154
+},
+{
+"nome": "Bloombrute",
+"raridade": "uncommon",
+"insercao": 0.019424447223315863,
+"potential_decks": 490207
+},
+{
+"nome": "Blossom-Blessed Angel // Seed Suture",
+"raridade": "common",
+"insercao": 0.004644976509923359,
+"potential_decks": 490207
+},
+{
+"nome": "Break Under Pressure",
+"raridade": "uncommon",
+"insercao": 0.0019247452839705438,
+"potential_decks": 1239125
+},
+{
+"nome": "Budding Insurgent",
+"raridade": "common",
+"insercao": 0.0012707547028086507,
+"potential_decks": 1131611
+},
+{
+"nome": "Campus Crier",
+"raridade": "common",
+"insercao": 0.0008541667860971457,
+"potential_decks": 1221073
+},
+{
+"nome": "Carnivorous Cultivator // Enroot",
+"raridade": "rare",
+"insercao": 0.010488541928985143,
+"potential_decks": 1111880
+},
+{
+"nome": "Cast Away Doubt",
+"raridade": "common",
+"insercao": 0.010534685100027832,
+"potential_decks": 1354573
+},
+{
+"nome": "Chandra, Chill of Compliance",
+"raridade": "mythic",
+"insercao": 0.009518715588929298,
+"potential_decks": 2380048
+},
+{
+"nome": "Chandra's Emberling",
+"raridade": "common",
+"insercao": 0.0017688216907228067,
+"potential_decks": 1211541
+},
+{
+"nome": "Chandra, Torch of Defiance",
+"raridade": "mythic",
+"insercao": 0.022582008870394094,
+"potential_decks": 5440570
+},
+{
+"nome": "Charge the Sanctum",
+"raridade": "common",
+"insercao": 0.001451096454859738,
+"potential_decks": 627112
+},
+{
+"nome": "Clash of Elements",
+"raridade": "uncommon",
+"insercao": 0.002151444842860156,
+"potential_decks": 616330
+},
+{
+"nome": "Codie, Ravenous Codex",
+"raridade": "rare",
+"insercao": 0.000664476584962957,
+"potential_decks": 161029
+},
+{
+"nome": "Command the Stage",
+"raridade": "uncommon",
+"insercao": 0.0035310656102205446,
+"potential_decks": 1171601
+},
+{
+"nome": "Compel Brutality",
+"raridade": "common",
+"insercao": 0.002707206920679346,
+"potential_decks": 1179075
+},
+{
+"nome": "Countersculpt",
+"raridade": "uncommon",
+"insercao": 0.00892491353766709,
+"potential_decks": 1259508
+},
+{
+"nome": "Craftwork Crusher",
+"raridade": "uncommon",
+"insercao": 0.0046086383532844884,
+"potential_decks": 509912
+},
+{
+"nome": "Craterclaw Colossus",
+"raridade": "mythic",
+"insercao": 0.017433332504627568,
+"potential_decks": 1769828
+},
+{
+"nome": "Cruel Calculations",
+"raridade": "rare",
+"insercao": 0.005781616460889281,
+"potential_decks": 1229241
+},
+{
+"nome": "Cryotheory Adept",
+"raridade": "common",
+"insercao": 0.00040524031683349625,
+"potential_decks": 1179547
+},
+{
+"nome": "Curse-Marred Demon",
+"raridade": "rare",
+"insercao": 0.012456283799779384,
+"potential_decks": 1191206
+},
+{
+"nome": "Danitha, Spear of Agony",
+"raridade": "uncommon",
+"insercao": 0.0007523476397554674,
+"potential_decks": 1269360
+},
+{
+"nome": "Danitha, Sword of Hope",
+"raridade": "uncommon",
+"insercao": 0.005750985889239224,
+"potential_decks": 1201707
+},
+{
+"nome": "Darklight Phoenix",
+"raridade": "mythic",
+"insercao": 0.003932676902783144,
+"potential_decks": 1219017
+},
+{
+"nome": "Dark Matter Manipulator",
+"raridade": "rare",
+"insercao": 0.006530038993080193,
+"potential_decks": 1228936
+},
+{
+"nome": "Dedicated Commons",
+"raridade": "common",
+"insercao": 0.013008892777209754,
+"potential_decks": 569226
+},
+{
+"nome": "Denzilore Fatehold",
+"raridade": "mythic",
+"insercao": 0.010698474178216368,
+"potential_decks": 626351
+},
+{
+"nome": "Deserted Beach",
+"raridade": "rare",
+"insercao": 0.17950255447962765,
+"potential_decks": 2551596
+},
+{
+"nome": "Desperate Futurescribe",
+"raridade": "uncommon",
+"insercao": 0.0017797857411780812,
+"potential_decks": 584340
+},
+{
+"nome": "Diviner of Victory // Unwind History",
+"raridade": "rare",
+"insercao": 0.0059348571029322564,
+"potential_decks": 1259508
+},
+{
+"nome": "Divining Duelist",
+"raridade": "common",
+"insercao": 0.0018897085067402994,
+"potential_decks": 1179547
+},
+{
+"nome": "Draconic Visitor",
+"raridade": "rare",
+"insercao": 0.02249904718411425,
+"potential_decks": 1191206
+},
+{
+"nome": "Eardrum Rattler",
+"raridade": "common",
+"insercao": 0.00045324273845559346,
+"potential_decks": 1242160
+},
+{
+"nome": "Edgar, Ancient Bloodlord",
+"raridade": "uncommon",
+"insercao": 0.0065653341457278264,
+"potential_decks": 584281
+},
+{
+"nome": "Edgar, Moonlit Sovereign",
+"raridade": "uncommon",
+"insercao": 0.001573910853689247,
+"potential_decks": 1111880
+},
+{
+"nome": "Emergency Phytomedic // Seed Suture",
+"raridade": "common",
+"insercao": 0.005590200661435956,
+"potential_decks": 515545
+},
+{
+"nome": "Emrakul, the Exigent Doom",
+"raridade": "mythic",
+"insercao": 0.011884785417347641,
+"potential_decks": 2517841
+},
+{
+"nome": "Enlightened Confidant",
+"raridade": "mythic",
+"insercao": 0.009298013839783707,
+"potential_decks": 1692512
+},
+{
+"nome": "Entrust the Spark",
+"raridade": "rare",
+"insercao": 0.011564910578773607,
+"potential_decks": 511288
+},
+{
+"nome": "Essence Burn",
+"raridade": "uncommon",
+"insercao": 0.0008361274204461697,
+"potential_decks": 1191206
+},
+{
+"nome": "Extended Absence",
+"raridade": "common",
+"insercao": 0.0022640242576390146,
+"potential_decks": 1209351
+},
+{
+"nome": "Extrapolate the Impossible",
+"raridade": "rare",
+"insercao": 0.0004833893259302536,
+"potential_decks": 1199861
+},
+{
+"nome": "Eye of Jace",
+"raridade": "uncommon",
+"insercao": 0.0032855245251377286,
+"potential_decks": 2394747
+},
+{
+"nome": "Face Yourself",
+"raridade": "rare",
+"insercao": 0.006564141187470022,
+"potential_decks": 1232149
+},
+{
+"nome": "Fatehold Annex",
+"raridade": "common",
+"insercao": 0.015905899293769243,
+"potential_decks": 588901
+},
+{
+"nome": "Fatehold Charm",
+"raridade": "uncommon",
+"insercao": 0.031079416828096264,
+"potential_decks": 612238
+},
+{
+"nome": "Fatehold Chronologist // Peer Review",
+"raridade": "common",
+"insercao": 0.004655935750680477,
+"potential_decks": 616847
+},
+{
+"nome": "Fateshaper Aspirant",
+"raridade": "common",
+"insercao": 0.000904793220688324,
+"potential_decks": 1145013
+},
+{
+"nome": "Fblthp, Impossibly Lost",
+"raridade": "uncommon",
+"insercao": 0.009771883625749548,
+"potential_decks": 1229241
+},
+{
+"nome": "Fblthp, Knows the Way",
+"raridade": "uncommon",
+"insercao": 0.00206946792819369,
+"potential_decks": 1111880
+},
+{
+"nome": "Ferocity of the Hunt",
+"raridade": "common",
+"insercao": 0.01148216845470957,
+"potential_decks": 484142
+},
+{
+"nome": "Flickering Hound",
+"raridade": "rare",
+"insercao": 0.03271647884358628,
+"potential_decks": 1154189
+},
+{
+"nome": "Flourishing Grapple",
+"raridade": "uncommon",
+"insercao": 0.0010190309146407917,
+"potential_decks": 1073569
+},
+{
+"nome": "Formidable Commons",
+"raridade": "common",
+"insercao": 0.012598405840743858,
+"potential_decks": 488157
+},
+{
+"nome": "Frostbite Pyromental",
+"raridade": "rare",
+"insercao": 0.0021219940563564537,
+"potential_decks": 582471
+},
+{
+"nome": "Fulminous Forte",
+"raridade": "uncommon",
+"insercao": 0.001574874538912665,
+"potential_decks": 1191206
+},
+{
+"nome": "Gallia, the Merrymaker",
+"raridade": "uncommon",
+"insercao": 0.002553772427016502,
+"potential_decks": 1211541
+},
+{
+"nome": "Gallia, Tragic Host",
+"raridade": "uncommon",
+"insercao": 0.0003930192676283668,
+"potential_decks": 1239125
+},
+{
+"nome": "Gardenize",
+"raridade": "rare",
+"insercao": 0.016415794789773598,
+"potential_decks": 1055386
+},
+{
+"nome": "Garruk, Curse Breaker",
+"raridade": "mythic",
+"insercao": 0.007866477001437371,
+"potential_decks": 1612666
+},
+{
+"nome": "Garruk, Veiled Butcher",
+"raridade": "mythic",
+"insercao": 0.004222127125096563,
+"potential_decks": 1799330
+},
+{
+"nome": "Geist of Saint Thalia",
+"raridade": "uncommon",
+"insercao": 0.06155831118552017,
+"potential_decks": 1229241
+},
+{
+"nome": "Generous Revival",
+"raridade": "uncommon",
+"insercao": 0.0028432102085831075,
+"potential_decks": 1275319
+},
+{
+"nome": "Germinate Recruits",
+"raridade": "rare",
+"insercao": 0.007240916061716374,
+"potential_decks": 1135906
+},
+{
+"nome": "Ghalta the Immovable",
+"raridade": "uncommon",
+"insercao": 0.010403964382145867,
+"potential_decks": 1221073
+},
+{
+"nome": "Ghalta the Unstoppable",
+"raridade": "uncommon",
+"insercao": 0.028205930918488237,
+"potential_decks": 1140363
+},
+{
+"nome": "Gideon's Memorial",
+"raridade": "rare",
+"insercao": 0.008691371608130173,
+"potential_decks": 1192447
+},
+{
+"nome": "Gideon the Oathless",
+"raridade": "rare",
+"insercao": 0.00479682001245061,
+"potential_decks": 1259376
+},
+{
+"nome": "Graft Surgeon",
+"raridade": "common",
+"insercao": 0.001052023670972774,
+"potential_decks": 1135906
+},
+{
+"nome": "Greenhouse Propagator",
+"raridade": "common",
+"insercao": 0.011447225827167761,
+"potential_decks": 1121145
+},
+{
+"nome": "Grim Repriser",
+"raridade": "uncommon",
+"insercao": 0.0007212697161715707,
+"potential_decks": 568442
+},
+{
+"nome": "Guiding Hydra",
+"raridade": "rare",
+"insercao": 0.010606511454292873,
+"potential_decks": 1135906
+},
+{
+"nome": "Hall of Echoes",
+"raridade": "rare",
+"insercao": 0.01695063684881514,
+"potential_decks": 2375132
+},
+{
+"nome": "Hallway Heckler // Vicious Verse",
+"raridade": "common",
+"insercao": 0.003255969987858229,
+"potential_decks": 587229
+},
+{
+"nome": "Hapatra, the Desert Fang",
+"raridade": "uncommon",
+"insercao": 0.005336454491062597,
+"potential_decks": 496397
+},
+{
+"nome": "Hapatra, the Desert Frost",
+"raridade": "uncommon",
+"insercao": 0.0026383969757280824,
+"potential_decks": 1198834
+},
+{
+"nome": "Haunted Ridge",
+"raridade": "rare",
+"insercao": 0.17433578332705515,
+"potential_decks": 2551163
+},
+{
+"nome": "Heartstring Puller",
+"raridade": "common",
+"insercao": 0.0005164069252708385,
+"potential_decks": 1181239
+},
+{
+"nome": "Heartwood Crafter // Soul Tether",
+"raridade": "uncommon",
+"insercao": 0.02887990700306676,
+"potential_decks": 523028
+},
+{
+"nome": "Hexhaven Battalion",
+"raridade": "common",
+"insercao": 0.001745831706714247,
+"potential_decks": 1145013
+},
+{
+"nome": "Hexhaven Dueling Arena",
+"raridade": "uncommon",
+"insercao": 0.0029589764597262257,
+"potential_decks": 2394747
+},
+{
+"nome": "Hexhaven Invigorator",
+"raridade": "mythic",
+"insercao": 0.02724132578836739,
+"potential_decks": 1140363
+},
+{
+"nome": "Hungering Puppetbeast",
+"raridade": "rare",
+"insercao": 0.004769399575493758,
+"potential_decks": 1111880
+},
+{
+"nome": "Hunter's Axe",
+"raridade": "uncommon",
+"insercao": 0.004613602565054051,
+"potential_decks": 1064461
+},
+{
+"nome": "Icy Reception",
+"raridade": "common",
+"insercao": 0.0022471662485861743,
+"potential_decks": 1270489
+},
+{
+"nome": "Identity Echo",
+"raridade": "rare",
+"insercao": 0.00893860608694349,
+"potential_decks": 1201194
+},
+{
+"nome": "Infinite Coursework",
+"raridade": "common",
+"insercao": 0.0018295842719206405,
+"potential_decks": 1229241
+},
+{
+"nome": "Ingris Stingerquill",
+"raridade": "mythic",
+"insercao": 0.016938615388707147,
+"potential_decks": 601584
+},
+{
+"nome": "Innovative Commons",
+"raridade": "common",
+"insercao": 0.01341089000958786,
+"potential_decks": 577814
+},
+{
+"nome": "Inspired Tethermage",
+"raridade": "common",
+"insercao": 0.0014661997977836881,
+"potential_decks": 1140363
+},
+{
+"nome": "Jace, Reality Sculptor",
+"raridade": "rare",
+"insercao": 0.014271575309097808,
+"potential_decks": 1170018
+},
+{
+"nome": "Jace's Machinations",
+"raridade": "rare",
+"insercao": 0.011181350178006016,
+"potential_decks": 1259508
+},
+{
+"nome": "Jiang Yanggu, Alone",
+"raridade": "uncommon",
+"insercao": 0.0016376241779213734,
+"potential_decks": 1262805
+},
+{
+"nome": "Jiang Yanggu, Never Alone",
+"raridade": "uncommon",
+"insercao": 0.005821830417156643,
+"potential_decks": 1140363
+},
+{
+"nome": "Karn, Argent Defender",
+"raridade": "rare",
+"insercao": 0.0018533103310331032,
+"potential_decks": 2559744
+},
+{
+"nome": "Karn, Gilded Guardian",
+"raridade": "rare",
+"insercao": 0.006536930766382821,
+"potential_decks": 172864
+},
+{
+"nome": "Keeper of the Quiet Hour",
+"raridade": "common",
+"insercao": 0.0007168685618561857,
+"potential_decks": 2559744
+},
+{
+"nome": "Kindred Judgment",
+"raridade": "rare",
+"insercao": 0.020924649255884435,
+"potential_decks": 1154189
+},
+{
+"nome": "Kiora of Fire and Ashes",
+"raridade": "uncommon",
+"insercao": 0.0021985977345272364,
+"potential_decks": 1232149
+},
+{
+"nome": "Kiora of Salt and Sand",
+"raridade": "uncommon",
+"insercao": 0.005704578779496016,
+"potential_decks": 529224
+},
+{
+"nome": "Konstrari Annex",
+"raridade": "common",
+"insercao": 0.010879144982153895,
+"potential_decks": 501510
+},
+{
+"nome": "Konstrari Charm",
+"raridade": "uncommon",
+"insercao": 0.012574852589153926,
+"potential_decks": 523028
+},
+{
+"nome": "Konstrari Improviser // Soul Tether",
+"raridade": "common",
+"insercao": 0.013549081773045403,
+"potential_decks": 501510
+},
+{
+"nome": "Koth of the Homestead",
+"raridade": "uncommon",
+"insercao": 0.0056377248440246785,
+"potential_decks": 1154189
+},
+{
+"nome": "Koth, the Geomancer",
+"raridade": "uncommon",
+"insercao": 0.016578996412039564,
+"potential_decks": 1191206
+},
+{
+"nome": "Kwia Vigorbloom",
+"raridade": "mythic",
+"insercao": 0.018195301533490478,
+"potential_decks": 528598
+},
+{
+"nome": "Last Gasp",
+"raridade": "common",
+"insercao": 0.0011057089069934107,
+"potential_decks": 5549381
+},
+{
+"nome": "Lich's Relic",
+"raridade": "rare",
+"insercao": 0.017672047012112238,
+"potential_decks": 1199861
+},
+{
+"nome": "Liliana the Faultless",
+"raridade": "rare",
+"insercao": 0.023798354162333855,
+"potential_decks": 1692512
+},
+{
+"nome": "Liliana the Repentant",
+"raridade": "rare",
+"insercao": 0.011142480812302357,
+"potential_decks": 1799330
+},
+{
+"nome": "Living Library",
+"raridade": "common",
+"insercao": 0.0004213388721230259,
+"potential_decks": 2394747
+},
+{
+"nome": "Loot, the Anomaly",
+"raridade": "uncommon",
+"insercao": 0.001065034055456191,
+"potential_decks": 1209351
+},
+{
+"nome": "Loot, the Nexus",
+"raridade": "uncommon",
+"insercao": 0.0084380733535564,
+"potential_decks": 1064461
+},
+{
+"nome": "Loyal Tutor",
+"raridade": "rare",
+"insercao": 0.018963649183955423,
+"potential_decks": 1221073
+},
+{
+"nome": "Lyra, Archangel of Dawn",
+"raridade": "rare",
+"insercao": 0.012469317294605127,
+"potential_decks": 1192447
+},
+{
+"nome": "Lyra, Tolarian Archangel",
+"raridade": "rare",
+"insercao": 0.006171287810933739,
+"potential_decks": 1229241
+},
+{
+"nome": "Mabel, Bitter Recluse",
+"raridade": "uncommon",
+"insercao": 0.001696872101739274,
+"potential_decks": 1259376
+},
+{
+"nome": "Mabel, Valley Hero",
+"raridade": "uncommon",
+"insercao": 0.006123498419388831,
+"potential_decks": 593125
+},
+{
+"nome": "Marwyn, the Clearcutter",
+"raridade": "uncommon",
+"insercao": 0.0025187755899832793,
+"potential_decks": 1171601
+},
+{
+"nome": "Marwyn, the Preserver",
+"raridade": "uncommon",
+"insercao": 0.011637448289062012,
+"potential_decks": 1055386
+},
+{
+"nome": "Massacre Girl, Most Wanted",
+"raridade": "uncommon",
+"insercao": 0.005703160616104699,
+"potential_decks": 1199861
+},
+{
+"nome": "Master of Barbs",
+"raridade": "rare",
+"insercao": 0.005552899852209432,
+"potential_decks": 1232149
+},
+{
+"nome": "Medic's Kitesail",
+"raridade": "common",
+"insercao": 0.0015454659719795034,
+"potential_decks": 2394747
+},
+{
+"nome": "Memory Trap",
+"raridade": "common",
+"insercao": 0.0019097957288384888,
+"potential_decks": 1221073
+},
+{
+"nome": "Meticulous Commons",
+"raridade": "common",
+"insercao": 0.012359161494819275,
+"potential_decks": 563145
+},
+{
+"nome": "Mind Meanderer",
+"raridade": "uncommon",
+"insercao": 0.0004596235389838995,
+"potential_decks": 511288
+},
+{
+"nome": "Mindseeker Oculus",
+"raridade": "common",
+"insercao": 0.0022678197647062813,
+"potential_decks": 1179547
+},
+{
+"nome": "Multiply by Zero",
+"raridade": "uncommon",
+"insercao": 0.008001760203890283,
+"potential_decks": 1199861
+},
+{
+"nome": "Murmuring Volume",
+"raridade": "common",
+"insercao": 0.003419812240931871,
+"potential_decks": 2434929
+},
+{
+"nome": "No Admittance",
+"raridade": "common",
+"insercao": 0.0017920423184893946,
+"potential_decks": 1262805
+},
+{
+"nome": "Null Summoner",
+"raridade": "rare",
+"insercao": 0.001281366451727778,
+"potential_decks": 629016
+},
+{
+"nome": "Omnipresence",
+"raridade": "mythic",
+"insercao": 0.006809063972599805,
+"potential_decks": 1073569
+},
+{
+"nome": "Overgrown Farmland",
+"raridade": "rare",
+"insercao": 0.18811935699388654,
+"potential_decks": 2288563
+},
+{
+"nome": "Overwrite the Multiverse",
+"raridade": "mythic",
+"insercao": 0.009598370806959678,
+"potential_decks": 1280634
+},
+{
+"nome": "Paradox Shaper // Omit Variables",
+"raridade": "uncommon",
+"insercao": 0.003213460630058199,
+"potential_decks": 891251
+},
+{
+"nome": "Perfected Theory",
+"raridade": "uncommon",
+"insercao": 0.002988637370475628,
+"potential_decks": 1343087
+},
+{
+"nome": "Pia, Aether Ascetic",
+"raridade": "uncommon",
+"insercao": 0.03704226990907731,
+"potential_decks": 1082898
+},
+{
+"nome": "Pia, Determined Rebuilder",
+"raridade": "uncommon",
+"insercao": 0.002238605920442493,
+"potential_decks": 1201194
+},
+{
+"nome": "Plan for All Outcomes",
+"raridade": "uncommon",
+"insercao": 0.009113668213305616,
+"potential_decks": 1179547
+},
+{
+"nome": "Pompous Battlemage // Improvised Act",
+"raridade": "rare",
+"insercao": 0.003706827261532857,
+"potential_decks": 1262805
+},
+{
+"nome": "Precise Redaction",
+"raridade": "uncommon",
+"insercao": 0.0012715916172509232,
+"potential_decks": 1189061
+},
+{
+"nome": "Predictive Preparations",
+"raridade": "common",
+"insercao": 0.0009161468035734093,
+"potential_decks": 1145013
+},
+{
+"nome": "Primal Witchstalker",
+"raridade": "uncommon",
+"insercao": 0.012194769303220956,
+"potential_decks": 484142
+},
+{
+"nome": "Proctor of Potential",
+"raridade": "rare",
+"insercao": 0.01227137159078659,
+"potential_decks": 612238
+},
+{
+"nome": "Proft, Consulting Detective",
+"raridade": "uncommon",
+"insercao": 0.002684225775185196,
+"potential_decks": 1239091
+},
+{
+"nome": "Proft, Sinister Mastermind",
+"raridade": "uncommon",
+"insercao": 0.0007791327913279133,
+"potential_decks": 1269360
+},
+{
+"nome": "Prophesied End",
+"raridade": "uncommon",
+"insercao": 0.0029666638067015584,
+"potential_decks": 1212136
+},
+{
+"nome": "Protege's Awakening",
+"raridade": "common",
+"insercao": 0.0038141877622055597,
+"potential_decks": 1259508
+},
+{
+"nome": "Prudent Fateseer // Peer Review",
+"raridade": "uncommon",
+"insercao": 0.003139607816669246,
+"potential_decks": 859343
+},
+{
+"nome": "Puppet Crafting",
+"raridade": "rare",
+"insercao": 0.0010134420796427616,
+"potential_decks": 1073569
+},
+{
+"nome": "Pyre Rhymer // Molten Tide",
+"raridade": "rare",
+"insercao": 0.008134613156750386,
+"potential_decks": 1191206
+},
+{
+"nome": "Rampart Hunter",
+"raridade": "common",
+"insercao": 0.0006527041963639136,
+"potential_decks": 1259376
+},
+{
+"nome": "Rank Rat",
+"raridade": "common",
+"insercao": 0.004794307029142077,
+"potential_decks": 1209351
+},
+{
+"nome": "Recursive Recruitment",
+"raridade": "uncommon",
+"insercao": 0.001203445026697304,
+"potential_decks": 604930
+},
+{
+"nome": "Refute Destiny",
+"raridade": "uncommon",
+"insercao": 0.001189579869501442,
+"potential_decks": 1154189
+},
+{
+"nome": "Repurposed Enforcer",
+"raridade": "rare",
+"insercao": 0.0035681732377998696,
+"potential_decks": 1221073
+},
+{
+"nome": "Rescue Girl, First Responder",
+"raridade": "uncommon",
+"insercao": 0.0025389424829167203,
+"potential_decks": 1135906
+},
+{
+"nome": "Restore with Empathy",
+"raridade": "uncommon",
+"insercao": 0.003986449928663066,
+"potential_decks": 1140363
+},
+{
+"nome": "Return to the Light Realms",
+"raridade": "mythic",
+"insercao": 0.017605008054391507,
+"potential_decks": 1221073
+},
+{
+"nome": "Rewrite Regrets",
+"raridade": "uncommon",
+"insercao": 0.005322022259956801,
+"potential_decks": 1290299
+},
+{
+"nome": "Rise of the Deathbringer",
+"raridade": "rare",
+"insercao": 0.006191053939362617,
+"potential_decks": 1219017
+},
+{
+"nome": "Rockfall Vale",
+"raridade": "rare",
+"insercao": 0.20992339357086734,
+"potential_decks": 2341840
+},
+{
+"nome": "Roiling Canopy",
+"raridade": "rare",
+"insercao": 0.021074565305071215,
+"potential_decks": 1073569
+},
+{
+"nome": "Room of Refuge",
+"raridade": "common",
+"insercao": 0.0026512195233985053,
+"potential_decks": 2394747
+},
+{
+"nome": "Ruric Thar, Biomagus",
+"raridade": "uncommon",
+"insercao": 0.002026453722256254,
+"potential_decks": 1229241
+},
+{
+"nome": "Ruric Thar, Magecrusher",
+"raridade": "uncommon",
+"insercao": 0.0021261287189265027,
+"potential_decks": 1111880
+},
+{
+"nome": "Saheeli, Consul of Oversight",
+"raridade": "uncommon",
+"insercao": 0.0036129750172989666,
+"potential_decks": 1135906
+},
+{
+"nome": "Saheeli, Jewel of Avishkar",
+"raridade": "uncommon",
+"insercao": 0.01686668376363614,
+"potential_decks": 573201
+},
+{
+"nome": "Samut, Hazoret's Champion",
+"raridade": "rare",
+"insercao": 0.04524236493481996,
+"potential_decks": 1171601
+},
+{
+"nome": "Samut, Tyrant of Naktamun",
+"raridade": "rare",
+"insercao": 0.03134481691734657,
+"potential_decks": 1170018
+},
+{
+"nome": "Sanctum Lurker",
+"raridade": "rare",
+"insercao": 0.019040791300457847,
+"potential_decks": 1209351
+},
+{
+"nome": "Screeching Soulbreaker",
+"raridade": "common",
+"insercao": 0.0026998964958305396,
+"potential_decks": 1228936
+},
+{
+"nome": "Seasoned Cryomancer",
+"raridade": "mythic",
+"insercao": 0.00398717979985888,
+"potential_decks": 1189061
+},
+{
+"nome": "Semester Foreseer // Peer Review",
+"raridade": "common",
+"insercao": 0.0028354986132843765,
+"potential_decks": 612238
+},
+{
+"nome": "Shatterwing Pegasus",
+"raridade": "common",
+"insercao": 0.00048754917044190537,
+"potential_decks": 1173215
+},
+{
+"nome": "Shipwreck Marsh",
+"raridade": "rare",
+"insercao": 0.1838695368635031,
+"potential_decks": 2723344
+},
+{
+"nome": "Silence the Echo",
+"raridade": "common",
+"insercao": 0.0012500756582265711,
+"potential_decks": 1239125
+},
+{
+"nome": "Simulacrum Shaper",
+"raridade": "rare",
+"insercao": 0.022029324617234662,
+"potential_decks": 1073569
+},
+{
+"nome": "Skilled Battlecarver",
+"raridade": "common",
+"insercao": 0.0002074093388382876,
+"potential_decks": 1181239
+},
+{
+"nome": "Solarium Sentry",
+"raridade": "rare",
+"insercao": 0.011686661688116459,
+"potential_decks": 515545
+},
+{
+"nome": "Solitary Cell",
+"raridade": "rare",
+"insercao": 0.0033835383301435706,
+"potential_decks": 641636
+},
+{
+"nome": "Solve for Disappointment",
+"raridade": "common",
+"insercao": 0.001699606060300752,
+"potential_decks": 1290299
+},
+{
+"nome": "Something Worth Saving",
+"raridade": "common",
+"insercao": 0.0037602061799619944,
+"potential_decks": 1140363
+},
+{
+"nome": "Sphinx of False Conclusions",
+"raridade": "rare",
+"insercao": 0.007501676918407064,
+"potential_decks": 1209063
+},
+{
+"nome": "Sphinx's Approach",
+"raridade": "common",
+"insercao": 0.0051477840511855374,
+"potential_decks": 1170018
+},
+{
+"nome": "Stingcaster Mage",
+"raridade": "mythic",
+"insercao": 0.0031922775302164214,
+"potential_decks": 2399854
+},
+{
+"nome": "Stingerquill Annex",
+"raridade": "common",
+"insercao": 0.010929145866768339,
+"potential_decks": 563905
+},
+{
+"nome": "Stingerquill Charm",
+"raridade": "uncommon",
+"insercao": 0.009510770074366218,
+"potential_decks": 587229
+},
+{
+"nome": "Stingerquill Voxmancer // Vicious Verse",
+"raridade": "uncommon",
+"insercao": 0.005200233514051517,
+"potential_decks": 835924
+},
+{
+"nome": "Stinging Vitriol",
+"raridade": "rare",
+"insercao": 0.002603634967585443,
+"potential_decks": 573045
+},
+{
+"nome": "Sureshot Sower",
+"raridade": "common",
+"insercao": 0.00048716011732827605,
+"potential_decks": 1073569
+},
+{
+"nome": "Surgical Precision",
+"raridade": "common",
+"insercao": 0.004324867990947951,
+"potential_decks": 1173215
+},
+{
+"nome": "Surveillance Phantasm",
+"raridade": "common",
+"insercao": 0.001637631785936713,
+"potential_decks": 1209063
+},
+{
+"nome": "Tam's Resistance",
+"raridade": "common",
+"insercao": 0.0026294938178333858,
+"potential_decks": 542690
+},
+{
+"nome": "Tam, the Possibility",
+"raridade": "rare",
+"insercao": 0.008097920250389681,
+"potential_decks": 161029
+},
+{
+"nome": "Tarmogoyf",
+"raridade": "mythic",
+"insercao": 0.0029324545502543075,
+"potential_decks": 5000248
+},
+{
+"nome": "Tenured Tethermage",
+"raridade": "rare",
+"insercao": 0.013366397210092003,
+"potential_decks": 523028
+},
+{
+"nome": "Terminal Criticism",
+"raridade": "uncommon",
+"insercao": 0.0008170517720425556,
+"potential_decks": 1219017
+},
+{
+"nome": "Tethermage's Advantage",
+"raridade": "common",
+"insercao": 0.001605675448541946,
+"potential_decks": 1131611
+},
+{
+"nome": "Tether Technician",
+"raridade": "common",
+"insercao": 0.00033185494214126016,
+"potential_decks": 1181239
+},
+{
+"nome": "Tetsuko Umezawa, Fugitive",
+"raridade": "uncommon",
+"insercao": 0.01850264479405826,
+"potential_decks": 5406092
+},
+{
+"nome": "Tetsuko Umezawa, Pursuer",
+"raridade": "uncommon",
+"insercao": 0.0008424305826649212,
+"potential_decks": 1232149
+},
+{
+"nome": "Teyo, Diamondblade Mage",
+"raridade": "uncommon",
+"insercao": 0.0007801367823418378,
+"potential_decks": 1219017
+},
+{
+"nome": "Teyo, Lightshield Expert",
+"raridade": "uncommon",
+"insercao": 0.006064864593233864,
+"potential_decks": 1154189
+},
+{
+"nome": "Thalia, the Survivor",
+"raridade": "uncommon",
+"insercao": 0.007632205037205008,
+"potential_decks": 1192447
+},
+{
+"nome": "The Echoverse Fulcrum",
+"raridade": "mythic",
+"insercao": 0.003387733878845353,
+"potential_decks": 2455919
+},
+{
+"nome": "Theoretical Necromancer",
+"raridade": "common",
+"insercao": 0.000878983851669201,
+"potential_decks": 1209351
+},
+{
+"nome": "Theorist's Proxy",
+"raridade": "rare",
+"insercao": 0.004755031329693817,
+"potential_decks": 1259508
+},
+{
+"nome": "Theorist's Sanctum",
+"raridade": "rare",
+"insercao": 0.011905442442604573,
+"potential_decks": 1259508
+},
+{
+"nome": "Theorix Annex",
+"raridade": "common",
+"insercao": 0.012322086853024317,
+"potential_decks": 604930
+},
+{
+"nome": "Theorix Charm",
+"raridade": "uncommon",
+"insercao": 0.00950214302974805,
+"potential_decks": 629016
+},
+{
+"nome": "Theorix Metamage // Omit Variables",
+"raridade": "common",
+"insercao": 0.0017969021209065512,
+"potential_decks": 604930
+},
+{
+"nome": "The Theorist, Jace Beleren",
+"raridade": "mythic",
+"insercao": 0.032429397901123,
+"potential_decks": 1761704
+},
+{
+"nome": "Tinybones, Pocket Nuisance",
+"raridade": "uncommon",
+"insercao": 0.0073088316206588,
+"potential_decks": 1799330
+},
+{
+"nome": "Titanbones, Towering Heart",
+"raridade": "uncommon",
+"insercao": 0.0027922706871726694,
+"potential_decks": 1612666
+},
+{
+"nome": "Tomik, Izzet Sparkmage",
+"raridade": "uncommon",
+"insercao": 0.015703389414612013,
+"potential_decks": 1161469
+},
+{
+"nome": "Tomik, Orzhov Lawmage",
+"raridade": "uncommon",
+"insercao": 0.007956923536078847,
+"potential_decks": 1125812
+},
+{
+"nome": "Transformative Commons",
+"raridade": "common",
+"insercao": 0.012072474285353695,
+"potential_decks": 507104
+},
+{
+"nome": "Traxos, Academy Guardian",
+"raridade": "uncommon",
+"insercao": 0.002609476349819041,
+"potential_decks": 1179547
+},
+{
+"nome": "Traxos, Scourge Eternal",
+"raridade": "uncommon",
+"insercao": 0.001414763229685641,
+"potential_decks": 2394747
+},
+{
+"nome": "Twinned Vision",
+"raridade": "common",
+"insercao": 0.01062452623162471,
+"potential_decks": 577814
+},
+{
+"nome": "Twisted Fates",
+"raridade": "uncommon",
+"insercao": 0.0016979245825274217,
+"potential_decks": 567163
+},
+{
+"nome": "Uldaros Theorix",
+"raridade": "mythic",
+"insercao": 0.010671444029254101,
+"potential_decks": 644149
+},
+{
+"nome": "Undulating Witness",
+"raridade": "common",
+"insercao": 0.00042304376171530255,
+"potential_decks": 1179547
+},
+{
+"nome": "Unflinching Hortimancer",
+"raridade": "common",
+"insercao": 0.0036287797605791374,
+"potential_decks": 1145013
+},
+{
+"nome": "Unsummon",
+"raridade": "common",
+"insercao": 0.012415992920579228,
+"potential_decks": 5406092
+},
+{
+"nome": "Variable Chaser // Arc of Fortune",
+"raridade": "rare",
+"insercao": 0.007447893758183979,
+"potential_decks": 1189061
+},
+{
+"nome": "Verdant Kraken",
+"raridade": "rare",
+"insercao": 0.032560598681430304,
+"potential_decks": 1055386
+},
+{
+"nome": "Vigorbloom Annex",
+"raridade": "common",
+"insercao": 0.01313793005781984,
+"potential_decks": 494294
+},
+{
+"nome": "Vigorbloom Charm",
+"raridade": "uncommon",
+"insercao": 0.03514921102910512,
+"potential_decks": 515545
+},
+{
+"nome": "Vigorbloom Vanguard // Seed Suture",
+"raridade": "uncommon",
+"insercao": 0.006405998233107985,
+"potential_decks": 739151
+},
+{
+"nome": "Vindictive Triumph",
+"raridade": "rare",
+"insercao": 0.006577314682490103,
+"potential_decks": 584281
+},
+{
+"nome": "Vinelasher Adept",
+"raridade": "common",
+"insercao": 0.001033386850246275,
+"potential_decks": 1064461
+},
+{
+"nome": "Violent Echoes",
+"raridade": "uncommon",
+"insercao": 0.0013805148565636137,
+"potential_decks": 1232149
+},
+{
+"nome": "Void Extrapolator // Omit Variables",
+"raridade": "common",
+"insercao": 0.0016448184087415074,
+"potential_decks": 604930
+},
+{
+"nome": "Vraska's Final Mercy",
+"raridade": "rare",
+"insercao": 0.0061874306466256435,
+"potential_decks": 1239125
+},
+{
+"nome": "Vraska, Soul of Stone",
+"raridade": "rare",
+"insercao": 0.03220396784922048,
+"potential_decks": 319619
+},
+{
+"nome": "Vraska, the Cutting Glare",
+"raridade": "rare",
+"insercao": 0.00745632638954347,
+"potential_decks": 509232
+},
+{
+"nome": "Warrior's Blades",
+"raridade": "uncommon",
+"insercao": 0.0023573423098608515,
+"potential_decks": 597707
+},
+{
+"nome": "Way of the Cryomancer",
+"raridade": "uncommon",
+"insercao": 0.0062389440956309924,
+"potential_decks": 1259508
+},
+{
+"nome": "Way of the Deathbringer",
+"raridade": "uncommon",
+"insercao": 0.003264315025854074,
+"potential_decks": 1259376
+},
+{
+"nome": "Way of the Healer",
+"raridade": "uncommon",
+"insercao": 0.005787259307960857,
+"potential_decks": 1192447
+},
+{
+"nome": "Way of the Mentor",
+"raridade": "uncommon",
+"insercao": 0.009231353602436486,
+"potential_decks": 1163643
+},
+{
+"nome": "Way of the Mind Sculptor",
+"raridade": "uncommon",
+"insercao": 0.009715594206928592,
+"potential_decks": 1179547
+},
+{
+"nome": "Way of the Necromancer",
+"raridade": "uncommon",
+"insercao": 0.010488527651789458,
+"potential_decks": 1259376
+},
+{
+"nome": "Way of the Paradox",
+"raridade": "uncommon",
+"insercao": 0.012306697943842001,
+"potential_decks": 1064461
+},
+{
+"nome": "Way of the Pyromancer",
+"raridade": "uncommon",
+"insercao": 0.013609385455394933,
+"potential_decks": 1262805
+},
+{
+"nome": "Way of the Warlord",
+"raridade": "uncommon",
+"insercao": 0.0031127361608532843,
+"potential_decks": 1201194
+},
+{
+"nome": "Way of the Wildspeaker",
+"raridade": "uncommon",
+"insercao": 0.0032512501349066447,
+"potential_decks": 1111880
+},
+{
+"nome": "Whiplash Wordsmith // Vicious Verse",
+"raridade": "common",
+"insercao": 0.002397701748380955,
+"potential_decks": 587229
+},
+{
+"nome": "Winter, Team Player",
+"raridade": "uncommon",
+"insercao": 0.0013025697172666967,
+"potential_decks": 1242160
+},
+{
+"nome": "Winter, Tormented Loner",
+"raridade": "uncommon",
+"insercao": 0.004911924119241192,
+"potential_decks": 1269360
+},
+{
+"nome": "Woodwork Prodigy // Soul Tether",
+"raridade": "uncommon",
+"insercao": 0.01567557854819201,
+"potential_decks": 745746
+},
+{
+"nome": "Wrath of the Bloodmane",
+"raridade": "common",
+"insercao": 0.0014890127531796283,
+"potential_decks": 1211541
+},
+{
+"nome": "Wrecking Gecko",
+"raridade": "common",
+"insercao": 0.0007581753426628773,
+"potential_decks": 1111880
+},
+{
+"nome": "Yargle, Glutton of Urborg",
+"raridade": "uncommon",
+"insercao": 0.004324446276080161,
+"potential_decks": 5549381
+},
+{
+"nome": "Yargle, Goliath of Otaria",
+"raridade": "uncommon",
+"insercao": 0.0008371019189890346,
+"potential_decks": 1229241
+},
+{
+"nome": "Yoshimaru, Beloved Companion",
+"raridade": "uncommon",
+"insercao": 0.01185247823363418,
+"potential_decks": 1154189
+},
+{
+"nome": "Yoshimaru, Scrappy Stray",
+"raridade": "uncommon",
+"insercao": 0.002330544194178483,
+"potential_decks": 1073569
+},
+{
+"nome": "Your Fate Ends Here",
+"raridade": "uncommon",
+"insercao": 0.002233054897265263,
+"potential_decks": 1125812
+},
+{
+"nome": "Yuriko, Blade of the Mighty",
+"raridade": "uncommon",
+"insercao": 0.005468586863818685,
+"potential_decks": 1192447
+},
+{
+"nome": "Yuriko, Hope from the Shadows",
+"raridade": "uncommon",
+"insercao": 0.004357973741520174,
+"potential_decks": 1229241
+}
+]
