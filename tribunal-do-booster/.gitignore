@@ -1,0 +1,4 @@
+# cache bruto de APIs (recriável pelos scripts)
+cache/edhrec/
+cache/spellbook/
+cache/scryfall/
