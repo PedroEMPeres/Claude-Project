@@ -72,7 +72,11 @@
     "zona_segura": {
       "topo": 200,
       "base": 1560
-    }
+    },
+    "cta_seguir": "SEGUE PRO PRÓXIMO JULGAMENTO",
+    "acel_troca": 2.5,
+    "vel_min": 0.6,
+    "vel_max": 4.0
   },
   "tribos": {
     "5": [

@@ -125,5 +125,6 @@
       48.4
     ]
   },
-  "obs_janelas": "janela = do momento em que a carta aparece até o fim do trecho calmo (sem troca de carta); o congelamento usa o último quadro calmo"
+  "obs_janelas": "janela = do momento em que a carta aparece até o fim do trecho calmo (sem troca de carta); o congelamento usa o último quadro calmo",
+  "fim_video": 53.2
 }

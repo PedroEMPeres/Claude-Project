@@ -1,6 +1,6 @@
 {
   "narracao_abertura": "narr_intro_a.mp3",
-  "narracao_final": "narr_final_b.mp3",
+  "narracao_final": "narr_final_cta_a.mp3",
   "martelo": "gavel_a.mp3",
   "som": {
     "BULK": [
@@ -21,5 +21,18 @@
     ]
   },
   "musica": "musica_a.mp3",
-  "musica_inicio": 3.0
+  "musica_inicio": 2.0,
+  "narracao_final_atraso": 0.3,
+  "marcas_final": {
+    "placar": [
+      0.23,
+      1.36
+    ],
+    "pergunta": 2.08,
+    "fixado": 3.52,
+    "cta": 6.52,
+    "fim": 8.0
+  },
+  "narracao_abertura_atraso": 0.75,
+  "martelo_batida": 0.52
 }
