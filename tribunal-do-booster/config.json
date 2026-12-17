@@ -2,22 +2,124 @@
   "formato": "Tribunal do Booster",
   "foco": "commander",
   "carimbos": {
-    "BULK":         { "rotulo": "BULK",         "cor": "#8a8a8a", "max": 39.999 },
-    "FILLER":       { "rotulo": "FILLER",       "cor": "#f2c230", "min": 40, "max": 70 },
-    "DECK":         { "rotulo": "DECK",         "cor": "#2fbf5b", "min": 70.001 },
-    "GAME_CHANGER": { "rotulo": "GAME CHANGER", "cor": "holo-dourado" }
+    "BULK": {
+      "rotulo": "BULK",
+      "cor": "#8a8a8a",
+      "max": 39.999
+    },
+    "FILLER": {
+      "rotulo": "FILLER",
+      "cor": "#f2c230",
+      "min": 40,
+      "max": 70
+    },
+    "DECK": {
+      "rotulo": "DECK",
+      "cor": "#2fbf5b",
+      "min": 70.001
+    },
+    "GAME_CHANGER": {
+      "rotulo": "GAME CHANGER",
+      "cor": "holo-dourado"
+    }
   },
   "pesos": {
-    "normal":     { "insercao": 0.40, "sinergia": 0.30, "funcao": 0.30 },
-    "preliminar": { "insercao": 0.20, "sinergia": 0.40, "funcao": 0.40 }
+    "normal": {
+      "insercao": 0.4,
+      "sinergia": 0.3,
+      "funcao": 0.3
+    },
+    "preliminar": {
+      "insercao": 0.2,
+      "sinergia": 0.4,
+      "funcao": 0.4
+    }
   },
-  "preliminar": { "dias_desde_lancamento": 60, "decks_possiveis_min": 1000 },
+  "preliminar": {
+    "dias_desde_lancamento": 60,
+    "decks_possiveis_min": 1000
+  },
   "bonus_tribo_max": 5,
-  "tribos_populares": ["Dragon", "Elf", "Zombie", "Vampire", "Goblin", "Angel", "Merfolk", "Wizard", "Sliver", "Dinosaur", "Cat", "Knight", "Human", "Spirit", "Faerie", "Rat", "Squirrel"],
-  "desempate_preco": { "margem": 3, "alto_brl": 15.0, "baixo_brl": 1.0 },
-  "base_referencia": { "sets_principais": 6, "idade_minima_meses": 3, "piso_deck_percentil": 75, "piso_filler_percentil": 40 },
-  "ignorar_tipos": ["Basic Land", "Token", "Card"],
-  "video": { "largura": 1080, "altura": 1920, "fps": 30,
-             "abertura": "Cada carta vai a julgamento. Quantas saem absolvidas pro deck?",
-             "final": "Concorda com o veredito?" }
+  "desempate_preco": {
+    "margem": 3,
+    "alto_brl": 15.0,
+    "baixo_brl": 1.0
+  },
+  "base_referencia": {
+    "sets_principais": 6,
+    "idade_minima_meses": 3,
+    "piso_deck_percentil": 75,
+    "piso_filler_percentil": 40
+  },
+  "ignorar_tipos": [
+    "Basic Land",
+    "Token",
+    "Card"
+  ],
+  "video": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "abertura": "Cada carta vai a julgamento. Quantas saem absolvidas pro deck?",
+    "final": "Concorda com o veredito?"
+  },
+  "tribos": {
+    "5": [
+      "Dragon",
+      "Elf",
+      "Zombie",
+      "Vampire",
+      "Goblin",
+      "Angel",
+      "Merfolk",
+      "Sliver",
+      "Dinosaur"
+    ],
+    "3": [
+      "Wizard",
+      "Cat",
+      "Knight",
+      "Spirit",
+      "Faerie",
+      "Rat",
+      "Squirrel",
+      "Dog",
+      "Elemental",
+      "Pirate"
+    ],
+    "1": [
+      "Human",
+      "Soldier",
+      "Warrior",
+      "Cleric",
+      "Rogue"
+    ]
+  },
+  "valor_funcao": {
+    "ramp": 80,
+    "compra": 80,
+    "remoção": 80,
+    "board wipe": 85,
+    "tutor": 85,
+    "counter": 65,
+    "recursão": 60,
+    "proteção": 60,
+    "tokens": 55,
+    "finalizador": 55,
+    "land utilitária": 55,
+    "outra": 20
+  },
+  "sinergia": {
+    "peso_top100": 0.6,
+    "peso_combos": 0.4,
+    "comandantes_para_100": 10,
+    "peso_pecas": {
+      "2": 1.0,
+      "3": 0.6,
+      "4+": 0.25
+    },
+    "pop_minima": 0.05,
+    "combos_contados": 10,
+    "saturacao": 2.0
+  }
 }
