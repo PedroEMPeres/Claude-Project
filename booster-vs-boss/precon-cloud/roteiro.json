@@ -503,7 +503,7 @@
    "t": 212.05,
    "nome": "Hero's Blade",
    "max": 2.2,
-   "sub": "a Buster Sword"
+   "sub": "arte da Buster Sword"
   },
   {
    "t": 212.9,
@@ -587,12 +587,12 @@
   },
   {
    "arquivo": "audio/n5_tifa.mp3",
-   "t": 72.246,
+   "t": 71.446,
    "volume": 1.0
   },
   {
    "arquivo": "audio/n6_sephiroth.mp3",
-   "t": 97.134,
+   "t": 97.084,
    "volume": 1.0
   },
   {
@@ -602,12 +602,47 @@
   },
   {
    "arquivo": "audio/n8_hammer.mp3",
-   "t": 135.353,
+   "t": 135.153,
    "volume": 1.0
   },
   {
    "arquivo": "audio/n9_placar.mp3",
    "t": 159.277,
+   "volume": 1.0
+  },
+  {
+   "arquivo": "audio/x1_naya.mp3",
+   "t": 18.0,
+   "volume": 1.0
+  },
+  {
+   "arquivo": "audio/x2_playgroup.mp3",
+   "t": 28.3,
+   "volume": 1.0
+  },
+  {
+   "arquivo": "audio/x3_plano.mp3",
+   "t": 77.0,
+   "volume": 1.0
+  },
+  {
+   "arquivo": "audio/x5_edhrec.mp3",
+   "t": 108.6,
+   "volume": 1.0
+  },
+  {
+   "arquivo": "audio/x4_fraco.mp3",
+   "t": 117.0,
+   "volume": 1.0
+  },
+  {
+   "arquivo": "audio/x6_buster.mp3",
+   "t": 141.0,
+   "volume": 1.0
+  },
+  {
+   "arquivo": "audio/x7_turno.mp3",
+   "t": 150.5,
    "volume": 1.0
   }
  ],
