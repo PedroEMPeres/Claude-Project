@@ -38,6 +38,17 @@ class Edicao:
             t = s["ini"] + s["dur"]
         self.dur_base = t
         self.dur = t + float(cfg.get("congelar_fim", 0.0))
+        # rótulos de cartas pelo tempo da gravação
+        rot = sorted(cfg.get("rotulos", []), key=lambda r: r["t"])
+        tempos = [self.out(r["t"]) for r in rot]
+        for i, r in enumerate(rot):
+            if tempos[i] is None:
+                continue
+            prox = next((x for x in tempos[i + 1:] if x is not None), tempos[i] + 2.0)
+            fim = min(tempos[i] + r.get("max", 1.8), prox - 0.08)
+            cfg.setdefault("textos", []).append({"ini": tempos[i], "fim": max(fim, tempos[i] + 0.5), "texto": r["nome"],
+                                                 "tam": r.get("tam", 60), "y": cfg.get("y_rotulo", 1600),
+                                                 "faixa": True, "pop": False, **({"sub": r["sub"]} if r.get("sub") else {})})
         # textos ancorados em trechos: "seg": k ou [k1, k2]
         for tx in cfg.get("textos", []) + ([cfg["placar"]] if cfg.get("placar") else []):
             if "seg" in tx:
@@ -47,6 +58,40 @@ class Edicao:
                 if b + 1 < len(self.segs):
                     fim_b -= self.segs[b + 1]["tr"]
                 tx["fim"] = tx["ini"] + tx["dur"] if "dur" in tx else fim_b - 0.12
+
+    def out(self, t):
+        for s in self.segs:
+            if s["de"] <= t <= s["ate"]:
+                return s["ini"] + (t - s["de"]) / s.get("vel", 1.0)
+        return None
+
+    def filtro_audio(self, volume=1.0):
+        f = []
+        n = len(self.segs)
+        f.append("[0:a]aresample=44100,asplit=%d" % n + "".join(f"[q{i}]" for i in range(n)))
+        for i, s in enumerate(self.segs):
+            v = s.get("vel", 1.0)
+            tempo = []
+            while v > 2.0:
+                tempo.append("atempo=2.0")
+                v /= 2.0
+            while v < 0.5:
+                tempo.append("atempo=0.5")
+                v /= 0.5
+            tempo.append(f"atempo={_num(v)}")
+            vol = volume * s.get("vol_audio", 1.0)
+            f.append(f"[q{i}]atrim={_num(s['de'])}:{_num(s['ate'])},asetpts=PTS-STARTPTS,{','.join(tempo)},"
+                     f"volume={_num(vol)},aformat=sample_rates=44100:channel_layouts=mono[b{i}]")
+        atual = "b0"
+        for i in range(1, n):
+            tr = self.segs[i]["tr"]
+            if tr > 0:
+                f.append(f"[{atual}][b{i}]acrossfade=d={_num(tr)}[y{i}]")
+            else:
+                f.append(f"[{atual}][b{i}]concat=n=2:v=0:a=1[y{i}]")
+            atual = f"y{i}"
+        f.append(f"[{atual}]apad,atrim=0:{_num(self.dur)}[a]")
+        return ";".join(f)
 
     # ---- ffmpeg: cada trecho com zoom, depois as transições (xfade)
     def filtro(self):
@@ -71,7 +116,7 @@ class Edicao:
                 cad.append(f"scale=w='trunc({W}*{zexp}/2)*2':h='trunc({H}*{zexp}/2)*2':eval=frame:flags=bicubic")
                 cad.append(f"crop={W}:{H}:x='min(max({_num(cx)}*iw/{W}-{W / 2}\\,0)\\,iw-{W})'"
                            f":y='min(max({_num(cy)}*ih/{H}-{H / 2}\\,0)\\,ih-{H})'")
-            cad.append("setsar=1,format=yuv420p")
+            cad.append(f"setsar=1,format=yuv420p,settb=1/{FPS}")
             f.append(",".join(cad) + f"[s{i}]")
         atual = "s0"
         for i in range(1, n):
@@ -80,7 +125,7 @@ class Edicao:
                 f.append(f"[{atual}][s{i}]xfade=transition={s.get('transicao', 'fade')}:duration={_num(s['tr'])}"
                          f":offset={_num(s['ini'])}[x{i}]")
             else:
-                f.append(f"[{atual}][s{i}]concat=n=2:v=1:a=0[x{i}]")
+                f.append(f"[{atual}][s{i}]concat=n=2:v=1:a=0,settb=1/{FPS},fps={FPS}[x{i}]")
             atual = f"x{i}"
         congela = float(self.cfg.get("congelar_fim", 0.0))
         f.append(f"[{atual}]tpad=stop_mode=clone:stop_duration={_num(congela + 0.1)},trim=0:{_num(self.dur)}[v]")
@@ -157,7 +202,7 @@ def gerar(roteiro, frames=None, sem_audio=False):
     dec = ["ffmpeg", "-v", "error", "-i", str(video), "-filter_complex", E.filtro(), "-map", "[v]",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
     enc = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-           "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", str(tmp_v)]
+           "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-pix_fmt", "yuv420p", str(tmp_v)]
     pd = subprocess.Popen(dec, stdout=subprocess.PIPE)
     pe = subprocess.Popen(enc, stdin=subprocess.PIPE)
     n = int(round(E.dur * FPS))
@@ -179,7 +224,7 @@ def gerar(roteiro, frames=None, sem_audio=False):
     pd.wait()
 
     saida = pasta / cfg.get("saida", "saida.mp4")
-    if sem_audio:
+    if sem_audio and not cfg.get("volume_original"):
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(tmp_v), "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono",
                         "-shortest", "-c:v", "copy", "-c:a", "aac", "-movflags", "+faststart", str(saida)], check=True)
     else:
@@ -203,6 +248,15 @@ def mixar_audio(cfg, E, pasta, tmp_v, saida):
         i0 = int(item["t"] * audio.SR)
         x = x[: max(0, n - i0)]
         alvo[i0:i0 + len(x)] += x
+    orig = np.zeros(n)
+    if cfg.get("volume_original", 0) > 0:
+        tmp_o = pasta / ".original.wav"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(pasta / cfg["video"]), "-filter_complex",
+                        E.filtro_audio(float(cfg["volume_original"])), "-map", "[a]", "-ac", "1", "-ar", str(audio.SR),
+                        str(tmp_o)], check=True)
+        o = carregar(tmp_o)[:n]
+        orig[:len(o)] = o
+        tmp_o.unlink(missing_ok=True)
     mus = np.zeros(n)
     if cfg.get("musica"):
         m = carregar(pasta / cfg["musica"]["arquivo"]) * float(cfg["musica"].get("volume", 0.25))
@@ -210,6 +264,9 @@ def mixar_audio(cfg, E, pasta, tmp_v, saida):
         mus = np.tile(m, reps)[:n]
         fade = int(audio.SR * 2)
         mus[-fade:] *= np.linspace(1, 0, fade)
+    elif cfg.get("musica_sintetizada"):
+        mus = audio.musica(E.dur, bpm=int(cfg.get("bpm", 100)))[:n] * float(cfg["musica_sintetizada"])
+        mus = np.pad(mus, (0, n - len(mus)))
     # abaixa a música quando há voz
     env = np.abs(voz)
     k = int(audio.SR * 0.15)
@@ -217,10 +274,11 @@ def mixar_audio(cfg, E, pasta, tmp_v, saida):
     duck = np.clip(1 - env * 12, float(cfg.get("musica", {}).get("duck_min", 0.35)), 1)
     k2 = int(audio.SR * 0.3)
     duck = np.convolve(duck, np.ones(k2) / k2, mode="same")
-    mix = voz + efeitos + mus * duck
+    mix = voz + efeitos + mus * duck + orig * np.clip(duck + 0.25, 0, 1)
     tmp_a = pasta / ".audio.wav"
     audio.salvar_wav(tmp_a, np.tanh(mix * 1.1) * 0.95)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(tmp_v), "-i", str(tmp_a), "-c:v", "copy", "-c:a", "aac",
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(tmp_v), "-i", str(tmp_a), "-c:v", "copy",
+                    "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "44100", "-c:a", "aac",
                     "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(saida)], check=True)
     tmp_a.unlink(missing_ok=True)
 
