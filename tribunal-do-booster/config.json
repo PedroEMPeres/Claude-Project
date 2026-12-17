@@ -60,8 +60,19 @@
     "largura": 1080,
     "altura": 1920,
     "fps": 30,
-    "abertura": "Cada carta vai a julgamento. Quantas saem absolvidas pro deck?",
-    "final": "Concorda com o veredito?"
+    "abertura": "Cada carta vai ser julgada. Quantas vão pro deck?",
+    "final": "Concorda com o veredito?",
+    "cta_final": "Avaliação carta por carta no comentário fixado",
+    "ritmo": {
+      "BULK": 1.7,
+      "FILLER": 3.3,
+      "DECK": 4.3,
+      "GAME_CHANGER": 5.5
+    },
+    "zona_segura": {
+      "topo": 200,
+      "base": 1560
+    }
   },
   "tribos": {
     "5": [

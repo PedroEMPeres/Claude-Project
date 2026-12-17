@@ -1,22 +1,129 @@
 {
   "set": "fra",
-  "booster": { "tipo": "Play Booster", "preco": null },
+  "booster": {
+    "tipo": "Play Booster",
+    "preco": 40.0
+  },
   "video": "/root/.claude/uploads/70018b51-e7a8-5f89-86fa-43dc9d3a5c16/d2a19788-1000141244.mp4",
   "obs": "tempos identificados por mim no vídeo (revelação = carta inteira visível na frente do maço); card de marcadores em 49.0 s não é julgado",
   "cartas": [
-    { "t": 9.0,   "nome": "Fateshaper Aspirant" },
-    { "t": 16.5,  "nome": "Rampart Hunter" },
-    { "t": 19.0,  "nome": "Inspired Tethermage" },
-    { "t": 20.75, "nome": "Eardrum Rattler" },
-    { "t": 23.0,  "nome": "Sphinx's Approach" },
-    { "t": 25.0,  "nome": "Afterthought Sentry" },
-    { "t": 27.0,  "nome": "Terminal Criticism" },
-    { "t": 29.25, "nome": "Konstrari Charm" },
-    { "t": 32.0,  "nome": "Ruric Thar, Biomagus" },
-    { "t": 34.5,  "nome": "Proft, Sinister Mastermind" },
-    { "t": 37.0,  "nome": "Proft, Consulting Detective" },
-    { "t": 39.75, "nome": "Return to the Light Realms" },
-    { "t": 42.0,  "nome": "Living Library", "foil": true },
-    { "t": 45.25, "nome": "Meticulous Commons", "foil": true }
-  ]
+    {
+      "t": 9.0,
+      "nome": "Fateshaper Aspirant"
+    },
+    {
+      "t": 16.5,
+      "nome": "Rampart Hunter"
+    },
+    {
+      "t": 19.0,
+      "nome": "Inspired Tethermage"
+    },
+    {
+      "t": 20.75,
+      "nome": "Eardrum Rattler"
+    },
+    {
+      "t": 23.0,
+      "nome": "Sphinx's Approach"
+    },
+    {
+      "t": 25.0,
+      "nome": "Afterthought Sentry"
+    },
+    {
+      "t": 27.0,
+      "nome": "Terminal Criticism"
+    },
+    {
+      "t": 29.25,
+      "nome": "Konstrari Charm"
+    },
+    {
+      "t": 32.0,
+      "nome": "Ruric Thar, Biomagus"
+    },
+    {
+      "t": 34.5,
+      "nome": "Proft, Sinister Mastermind"
+    },
+    {
+      "t": 37.0,
+      "nome": "Proft, Consulting Detective"
+    },
+    {
+      "t": 39.75,
+      "nome": "Return to the Light Realms"
+    },
+    {
+      "t": 42.0,
+      "nome": "Living Library",
+      "foil": true
+    },
+    {
+      "t": 45.25,
+      "nome": "Meticulous Commons",
+      "foil": true
+    }
+  ],
+  "fim_ultima_carta": 48.4,
+  "janelas": {
+    "Fateshaper Aspirant": [
+      13.0,
+      15.87
+    ],
+    "Rampart Hunter": [
+      16.6,
+      18.4
+    ],
+    "Inspired Tethermage": [
+      19.1,
+      20.4
+    ],
+    "Eardrum Rattler": [
+      20.85,
+      22.47
+    ],
+    "Sphinx's Approach": [
+      23.1,
+      24.47
+    ],
+    "Afterthought Sentry": [
+      25.1,
+      26.6
+    ],
+    "Terminal Criticism": [
+      27.1,
+      28.67
+    ],
+    "Konstrari Charm": [
+      29.35,
+      31.87
+    ],
+    "Ruric Thar, Biomagus": [
+      32.1,
+      34.07
+    ],
+    "Proft, Sinister Mastermind": [
+      34.6,
+      36.13
+    ],
+    "Proft, Consulting Detective": [
+      37.1,
+      39.33
+    ],
+    "Return to the Light Realms": [
+      39.85,
+      41.73
+    ],
+    "Living Library": [
+      42.1,
+      44.4
+    ],
+    "Meticulous Commons": [
+      45.35,
+      48.4
+    ]
+  },
+  "obs_janelas": "janela = do momento em que a carta aparece até o fim do trecho calmo (sem troca de carta); o congelamento usa o último quadro calmo"
 }

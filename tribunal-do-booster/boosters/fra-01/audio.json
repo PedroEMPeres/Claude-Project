@@ -1,0 +1,25 @@
+{
+  "narracao_abertura": "narr_intro_a.mp3",
+  "narracao_final": "narr_final_b.mp3",
+  "martelo": "gavel_a.mp3",
+  "som": {
+    "BULK": [
+      "bulk_a.mp3",
+      0.0
+    ],
+    "FILLER": [
+      "filler_b.mp3",
+      0.24
+    ],
+    "DECK": [
+      "filler_b.mp3",
+      0.24
+    ],
+    "GAME_CHANGER": [
+      "filler_b.mp3",
+      0.24
+    ]
+  },
+  "musica": "musica_a.mp3",
+  "musica_inicio": 3.0
+}

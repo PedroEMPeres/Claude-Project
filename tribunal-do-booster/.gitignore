@@ -3,3 +3,6 @@ cache/edhrec/
 cache/spellbook/
 cache/scryfall/
 __pycache__/
+*.mp4
+boosters/*/audio_mix.wav
+boosters/*/preview_*.jpg
