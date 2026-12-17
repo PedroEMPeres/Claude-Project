@@ -1,0 +1,23 @@
+{
+  "formato": "Tribunal do Booster",
+  "foco": "commander",
+  "carimbos": {
+    "BULK":         { "rotulo": "BULK",         "cor": "#8a8a8a", "max": 39.999 },
+    "FILLER":       { "rotulo": "FILLER",       "cor": "#f2c230", "min": 40, "max": 70 },
+    "DECK":         { "rotulo": "DECK",         "cor": "#2fbf5b", "min": 70.001 },
+    "GAME_CHANGER": { "rotulo": "GAME CHANGER", "cor": "holo-dourado" }
+  },
+  "pesos": {
+    "normal":     { "insercao": 0.40, "sinergia": 0.30, "funcao": 0.30 },
+    "preliminar": { "insercao": 0.20, "sinergia": 0.40, "funcao": 0.40 }
+  },
+  "preliminar": { "dias_desde_lancamento": 60, "decks_possiveis_min": 1000 },
+  "bonus_tribo_max": 5,
+  "tribos_populares": ["Dragon", "Elf", "Zombie", "Vampire", "Goblin", "Angel", "Merfolk", "Wizard", "Sliver", "Dinosaur", "Cat", "Knight", "Human", "Spirit", "Faerie", "Rat", "Squirrel"],
+  "desempate_preco": { "margem": 3, "alto_brl": 15.0, "baixo_brl": 1.0 },
+  "base_referencia": { "sets_principais": 6, "idade_minima_meses": 3, "piso_deck_percentil": 75, "piso_filler_percentil": 40 },
+  "ignorar_tipos": ["Basic Land", "Token", "Card"],
+  "video": { "largura": 1080, "altura": 1920, "fps": 30,
+             "abertura": "Cada carta vai a julgamento. Quantas saem absolvidas pro deck?",
+             "final": "Concorda com o veredito?" }
+}

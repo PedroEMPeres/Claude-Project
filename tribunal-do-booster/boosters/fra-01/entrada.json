@@ -1,0 +1,22 @@
+{
+  "set": "fra",
+  "booster": { "tipo": "Play Booster", "preco": null },
+  "video": "/root/.claude/uploads/70018b51-e7a8-5f89-86fa-43dc9d3a5c16/d2a19788-1000141244.mp4",
+  "obs": "tempos identificados por mim no vídeo (revelação = carta inteira visível na frente do maço); card de marcadores em 49.0 s não é julgado",
+  "cartas": [
+    { "t": 9.0,   "nome": "Fateshaper Aspirant" },
+    { "t": 16.5,  "nome": "Rampart Hunter" },
+    { "t": 19.0,  "nome": "Inspired Tethermage" },
+    { "t": 20.75, "nome": "Eardrum Rattler" },
+    { "t": 23.0,  "nome": "Sphinx's Approach" },
+    { "t": 25.0,  "nome": "Afterthought Sentry" },
+    { "t": 27.0,  "nome": "Terminal Criticism" },
+    { "t": 29.25, "nome": "Konstrari Charm" },
+    { "t": 32.0,  "nome": "Ruric Thar, Biomagus" },
+    { "t": 34.5,  "nome": "Proft, Sinister Mastermind" },
+    { "t": 37.0,  "nome": "Proft, Consulting Detective" },
+    { "t": 39.75, "nome": "Return to the Light Realms" },
+    { "t": 42.0,  "nome": "Living Library", "foil": true },
+    { "t": 45.25, "nome": "Meticulous Commons", "foil": true }
+  ]
+}
