@@ -1,0 +1,617 @@
+{
+ "video": "dl/bruto.mp4",
+ "saida": "saida.mp4",
+ "congelar_fim": 3.6,
+ "segmentos": [
+  {
+   "de": 0.0,
+   "ate": 2.6,
+   "vel": 1.0,
+   "zoom": [
+    1.35,
+    1.55
+   ],
+   "centro": [
+    515,
+    910
+   ],
+   "obs": "caixa amassada (frente)"
+  },
+  {
+   "de": 3.6,
+   "ate": 6.2,
+   "vel": 1.0,
+   "zoom": 1.6,
+   "centro": [
+    460,
+    650
+   ],
+   "transicao": "fade",
+   "transicao_dur": 0.25,
+   "obs": "topo amassado"
+  },
+  {
+   "de": 12.4,
+   "ate": 14.8,
+   "vel": 1.0,
+   "zoom": [
+    1.6,
+    1.85
+   ],
+   "centro": [
+    455,
+    630
+   ],
+   "transicao": "fade",
+   "transicao_dur": 0.25,
+   "obs": "lateral amassada"
+  },
+  {
+   "de": 15.0,
+   "ate": 41.0,
+   "vel": 4.0,
+   "zoom": 1.15,
+   "centro": [
+    540,
+    820
+   ],
+   "transicao": "fadewhite",
+   "transicao_dur": 0.3,
+   "obs": "abrindo (acelerado)"
+  },
+  {
+   "de": 46.4,
+   "ate": 48.6,
+   "vel": 1.0,
+   "zoom": 1.3,
+   "centro": [
+    570,
+    660
+   ],
+   "transicao": "fade",
+   "transicao_dur": 0.2,
+   "obs": "caixa interna"
+  },
+  {
+   "de": 60.4,
+   "ate": 62.8,
+   "vel": 1.1,
+   "zoom": 1.1,
+   "centro": [
+    540,
+    760
+   ],
+   "transicao": "slideleft",
+   "transicao_dur": 0.25,
+   "obs": "livreto"
+  },
+  {
+   "de": 76.0,
+   "ate": 78.6,
+   "vel": 1.3,
+   "zoom": 1.5,
+   "centro": [
+    560,
+    620
+   ],
+   "transicao": "fadewhite",
+   "transicao_dur": 0.25,
+   "obs": "sample pack"
+  },
+  {
+   "de": 89.7,
+   "ate": 91.9,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    500,
+    770
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.15,
+   "obs": "Cid (pack)"
+  },
+  {
+   "de": 93.4,
+   "ate": 95.4,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    500,
+    790
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.15,
+   "obs": "Urianger (pack)"
+  },
+  {
+   "de": 112.9,
+   "ate": 115.1,
+   "vel": 1.0,
+   "zoom": [
+    1.9,
+    2.4
+   ],
+   "centro": [
+    430,
+    650
+   ],
+   "transicao": "fadewhite",
+   "transicao_dur": 0.3,
+   "obs": "Cloud"
+  },
+  {
+   "de": 115.35,
+   "ate": 116.75,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    430,
+    650
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.12,
+   "obs": "Tifa, Martial Artist"
+  },
+  {
+   "de": 118.35,
+   "ate": 119.44999999999999,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    430,
+    650
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.12,
+   "obs": "Cid, Freeflier Pilot"
+  },
+  {
+   "de": 122.35,
+   "ate": 123.44999999999999,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    430,
+    650
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.12,
+   "obs": "Cloud's Limit Break"
+  },
+  {
+   "de": 128.55,
+   "ate": 129.65,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    430,
+    650
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.12,
+   "obs": "SOLDIER Military Program"
+  },
+  {
+   "de": 137.95,
+   "ate": 139.04999999999998,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    430,
+    650
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.12,
+   "obs": "Vincent, Vengeful Atoner"
+  },
+  {
+   "de": 145.95,
+   "ate": 147.04999999999998,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    430,
+    650
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.12,
+   "obs": "Aerith, Last Ancient"
+  },
+  {
+   "de": 147.85,
+   "ate": 148.95,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    430,
+    650
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.12,
+   "obs": "Barret, Avalanche Leader"
+  },
+  {
+   "de": 148.95,
+   "ate": 150.04999999999998,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    430,
+    650
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.12,
+   "obs": "Red XIII, Proud Warrior"
+  },
+  {
+   "de": 149.95,
+   "ate": 151.45,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    430,
+    650
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.12,
+   "obs": "Sephiroth, Fallen Hero"
+  },
+  {
+   "de": 157.95,
+   "ate": 159.04999999999998,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    430,
+    650
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.12,
+   "obs": "Puresteel Paladin"
+  },
+  {
+   "de": 166.95,
+   "ate": 168.04999999999998,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    430,
+    650
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.12,
+   "obs": "Armory Automaton"
+  },
+  {
+   "de": 168.95,
+   "ate": 170.04999999999998,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    430,
+    650
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.12,
+   "obs": "Champion's Helm"
+  },
+  {
+   "de": 171.95,
+   "ate": 173.04999999999998,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    430,
+    650
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.12,
+   "obs": "Darksteel Plate"
+  },
+  {
+   "de": 173.95,
+   "ate": 175.04999999999998,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    430,
+    650
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.12,
+   "obs": "Sword of the Animist"
+  },
+  {
+   "de": 206.95,
+   "ate": 208.04999999999998,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    430,
+    650
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.12,
+   "obs": "Behemoth Sledge"
+  },
+  {
+   "de": 209.85,
+   "ate": 211.35,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    430,
+    650
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.12,
+   "obs": "Colossus Hammer"
+  },
+  {
+   "de": 211.85,
+   "ate": 213.35,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    430,
+    650
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.12,
+   "obs": "Hero's Blade"
+  },
+  {
+   "de": 214.85,
+   "ate": 215.95,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    430,
+    650
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.12,
+   "obs": "Lightning Greaves"
+  },
+  {
+   "de": 216.95,
+   "ate": 218.04999999999998,
+   "vel": 1.0,
+   "zoom": 2.3,
+   "centro": [
+    430,
+    650
+   ],
+   "transicao": "wipeleft",
+   "transicao_dur": 0.12,
+   "obs": "Skullclamp"
+  },
+  {
+   "de": 246.4,
+   "ate": 249.0,
+   "vel": 1.0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centro": [
+    540,
+    1100
+   ],
+   "transicao": "fadewhite",
+   "transicao_dur": 0.35,
+   "obs": "cartas espalhadas (final)"
+  }
+ ],
+ "textos": [
+  {
+   "seg": [
+    0,
+    2
+   ],
+   "texto": "A AMAZON ENTREGOU ASSIM",
+   "tam": 80,
+   "y": 300,
+   "sub": "Precon do Cloud, Ex-SOLDIER",
+   "cor": [
+    255,
+    90,
+    80
+   ]
+  },
+  {
+   "seg": 3,
+   "texto": "LIMIT BREAK",
+   "tam": 96,
+   "y": 330,
+   "sub": "Commander · Final Fantasy VII"
+  },
+  {
+   "seg": 6,
+   "texto": "COLLECTOR BOOSTER SAMPLE PACK",
+   "tam": 56,
+   "y": 330
+  },
+  {
+   "seg": 7,
+   "texto": "Cid, Freeflier Pilot",
+   "tam": 64,
+   "y": 1600,
+   "sub": "do pacotinho",
+   "pop": true,
+   "faixa": true
+  },
+  {
+   "seg": 8,
+   "texto": "Urianger Augurelt",
+   "tam": 64,
+   "y": 1600,
+   "sub": "do pacotinho",
+   "faixa": true
+  },
+  {
+   "seg": 9,
+   "texto": "Cloud, Ex-SOLDIER",
+   "tam": 64,
+   "y": 1600,
+   "sub": "COMANDANTE · 7+ de poder: 2 tesouros",
+   "faixa": true
+  },
+  {
+   "seg": 10,
+   "texto": "Tifa, Martial Artist",
+   "tam": 64,
+   "y": 1600,
+   "sub": "7+ de poder: combate extra",
+   "faixa": true
+  },
+  {
+   "seg": 11,
+   "texto": "Cid, Freeflier Pilot",
+   "tam": 64,
+   "y": 1600,
+   "sub": "puxa equipamento de volta",
+   "faixa": true
+  },
+  {
+   "seg": 12,
+   "texto": "Cloud's Limit Break",
+   "tam": 64,
+   "y": 1600,
+   "faixa": true
+  },
+  {
+   "seg": 13,
+   "texto": "SOLDIER Military Program",
+   "tam": 64,
+   "y": 1600,
+   "sub": "gera Soldiers todo turno",
+   "faixa": true
+  },
+  {
+   "seg": 14,
+   "texto": "Vincent, Vengeful Atoner",
+   "tam": 64,
+   "y": 1600,
+   "faixa": true
+  },
+  {
+   "seg": 15,
+   "texto": "Aerith, Last Ancient",
+   "tam": 64,
+   "y": 1600,
+   "faixa": true
+  },
+  {
+   "seg": 16,
+   "texto": "Barret, Avalanche Leader",
+   "tam": 64,
+   "y": 1600,
+   "faixa": true
+  },
+  {
+   "seg": 17,
+   "texto": "Red XIII, Proud Warrior",
+   "tam": 64,
+   "y": 1600,
+   "faixa": true
+  },
+  {
+   "seg": 18,
+   "texto": "Sephiroth, Fallen Hero",
+   "tam": 64,
+   "y": 1600,
+   "sub": "deixa as modificadas 7/5",
+   "faixa": true
+  },
+  {
+   "seg": 19,
+   "texto": "Puresteel Paladin",
+   "tam": 64,
+   "y": 1600,
+   "sub": "equipar por 0",
+   "faixa": true
+  },
+  {
+   "seg": 20,
+   "texto": "Armory Automaton",
+   "tam": 64,
+   "y": 1600,
+   "sub": "carrega todos os equipamentos",
+   "faixa": true
+  },
+  {
+   "seg": 21,
+   "texto": "Champion's Helm",
+   "tam": 64,
+   "y": 1600,
+   "sub": "equipamento",
+   "faixa": true
+  },
+  {
+   "seg": 22,
+   "texto": "Darksteel Plate",
+   "tam": 64,
+   "y": 1600,
+   "sub": "indestrutível",
+   "faixa": true
+  },
+  {
+   "seg": 23,
+   "texto": "Sword of the Animist",
+   "tam": 64,
+   "y": 1600,
+   "sub": "equipamento",
+   "faixa": true
+  },
+  {
+   "seg": 24,
+   "texto": "Behemoth Sledge",
+   "tam": 64,
+   "y": 1600,
+   "sub": "+2/+2, atropelar e vínculo com a vida",
+   "faixa": true
+  },
+  {
+   "seg": 25,
+   "texto": "Colossus Hammer",
+   "tam": 64,
+   "y": 1600,
+   "sub": "+10/+10",
+   "faixa": true
+  },
+  {
+   "seg": 26,
+   "texto": "Hero's Blade",
+   "tam": 64,
+   "y": 1600,
+   "sub": "a Buster Sword",
+   "faixa": true
+  },
+  {
+   "seg": 27,
+   "texto": "Lightning Greaves",
+   "tam": 64,
+   "y": 1600,
+   "sub": "ímpeto na hora",
+   "faixa": true
+  },
+  {
+   "seg": 28,
+   "texto": "Skullclamp",
+   "tam": 64,
+   "y": 1600,
+   "sub": "compra de cartas",
+   "faixa": true
+  }
+ ],
+ "placar": {
+  "seg": 29,
+  "offset": 0.4,
+  "titulo": "PRECON LIMIT BREAK",
+  "pago": 345.0,
+  "hoje": 499.75,
+  "rodape": "Mesmo amassado, valeu?"
+ }
+}
