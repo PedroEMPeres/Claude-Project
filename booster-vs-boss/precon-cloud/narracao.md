@@ -15,7 +15,7 @@ Tom: casual e direto ([casually] / [matter-of-fact]), sem emoção exagerada.
 | 77,0 s | x3_plano | O plano é simples: equipar cedo, colocar o Cloud e atacar. Quando ele bate com sete de poder, compra carta e cria dois tesouros, e aí o deck engrena. |
 | 97,1 s | n6_sephiroth | O Sephiroth deixa toda criatura equipada sete barra cinco. |
 | 103,6 s | n7_equipamentos | Puresteel Paladin e Armory Automaton aceleram os equipamentos. |
-| 108,6 s | x5_edhrec | Nos decks de Cloud cadastrados no EDHREC (lido "É, Dê, Agá, Réc"), a Puresteel Paladin aparece em quase metade das listas. |
+| 108,6 s | x5_edhrec | Nos decks de Cloud cadastrados no EDHREC (lido "É-Dê-Agá-Réc", de corrido), a Puresteel Paladin aparece em quase metade das listas. |
 | 117,0 s | x4_fraco | O ponto fraco que o pessoal mais aponta é o custo de equipar. Sem a Puresteel em campo, o deck fica lento, e falta um pouco de compra e proteção pro comandante. |
 | 135,2 s | n8_hammer | O Colossus Hammer dá mais dez de força... e olha a Buster Sword. |
 | 141,0 s | x6_buster | E o upgrade mais comum é a Buster Sword de verdade, a carta. Mais três de poder: o Cloud já chega em sete sozinho. |
