@@ -1,0 +1,3082 @@
+{
+ "Fateshaper Aspirant": {
+  "edhrec": {
+   "num_decks": 1036,
+   "potential_decks": 1145013,
+   "insercao": 0.000904793220688324,
+   "top_commanders": [
+    {
+     "nome": "Denzilore Fatehold",
+     "decks": 108
+    },
+    {
+     "nome": "Kwia Vigorbloom",
+     "decks": 84
+    },
+    {
+     "nome": "Edgar, Ancient Bloodlord",
+     "decks": 35
+    },
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 30
+    },
+    {
+     "nome": "Jace, Multiverse Architect",
+     "decks": 28
+    },
+    {
+     "nome": "Dack Fayden, Helping Hand",
+     "decks": 26
+    },
+    {
+     "nome": "Liliana the Faultless",
+     "decks": 22
+    },
+    {
+     "nome": "Vraska, Soul of Stone",
+     "decks": 21
+    },
+    {
+     "nome": "Niv-Mizzet, Ghost Counsel",
+     "decks": 18
+    },
+    {
+     "nome": "Mabel, Valley Hero",
+     "decks": 16
+    },
+    {
+     "nome": "Helga, Skittish Seer",
+     "decks": 15
+    },
+    {
+     "nome": "Orah, Skyclave Hierophant",
+     "decks": 12
+    },
+    {
+     "nome": "Anti-Venom, Horrifying Healer",
+     "decks": 12
+    },
+    {
+     "nome": "Minwu, White Mage",
+     "decks": 10
+    },
+    {
+     "nome": "Codie, Ravenous Codex",
+     "decks": 10
+    },
+    {
+     "nome": "Brago, King Eternal",
+     "decks": 9
+    },
+    {
+     "nome": "Nissa, Leyline Tamer",
+     "decks": 9
+    },
+    {
+     "nome": "Aerith Gainsborough",
+     "decks": 8
+    },
+    {
+     "nome": "Aurelia, the Warleader",
+     "decks": 8
+    },
+    {
+     "nome": "Arthur, Marigold Knight",
+     "decks": 8
+    },
+    {
+     "nome": "Terra, Herald of Hope",
+     "decks": 8
+    },
+    {
+     "nome": "Yoshimaru, Beloved Companion",
+     "decks": 7
+    },
+    {
+     "nome": "Cloud, Planet's Champion",
+     "decks": 7
+    },
+    {
+     "nome": "Ghalta the Immovable",
+     "decks": 7
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Rampart Hunter": {
+  "edhrec": {
+   "num_decks": 822,
+   "potential_decks": 1259376,
+   "insercao": 0.0006527041963639136,
+   "top_commanders": [
+    {
+     "nome": "Captain N'ghathrod",
+     "decks": 85
+    },
+    {
+     "nome": "Ingris Stingerquill",
+     "decks": 72
+    },
+    {
+     "nome": "Umbris, Fear Manifest",
+     "decks": 53
+    },
+    {
+     "nome": "The Serpent Society",
+     "decks": 31
+    },
+    {
+     "nome": "Edgar, Ancient Bloodlord",
+     "decks": 29
+    },
+    {
+     "nome": "Avacyn, Angel of Horror",
+     "decks": 19
+    },
+    {
+     "nome": "Uldaros Theorix",
+     "decks": 17
+    },
+    {
+     "nome": "Vraska, the Cutting Glare",
+     "decks": 13
+    },
+    {
+     "nome": "Sephiroth, Planet's Heir",
+     "decks": 10
+    },
+    {
+     "nome": "Jace, Multiverse Architect",
+     "decks": 10
+    },
+    {
+     "nome": "Toxrill, the Corrosive",
+     "decks": 9
+    },
+    {
+     "nome": "Syr Konrad, the Grim",
+     "decks": 7
+    },
+    {
+     "nome": "Niv-Mizzet, Ghost Counsel",
+     "decks": 7
+    },
+    {
+     "nome": "Tinybones, Pocket Nuisance",
+     "decks": 6
+    },
+    {
+     "nome": "The Great Goblin",
+     "decks": 6
+    },
+    {
+     "nome": "Sephiroth, Fabled SOLDIER",
+     "decks": 6
+    },
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 6
+    },
+    {
+     "nome": "Aveline de Grandpré",
+     "decks": 5
+    },
+    {
+     "nome": "Alesha, Who Laughs at Fate",
+     "decks": 5
+    },
+    {
+     "nome": "Horobi, Death's Wail",
+     "decks": 5
+    },
+    {
+     "nome": "Super Shredder",
+     "decks": 5
+    },
+    {
+     "nome": "Vincent Valentine",
+     "decks": 5
+    },
+    {
+     "nome": "Elas il-Kor, Sadistic Pilgrim",
+     "decks": 5
+    },
+    {
+     "nome": "Vren, the Relentless",
+     "decks": 5
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Inspired Tethermage": {
+  "edhrec": {
+   "num_decks": 1672,
+   "potential_decks": 1140363,
+   "insercao": 0.0014661997977836881,
+   "top_commanders": [
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 670
+    },
+    {
+     "nome": "Kiora of Salt and Sand",
+     "decks": 192
+    },
+    {
+     "nome": "Aerid Konstrari",
+     "decks": 83
+    },
+    {
+     "nome": "Kwia Vigorbloom",
+     "decks": 82
+    },
+    {
+     "nome": "Carth the Lion",
+     "decks": 53
+    },
+    {
+     "nome": "Atraxa, Praetors' Voice",
+     "decks": 37
+    },
+    {
+     "nome": "Thranduil, the Elvenking",
+     "decks": 30
+    },
+    {
+     "nome": "Esika, God of the Tree",
+     "decks": 25
+    },
+    {
+     "nome": "Agatha of the Vile Cauldron",
+     "decks": 17
+    },
+    {
+     "nome": "Thranduil, Sindarin Liege",
+     "decks": 16
+    },
+    {
+     "nome": "Maralen, Fae Ascendant",
+     "decks": 15
+    },
+    {
+     "nome": "Sisay, Weatherlight Captain",
+     "decks": 14
+    },
+    {
+     "nome": "Codie, Ravenous Codex",
+     "decks": 13
+    },
+    {
+     "nome": "Lathril, Blade of the Elves",
+     "decks": 12
+    },
+    {
+     "nome": "Xavier Sal, Infested Captain",
+     "decks": 9
+    },
+    {
+     "nome": "High Perfect Morcant",
+     "decks": 9
+    },
+    {
+     "nome": "Vraska, the Cutting Glare",
+     "decks": 7
+    },
+    {
+     "nome": "Freyalise, Llanowar's Fury",
+     "decks": 7
+    },
+    {
+     "nome": "Jared Carthalion",
+     "decks": 7
+    },
+    {
+     "nome": "Tamiyo, Inquisitive Student",
+     "decks": 7
+    },
+    {
+     "nome": "Nashi, Moon's Legacy",
+     "decks": 6
+    },
+    {
+     "nome": "The Sixth Doctor // Romana II",
+     "decks": 6
+    },
+    {
+     "nome": "Lord Windgrace",
+     "decks": 6
+    },
+    {
+     "nome": "Karn, Gilded Guardian",
+     "decks": 6
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Eardrum Rattler": {
+  "edhrec": {
+   "num_decks": 563,
+   "potential_decks": 1242160,
+   "insercao": 0.00045324273845559346,
+   "top_commanders": [
+    {
+     "nome": "Arabella, Abandoned Doll",
+     "decks": 193
+    },
+    {
+     "nome": "Ingris Stingerquill",
+     "decks": 96
+    },
+    {
+     "nome": "Chong and Lily, Nomads",
+     "decks": 17
+    },
+    {
+     "nome": "Aerid Konstrari",
+     "decks": 14
+    },
+    {
+     "nome": "Saheeli, Jewel of Avishkar",
+     "decks": 12
+    },
+    {
+     "nome": "Vraska, Soul of Stone",
+     "decks": 11
+    },
+    {
+     "nome": "Duskana, the Rage Mother",
+     "decks": 9
+    },
+    {
+     "nome": "Alesha, Who Smiles at Death",
+     "decks": 7
+    },
+    {
+     "nome": "The Wandering Minstrel",
+     "decks": 6
+    },
+    {
+     "nome": "Grenzo, Havoc Raiser",
+     "decks": 5
+    },
+    {
+     "nome": "Codie, Ravenous Codex",
+     "decks": 5
+    },
+    {
+     "nome": "Hazoret, Godseeker",
+     "decks": 4
+    },
+    {
+     "nome": "Speedball, New Warrior",
+     "decks": 4
+    },
+    {
+     "nome": "Mabel, Valley Hero",
+     "decks": 4
+    },
+    {
+     "nome": "Zurgo, Thunder's Decree",
+     "decks": 4
+    },
+    {
+     "nome": "Tetsuko Umezawa, Pursuer",
+     "decks": 3
+    },
+    {
+     "nome": "Zaffai and the Tempests",
+     "decks": 3
+    },
+    {
+     "nome": "Bifur, Melodic Rider",
+     "decks": 3
+    },
+    {
+     "nome": "Samut, Hazoret's Champion",
+     "decks": 3
+    },
+    {
+     "nome": "Grub, Storied Matriarch",
+     "decks": 3
+    },
+    {
+     "nome": "Aurelia, the Warleader",
+     "decks": 3
+    },
+    {
+     "nome": "Goro-Goro and Satoru",
+     "decks": 3
+    },
+    {
+     "nome": "Marisi, Breaker of the Coil",
+     "decks": 3
+    },
+    {
+     "nome": "Jetmir, Nexus of Revels",
+     "decks": 3
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Sphinx's Approach": {
+  "edhrec": {
+   "num_decks": 6023,
+   "potential_decks": 1170018,
+   "insercao": 0.0051477840511855374,
+   "top_commanders": [
+    {
+     "nome": "The Ur-Sphinx",
+     "decks": 2009
+    },
+    {
+     "nome": "Geist of Saint Thalia",
+     "decks": 401
+    },
+    {
+     "nome": "Eluge, the Shoreless Sea",
+     "decks": 396
+    },
+    {
+     "nome": "Raffine, Scheming Seer",
+     "decks": 224
+    },
+    {
+     "nome": "Baral, Chief of Compliance",
+     "decks": 173
+    },
+    {
+     "nome": "Y'shtola, Night's Blessed",
+     "decks": 138
+    },
+    {
+     "nome": "Lyra, Tolarian Archangel",
+     "decks": 121
+    },
+    {
+     "nome": "Yennett, Cryptic Sovereign",
+     "decks": 87
+    },
+    {
+     "nome": "Fblthp, Impossibly Lost",
+     "decks": 76
+    },
+    {
+     "nome": "Denzilore Fatehold",
+     "decks": 72
+    },
+    {
+     "nome": "Zur the Enchanter",
+     "decks": 61
+    },
+    {
+     "nome": "Minn, Wily Illusionist",
+     "decks": 58
+    },
+    {
+     "nome": "Queza, Augur of Agonies",
+     "decks": 56
+    },
+    {
+     "nome": "Vraska, Soul of Stone",
+     "decks": 54
+    },
+    {
+     "nome": "Uldaros Theorix",
+     "decks": 52
+    },
+    {
+     "nome": "Namor the Sub-Mariner",
+     "decks": 43
+    },
+    {
+     "nome": "Alandra, Sky Dreamer",
+     "decks": 39
+    },
+    {
+     "nome": "Unesh, Criosphinx Sovereign",
+     "decks": 38
+    },
+    {
+     "nome": "Vnwxt, Verbose Host",
+     "decks": 38
+    },
+    {
+     "nome": "Immortus, Master of Eternity",
+     "decks": 34
+    },
+    {
+     "nome": "Ral, Monsoon Mage",
+     "decks": 28
+    },
+    {
+     "nome": "Jin-Gitaxias",
+     "decks": 23
+    },
+    {
+     "nome": "Vivi Ornitier",
+     "decks": 19
+    },
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 18
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Afterthought Sentry": {
+  "edhrec": {
+   "num_decks": 922,
+   "potential_decks": 2455919,
+   "insercao": 0.0003754195476316605,
+   "top_commanders": [
+    {
+     "nome": "Vraska, Soul of Stone",
+     "decks": 72
+    },
+    {
+     "nome": "Aerid Konstrari",
+     "decks": 61
+    },
+    {
+     "nome": "Ingris Stingerquill",
+     "decks": 37
+    },
+    {
+     "nome": "Karn, Gilded Guardian",
+     "decks": 23
+    },
+    {
+     "nome": "Denzilore Fatehold",
+     "decks": 23
+    },
+    {
+     "nome": "Omnath, Locus of the Void",
+     "decks": 15
+    },
+    {
+     "nome": "Quintorius, History Chaser",
+     "decks": 13
+    },
+    {
+     "nome": "Kwia Vigorbloom",
+     "decks": 13
+    },
+    {
+     "nome": "Uldaros Theorix",
+     "decks": 11
+    },
+    {
+     "nome": "Ultima, Origin of Oblivion",
+     "decks": 9
+    },
+    {
+     "nome": "Alela, Artful Provocateur",
+     "decks": 9
+    },
+    {
+     "nome": "Codie, Ravenous Codex",
+     "decks": 9
+    },
+    {
+     "nome": "Umbris, Fear Manifest",
+     "decks": 8
+    },
+    {
+     "nome": "Ginger, Queen of Sweets",
+     "decks": 7
+    },
+    {
+     "nome": "Sai, Master Thopterist",
+     "decks": 7
+    },
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 7
+    },
+    {
+     "nome": "Kiora of Salt and Sand",
+     "decks": 6
+    },
+    {
+     "nome": "Tinybones, Pocket Nuisance",
+     "decks": 6
+    },
+    {
+     "nome": "Duskana, the Rage Mother",
+     "decks": 6
+    },
+    {
+     "nome": "Rendmaw, Creaking Nest",
+     "decks": 6
+    },
+    {
+     "nome": "Radagast of Rhosgobel",
+     "decks": 6
+    },
+    {
+     "nome": "Arabella, Abandoned Doll",
+     "decks": 6
+    },
+    {
+     "nome": "Isshin, Two Heavens as One",
+     "decks": 6
+    },
+    {
+     "nome": "Toph, the First Metalbender",
+     "decks": 6
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Terminal Criticism": {
+  "edhrec": {
+   "num_decks": 996,
+   "potential_decks": 1219017,
+   "insercao": 0.0008170517720425556,
+   "top_commanders": [
+    {
+     "nome": "Ingris Stingerquill",
+     "decks": 67
+    },
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 54
+    },
+    {
+     "nome": "Niv-Mizzet, Ghost Counsel",
+     "decks": 46
+    },
+    {
+     "nome": "Uldaros Theorix",
+     "decks": 26
+    },
+    {
+     "nome": "Blech, Loafing Pest",
+     "decks": 21
+    },
+    {
+     "nome": "Jace, Multiverse Architect",
+     "decks": 20
+    },
+    {
+     "nome": "Codie, Ravenous Codex",
+     "decks": 18
+    },
+    {
+     "nome": "The Ur-Sphinx",
+     "decks": 17
+    },
+    {
+     "nome": "Edgar, Ancient Bloodlord",
+     "decks": 16
+    },
+    {
+     "nome": "Tinybones, Pocket Nuisance",
+     "decks": 13
+    },
+    {
+     "nome": "Avacyn, Angel of Horror",
+     "decks": 11
+    },
+    {
+     "nome": "Fire Lord Azula",
+     "decks": 11
+    },
+    {
+     "nome": "Kuja, Genome Sorcerer",
+     "decks": 10
+    },
+    {
+     "nome": "Betor, Ancestor's Voice",
+     "decks": 10
+    },
+    {
+     "nome": "Thranduil, the Elvenking",
+     "decks": 10
+    },
+    {
+     "nome": "Karn, Gilded Guardian",
+     "decks": 9
+    },
+    {
+     "nome": "Nissa, Leyline Tamer",
+     "decks": 8
+    },
+    {
+     "nome": "Edgar Markov",
+     "decks": 8
+    },
+    {
+     "nome": "Fandaniel, Telophoroi Ascian",
+     "decks": 7
+    },
+    {
+     "nome": "Vren, the Relentless",
+     "decks": 7
+    },
+    {
+     "nome": "The Great Goblin",
+     "decks": 7
+    },
+    {
+     "nome": "Kefka, Court Mage",
+     "decks": 7
+    },
+    {
+     "nome": "Sephiroth, Fabled SOLDIER",
+     "decks": 7
+    },
+    {
+     "nome": "Kaalia of the Vast",
+     "decks": 7
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Konstrari Charm": {
+  "edhrec": {
+   "num_decks": 6577,
+   "potential_decks": 523028,
+   "insercao": 0.012574852589153926,
+   "top_commanders": [
+    {
+     "nome": "Aerid Konstrari",
+     "decks": 1919
+    },
+    {
+     "nome": "Raph & Mikey, Troublemakers",
+     "decks": 350
+    },
+    {
+     "nome": "Riku of Many Paths",
+     "decks": 301
+    },
+    {
+     "nome": "Ramos, Dragon Engine",
+     "decks": 211
+    },
+    {
+     "nome": "Aragorn, the Uniter",
+     "decks": 207
+    },
+    {
+     "nome": "Etali, Primal Conqueror",
+     "decks": 157
+    },
+    {
+     "nome": "Codie, Ravenous Codex",
+     "decks": 118
+    },
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 106
+    },
+    {
+     "nome": "Roxanne, Starfall Savant",
+     "decks": 104
+    },
+    {
+     "nome": "Bello, Bard of the Brambles",
+     "decks": 100
+    },
+    {
+     "nome": "Wolverine, Best There Is",
+     "decks": 93
+    },
+    {
+     "nome": "Crystal, Inhuman Princess",
+     "decks": 86
+    },
+    {
+     "nome": "Minsc & Boo, Timeless Heroes",
+     "decks": 78
+    },
+    {
+     "nome": "Kalamax, the Stormsire",
+     "decks": 77
+    },
+    {
+     "nome": "Tovolar, Dire Overlord",
+     "decks": 73
+    },
+    {
+     "nome": "Halana and Alena, Partners",
+     "decks": 64
+    },
+    {
+     "nome": "Toph, the First Metalbender",
+     "decks": 62
+    },
+    {
+     "nome": "Agatha of the Vile Cauldron",
+     "decks": 49
+    },
+    {
+     "nome": "Niv-Mizzet, Supreme",
+     "decks": 42
+    },
+    {
+     "nome": "Kibo, Uktabi Prince",
+     "decks": 41
+    },
+    {
+     "nome": "Niv-Mizzet Reborn",
+     "decks": 39
+    },
+    {
+     "nome": "Eshki Dragonclaw",
+     "decks": 38
+    },
+    {
+     "nome": "Anzrag, the Quake-Mole",
+     "decks": 37
+    },
+    {
+     "nome": "Cloud, Ex-SOLDIER",
+     "decks": 36
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Ruric Thar, Biomagus": {
+  "edhrec": {
+   "num_decks": 2491,
+   "potential_decks": 1229241,
+   "insercao": 0.002026453722256254,
+   "top_commanders": [
+    {
+     "nome": "Vraska, Soul of Stone",
+     "decks": 123
+    },
+    {
+     "nome": "Gandalf, Party Guest",
+     "decks": 96
+    },
+    {
+     "nome": "Jace, Multiverse Architect",
+     "decks": 89
+    },
+    {
+     "nome": "Denzilore Fatehold",
+     "decks": 84
+    },
+    {
+     "nome": "Codie, Ravenous Codex",
+     "decks": 72
+    },
+    {
+     "nome": "Bria, Riptide Rogue",
+     "decks": 65
+    },
+    {
+     "nome": "Charix, the Raging Isle",
+     "decks": 44
+    },
+    {
+     "nome": "Saheeli, Jewel of Avishkar",
+     "decks": 42
+    },
+    {
+     "nome": "Narset, Enlightened Exile",
+     "decks": 39
+    },
+    {
+     "nome": "Vivi Ornitier",
+     "decks": 37
+    },
+    {
+     "nome": "Lyra, Tolarian Archangel",
+     "decks": 32
+    },
+    {
+     "nome": "Fire Lord Azula",
+     "decks": 30
+    },
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 30
+    },
+    {
+     "nome": "Traxos, Academy Guardian",
+     "decks": 28
+    },
+    {
+     "nome": "Prismari, the Inspiration",
+     "decks": 27
+    },
+    {
+     "nome": "Veyran, Voice of Duality",
+     "decks": 26
+    },
+    {
+     "nome": "Fblthp, Impossibly Lost",
+     "decks": 24
+    },
+    {
+     "nome": "Uldaros Theorix",
+     "decks": 22
+    },
+    {
+     "nome": "Kiora of Salt and Sand",
+     "decks": 20
+    },
+    {
+     "nome": "Reverend Mother Jessica",
+     "decks": 20
+    },
+    {
+     "nome": "Balmor, Battlemage Captain",
+     "decks": 19
+    },
+    {
+     "nome": "Geist of Saint Thalia",
+     "decks": 19
+    },
+    {
+     "nome": "Inalla, Archmage Ritualist",
+     "decks": 19
+    },
+    {
+     "nome": "Nissa, Leyline Tamer",
+     "decks": 18
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 100,
+   "combos": [
+    {
+     "id": "190-3862-8412",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Fractured Identity",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 1,
+     "produz": [
+      "Each opponent loses the game",
+      "Infinite card draw for each opponent",
+      "Infinite draw triggers for each opponent"
+     ]
+    },
+    {
+     "id": "2191-7666-8412",
+     "pecas": [
+      "Martyrdom",
+      "Bilbo, Luckwearer // Burglar's Plot",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-8412-8422",
+     "pecas": [
+      "Martyrdom",
+      "Spawnbroker",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-4368-8412",
+     "pecas": [
+      "Martyrdom",
+      "Sudden Substitution",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-8412-8414",
+     "pecas": [
+      "Martyrdom",
+      "Cultural Exchange",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-8412-8420",
+     "pecas": [
+      "Martyrdom",
+      "Shifting Loyalties",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-8412-8413",
+     "pecas": [
+      "Martyrdom",
+      "Chromeshell Crab",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-5169-8412",
+     "pecas": [
+      "Martyrdom",
+      "Daring Thief",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-8412-8419",
+     "pecas": [
+      "Martyrdom",
+      "Shifting Grift",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-8412-8418",
+     "pecas": [
+      "Martyrdom",
+      "Puca's Mischief",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-3037-8412",
+     "pecas": [
+      "Martyrdom",
+      "Gauntlets of Chaos",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-3174-8412",
+     "pecas": [
+      "Martyrdom",
+      "Switcheroo",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-8412-8424",
+     "pecas": [
+      "Martyrdom",
+      "Trade the Helm",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-8412-8417",
+     "pecas": [
+      "Martyrdom",
+      "Modify Memory",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-8412-8416",
+     "pecas": [
+      "Martyrdom",
+      "Legerdemain",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-7310-8412",
+     "pecas": [
+      "Martyrdom",
+      "Kitsune, Dragon's Daughter",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "1077-2191-8412",
+     "pecas": [
+      "Martyrdom",
+      "Wrong Turn",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-6922-8412",
+     "pecas": [
+      "Martyrdom",
+      "Coveted Falcon",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-8396-8412",
+     "pecas": [
+      "Martyrdom",
+      "Rules of Acquisition",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-6331-8412",
+     "pecas": [
+      "Martyrdom",
+      "Stiltzkin, Moogle Merchant",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-2770-8412",
+     "pecas": [
+      "Martyrdom",
+      "Donate",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3862-8412-8418",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Puca's Mischief",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3037-3862-8412",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Gauntlets of Chaos",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3862-8412-8417",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Modify Memory",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3862-8412-8416",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Legerdemain",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3862-8412-8424",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Trade the Helm",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3862-8412-8423",
+     "pecas": [
+      "Orcish Bowmasters",
+      "The Trickster-God's Heist",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3862-8412-8422",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Spawnbroker",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3862-8412-8414",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Cultural Exchange",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3862-8412-8413",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Chromeshell Crab",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3862-8412-8420",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Shifting Loyalties",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3862-8412-8419",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Shifting Grift",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3862-5169-8412",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Daring Thief",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3862-4368-8412",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Sudden Substitution",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2770-3862-8412",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Donate",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3862-7310-8412",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Kitsune, Dragon's Daughter",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "1077-3862-8412",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Wrong Turn",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3862-8396-8412",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Rules of Acquisition",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3862-7666-8412",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Bilbo, Luckwearer // Burglar's Plot",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3862-6922-8412",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Coveted Falcon",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3174-3862-8412",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Switcheroo",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "1844-3862-8412",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Fateful Handoff",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "6086-6087-8412-8419",
+     "pecas": [
+      "Sentinel",
+      "Lure",
+      "Shifting Grift",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 4,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "1077-6086-6087-8412",
+     "pecas": [
+      "Sentinel",
+      "Lure",
+      "Wrong Turn",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 4,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "6086-6087-8412-8418",
+     "pecas": [
+      "Sentinel",
+      "Lure",
+      "Puca's Mischief",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 4,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "5169-6086-6087-8412",
+     "pecas": [
+      "Sentinel",
+      "Lure",
+      "Daring Thief",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 4,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "6086-6087-7666-8412",
+     "pecas": [
+      "Sentinel",
+      "Lure",
+      "Bilbo, Luckwearer // Burglar's Plot",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 4,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3174-6086-6087-8412",
+     "pecas": [
+      "Sentinel",
+      "Lure",
+      "Switcheroo",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 4,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "6086-6087-8412-8424",
+     "pecas": [
+      "Sentinel",
+      "Lure",
+      "Trade the Helm",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 4,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "164-6086-6087-8412",
+     "pecas": [
+      "Sentinel",
+      "Lure",
+      "Oko, Thief of Crowns",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 4,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "6086-6087-8412-8417",
+     "pecas": [
+      "Sentinel",
+      "Lure",
+      "Modify Memory",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 4,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "6086-6087-8412-8416",
+     "pecas": [
+      "Sentinel",
+      "Lure",
+      "Legerdemain",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 4,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2770-6086-6087-8412",
+     "pecas": [
+      "Sentinel",
+      "Lure",
+      "Donate",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 4,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "6086-6087-6922-8412",
+     "pecas": [
+      "Sentinel",
+      "Lure",
+      "Coveted Falcon",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 4,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "6086-6087-8412-8422",
+     "pecas": [
+      "Sentinel",
+      "Lure",
+      "Spawnbroker",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 4,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "4368-6086-6087-8412",
+     "pecas": [
+      "Sentinel",
+      "Lure",
+      "Sudden Substitution",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 4,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "6086-6087-8412-8414",
+     "pecas": [
+      "Sentinel",
+      "Lure",
+      "Cultural Exchange",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 4,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "6086-6087-8396-8412",
+     "pecas": [
+      "Sentinel",
+      "Lure",
+      "Rules of Acquisition",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 4,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "6086-6087-8412-8413",
+     "pecas": [
+      "Sentinel",
+      "Lure",
+      "Chromeshell Crab",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 4,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "6086-6087-7310-8412",
+     "pecas": [
+      "Sentinel",
+      "Lure",
+      "Kitsune, Dragon's Daughter",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 4,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3037-6086-6087-8412",
+     "pecas": [
+      "Sentinel",
+      "Lure",
+      "Gauntlets of Chaos",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 4,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "6086-6087-8412-8420",
+     "pecas": [
+      "Sentinel",
+      "Lure",
+      "Shifting Loyalties",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 4,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3140-8412-8424",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Trade the Helm",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3140-8412-8416",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Legerdemain",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3140-8412-8422",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Spawnbroker",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3140-7310-8412",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Kitsune, Dragon's Daughter",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "592-3140-8412",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Role Reversal",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3140-6331-8412",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Stiltzkin, Moogle Merchant",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3140-8412-8414",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Cultural Exchange",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3090-3140-8412",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Harmless Offering",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "1077-3140-8412",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Wrong Turn",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite draw triggers for target opponent",
+      "Infinite card draw for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3140-5541-8412",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Bazaar Trader",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2736-3140-8412",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Zedruu the Greathearted",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3140-8412-8420",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Shifting Loyalties",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3140-8412-8413",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Chromeshell Crab",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3140-7046-8412",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Iroh, Tea Master",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3140-5169-8412",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Daring Thief",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2770-3140-8412",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Donate",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3140-8396-8412",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Rules of Acquisition",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3140-7666-8412",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Bilbo, Luckwearer // Burglar's Plot",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3140-4368-8412",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Sudden Substitution",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3140-8412-8419",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Shifting Grift",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3140-3174-8412",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Switcheroo",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3140-8412-8418",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Puca's Mischief",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3140-8412-8417",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Modify Memory",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3037-3140-8412",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Gauntlets of Chaos",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3140-6922-8412",
+     "pecas": [
+      "Soltari Guerrillas",
+      "Coveted Falcon",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "190-3140-8412",
+     "pecas": [
+      "Fractured Identity",
+      "Soltari Guerrillas",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Each opponent loses the game",
+      "Infinite card draw for each opponent",
+      "Infinite draw triggers for each opponent"
+     ]
+    },
+    {
+     "id": "164-2191-8412",
+     "pecas": [
+      "Martyrdom",
+      "Oko, Thief of Crowns",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-5541-8412",
+     "pecas": [
+      "Martyrdom",
+      "Bazaar Trader",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-7046-8412",
+     "pecas": [
+      "Martyrdom",
+      "Iroh, Tea Master",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-2736-8412",
+     "pecas": [
+      "Martyrdom",
+      "Zedruu the Greathearted",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "1844-2191-8412",
+     "pecas": [
+      "Martyrdom",
+      "Fateful Handoff",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "592-2191-8412",
+     "pecas": [
+      "Martyrdom",
+      "Role Reversal",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-3090-8412",
+     "pecas": [
+      "Martyrdom",
+      "Harmless Offering",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "2191-8412-8423",
+     "pecas": [
+      "Martyrdom",
+      "The Trickster-God's Heist",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "592-3862-8412",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Role Reversal",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "164-3862-8412",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Oko, Thief of Crowns",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3090-3862-8412",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Harmless Offering",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    },
+    {
+     "id": "3769-3862-8412",
+     "pecas": [
+      "Orcish Bowmasters",
+      "Blim, Comedic Genius",
+      "Ruric Thar, Biomagus"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite card draw for target opponent",
+      "Infinite draw triggers for target opponent",
+      "Target opponent loses the game"
+     ]
+    }
+   ]
+  }
+ },
+ "Proft, Sinister Mastermind": {
+  "edhrec": {
+   "num_decks": 989,
+   "potential_decks": 1269360,
+   "insercao": 0.0007791327913279133,
+   "top_commanders": [
+    {
+     "nome": "Loot, the Anomaly",
+     "decks": 383
+    },
+    {
+     "nome": "Uldaros Theorix",
+     "decks": 55
+    },
+    {
+     "nome": "Xu-Ifit, Osteoharmonist",
+     "decks": 25
+    },
+    {
+     "nome": "Tinybones, Pocket Nuisance",
+     "decks": 23
+    },
+    {
+     "nome": "Ingris Stingerquill",
+     "decks": 19
+    },
+    {
+     "nome": "Jace, Multiverse Architect",
+     "decks": 17
+    },
+    {
+     "nome": "Varolz, the Scar-Striped",
+     "decks": 14
+    },
+    {
+     "nome": "Alesha, Who Laughs at Fate",
+     "decks": 12
+    },
+    {
+     "nome": "Edgar, Ancient Bloodlord",
+     "decks": 11
+    },
+    {
+     "nome": "Nashi, Searcher in the Dark",
+     "decks": 10
+    },
+    {
+     "nome": "Emet-Selch, Unsundered",
+     "decks": 9
+    },
+    {
+     "nome": "Liliana the Repentant",
+     "decks": 7
+    },
+    {
+     "nome": "Laughing Jasper Flint",
+     "decks": 7
+    },
+    {
+     "nome": "Anowon, the Ruin Thief",
+     "decks": 7
+    },
+    {
+     "nome": "Squall, SeeD Mercenary",
+     "decks": 7
+    },
+    {
+     "nome": "Lazav, the Multifarious",
+     "decks": 6
+    },
+    {
+     "nome": "Sephiroth, Planet's Heir",
+     "decks": 6
+    },
+    {
+     "nome": "Maha, Its Feathers Night",
+     "decks": 6
+    },
+    {
+     "nome": "Golbez, Crystal Collector",
+     "decks": 6
+    },
+    {
+     "nome": "Sefris of the Hidden Ways",
+     "decks": 6
+    },
+    {
+     "nome": "Norman Osborn",
+     "decks": 6
+    },
+    {
+     "nome": "Coram, the Undertaker",
+     "decks": 5
+    },
+    {
+     "nome": "Niv-Mizzet, Ghost Counsel",
+     "decks": 5
+    },
+    {
+     "nome": "Vraska, the Cutting Glare",
+     "decks": 4
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Proft, Consulting Detective": {
+  "edhrec": {
+   "num_decks": 3326,
+   "potential_decks": 1239091,
+   "insercao": 0.002684225775185196,
+   "top_commanders": [
+    {
+     "nome": "Denzilore Fatehold",
+     "decks": 2342
+    },
+    {
+     "nome": "Mirko, Obsessive Theorist",
+     "decks": 145
+    },
+    {
+     "nome": "Galadriel of Lothlórien",
+     "decks": 36
+    },
+    {
+     "nome": "Tocasia, Dig Site Mentor",
+     "decks": 33
+    },
+    {
+     "nome": "Elminster",
+     "decks": 33
+    },
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 30
+    },
+    {
+     "nome": "Jace, Multiverse Architect",
+     "decks": 29
+    },
+    {
+     "nome": "Golbez, Crystal Collector",
+     "decks": 22
+    },
+    {
+     "nome": "Glarb, Calamity's Augur",
+     "decks": 22
+    },
+    {
+     "nome": "Elrond, Master of Healing",
+     "decks": 21
+    },
+    {
+     "nome": "Matoya, Archon Elder",
+     "decks": 20
+    },
+    {
+     "nome": "Vraska, Soul of Stone",
+     "decks": 20
+    },
+    {
+     "nome": "Fblthp, Impossibly Lost",
+     "decks": 19
+    },
+    {
+     "nome": "Uldaros Theorix",
+     "decks": 19
+    },
+    {
+     "nome": "Lyra, Tolarian Archangel",
+     "decks": 14
+    },
+    {
+     "nome": "Aragorn, the Uniter",
+     "decks": 14
+    },
+    {
+     "nome": "Galadriel, Light of Valinor",
+     "decks": 13
+    },
+    {
+     "nome": "The Ur-Sphinx",
+     "decks": 13
+    },
+    {
+     "nome": "Kenessos, Priest of Thassa",
+     "decks": 12
+    },
+    {
+     "nome": "Aminatou, Veil Piercer",
+     "decks": 12
+    },
+    {
+     "nome": "Kiora of Salt and Sand",
+     "decks": 11
+    },
+    {
+     "nome": "Arwen Undómiel",
+     "decks": 10
+    },
+    {
+     "nome": "Alquist Proft, Master Sleuth",
+     "decks": 10
+    },
+    {
+     "nome": "Ultimecia, Time Sorceress",
+     "decks": 10
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Return to the Light Realms": {
+  "edhrec": {
+   "num_decks": 21497,
+   "potential_decks": 1221073,
+   "insercao": 0.017605008054391507,
+   "top_commanders": [
+    {
+     "nome": "Dack Fayden, Helping Hand",
+     "decks": 1977
+    },
+    {
+     "nome": "Kwia Vigorbloom",
+     "decks": 1284
+    },
+    {
+     "nome": "Jace, Multiverse Architect",
+     "decks": 1194
+    },
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 1078
+    },
+    {
+     "nome": "The Ur-Sphinx",
+     "decks": 751
+    },
+    {
+     "nome": "Giada, Font of Hope",
+     "decks": 704
+    },
+    {
+     "nome": "Denzilore Fatehold",
+     "decks": 661
+    },
+    {
+     "nome": "Liliana the Faultless",
+     "decks": 441
+    },
+    {
+     "nome": "Lorehold, the Historian",
+     "decks": 349
+    },
+    {
+     "nome": "Niv-Mizzet, Ghost Counsel",
+     "decks": 268
+    },
+    {
+     "nome": "The Queen of Dale",
+     "decks": 238
+    },
+    {
+     "nome": "Nissa, Leyline Tamer",
+     "decks": 219
+    },
+    {
+     "nome": "Terra, Herald of Hope",
+     "decks": 206
+    },
+    {
+     "nome": "Varina, Lich Queen",
+     "decks": 195
+    },
+    {
+     "nome": "Vraska, Soul of Stone",
+     "decks": 195
+    },
+    {
+     "nome": "Quintorius, History Chaser",
+     "decks": 180
+    },
+    {
+     "nome": "Codie, Ravenous Codex",
+     "decks": 159
+    },
+    {
+     "nome": "Terra, Magical Adept",
+     "decks": 146
+    },
+    {
+     "nome": "Anti-Venom, Horrifying Healer",
+     "decks": 126
+    },
+    {
+     "nome": "Yennett, Cryptic Sovereign",
+     "decks": 120
+    },
+    {
+     "nome": "Choco, Seeker of Paradise",
+     "decks": 119
+    },
+    {
+     "nome": "Celes, Rune Knight",
+     "decks": 108
+    },
+    {
+     "nome": "Esika, God of the Tree",
+     "decks": 108
+    },
+    {
+     "nome": "Kaalia of the Vast",
+     "decks": 107
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 2,
+   "combos": [
+    {
+     "id": "141-413-8178",
+     "pecas": [
+      "Naru Meha, Master Wizard",
+      "Return to the Light Realms",
+      "Blasting Station"
+     ],
+     "n_pecas": 3,
+     "popularidade": null,
+     "produz": [
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite creature sacrifice triggers",
+      "Infinite damage"
+     ]
+    },
+    {
+     "id": "147-413-8178",
+     "pecas": [
+      "Dualcaster Mage",
+      "Return to the Light Realms",
+      "Blasting Station"
+     ],
+     "n_pecas": 3,
+     "popularidade": null,
+     "produz": [
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite creature sacrifice triggers",
+      "Infinite damage"
+     ]
+    }
+   ]
+  }
+ },
+ "Living Library": {
+  "edhrec": {
+   "num_decks": 1009,
+   "potential_decks": 2394747,
+   "insercao": 0.0004213388721230259,
+   "top_commanders": [
+    {
+     "nome": "Aerid Konstrari",
+     "decks": 56
+    },
+    {
+     "nome": "Codie, Ravenous Codex",
+     "decks": 53
+    },
+    {
+     "nome": "Doran, Besieged by Time",
+     "decks": 39
+    },
+    {
+     "nome": "Ghalta the Immovable",
+     "decks": 32
+    },
+    {
+     "nome": "Vraska, Soul of Stone",
+     "decks": 32
+    },
+    {
+     "nome": "Omnath, Locus of the Void",
+     "decks": 31
+    },
+    {
+     "nome": "Ingris Stingerquill",
+     "decks": 21
+    },
+    {
+     "nome": "Denzilore Fatehold",
+     "decks": 20
+    },
+    {
+     "nome": "Kwia Vigorbloom",
+     "decks": 20
+    },
+    {
+     "nome": "Karn, Gilded Guardian",
+     "decks": 18
+    },
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 18
+    },
+    {
+     "nome": "Jace, Vryn's Prodigy",
+     "decks": 14
+    },
+    {
+     "nome": "Jace, Multiverse Architect",
+     "decks": 14
+    },
+    {
+     "nome": "Toph, the First Metalbender",
+     "decks": 13
+    },
+    {
+     "nome": "Edgar, Ancient Bloodlord",
+     "decks": 11
+    },
+    {
+     "nome": "Uldaros Theorix",
+     "decks": 11
+    },
+    {
+     "nome": "Felothar the Steadfast",
+     "decks": 11
+    },
+    {
+     "nome": "Kiora of Salt and Sand",
+     "decks": 9
+    },
+    {
+     "nome": "Fblthp, Impossibly Lost",
+     "decks": 9
+    },
+    {
+     "nome": "Wan Shi Tong, All-Knowing",
+     "decks": 8
+    },
+    {
+     "nome": "Codie, Vociferous Codex",
+     "decks": 8
+    },
+    {
+     "nome": "Ginger, Queen of Sweets",
+     "decks": 7
+    },
+    {
+     "nome": "Minn, Wily Illusionist",
+     "decks": 7
+    },
+    {
+     "nome": "Saheeli, Jewel of Avishkar",
+     "decks": 7
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Meticulous Commons": {
+  "edhrec": {
+   "num_decks": 6960,
+   "potential_decks": 563145,
+   "insercao": 0.012359161494819275,
+   "top_commanders": [
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 3226
+    },
+    {
+     "nome": "Jace, Multiverse Architect",
+     "decks": 1071
+    },
+    {
+     "nome": "Sorin of House Markov",
+     "decks": 151
+    },
+    {
+     "nome": "Atraxa, Praetors' Voice",
+     "decks": 148
+    },
+    {
+     "nome": "Niv-Mizzet, Ghost Counsel",
+     "decks": 126
+    },
+    {
+     "nome": "Esika, God of the Tree",
+     "decks": 96
+    },
+    {
+     "nome": "Codie, Ravenous Codex",
+     "decks": 85
+    },
+    {
+     "nome": "Edgar, Ancient Bloodlord",
+     "decks": 82
+    },
+    {
+     "nome": "Tomik, Wielder of Law",
+     "decks": 79
+    },
+    {
+     "nome": "Dihada, Binder of Wills",
+     "decks": 72
+    },
+    {
+     "nome": "Aminatou, the Fateshifter",
+     "decks": 62
+    },
+    {
+     "nome": "Y'shtola, Night's Blessed",
+     "decks": 47
+    },
+    {
+     "nome": "Edgar Markov",
+     "decks": 46
+    },
+    {
+     "nome": "Teysa Karlov",
+     "decks": 45
+    },
+    {
+     "nome": "Sisay, Weatherlight Captain",
+     "decks": 44
+    },
+    {
+     "nome": "Kaalia of the Vast",
+     "decks": 39
+    },
+    {
+     "nome": "The Ur-Sphinx",
+     "decks": 33
+    },
+    {
+     "nome": "Betor, Ancestor's Voice",
+     "decks": 32
+    },
+    {
+     "nome": "Doran, Besieged by Time",
+     "decks": 30
+    },
+    {
+     "nome": "Karn, Gilded Guardian",
+     "decks": 29
+    },
+    {
+     "nome": "Jodah, the Unifier",
+     "decks": 29
+    },
+    {
+     "nome": "Jared Carthalion",
+     "decks": 28
+    },
+    {
+     "nome": "Elas il-Kor, Sadistic Pilgrim",
+     "decks": 25
+    },
+    {
+     "nome": "Silverquill, the Disputant",
+     "decks": 25
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ }
+}
