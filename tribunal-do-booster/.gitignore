@@ -2,3 +2,4 @@
 cache/edhrec/
 cache/spellbook/
 cache/scryfall/
+__pycache__/
