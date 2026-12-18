@@ -1,0 +1,15 @@
+n,t,carta,foil,raridade,funcoes,nota,carimbo,insercao_%,percentil_set,s_insercao,s_sinergia,s_funcao,bonus_tribo,preco_brl,referencia,motivo,preliminar
+1,16.8,Fatehold Chronologist,True,comum,tokens,51,FILLER,0.466,73,87,0,45,3,0.14,Battle Screech,em 2.872 decks de Commander,False
+2,18.6,Chandra's Emberling,False,comum,outra,30,BULK,0.177,45,50,0,22,3,0.1,Young Pyromancer,"em 0,2% dos decks vermelhos",False
+3,21.5,Konstrari Improviser,False,comum,ramp/tokens,69,FILLER,1.355,98,99,33,60,1,0.09,Arcane Signet,2ª comum mais jogada do set,False
+4,24.6,Academic Ascent,False,comum,outra,24,BULK,0.154,35,43,6,18,0,0.09,Gods Willing,em 1 dos top 100 comandantes,False
+5,27.3,Rewrite Regrets,True,incomum,recursão,49,FILLER,0.532,58,74,6,58,0,0.14,Animate Dead,"em 6,8 mil decks de Commander",False
+6,31.0,Precise Redaction,True,incomum,counter,23,BULK,0.127,14,21,0,48,0,0.53,Counterspell,"em 0,1% dos decks azuis",False
+7,33.2,"Winter, Team Player",False,incomum,outra,17,BULK,0.13,15,22,0,22,1,0.19,Goblin Rabblemaster,"em 0,1% dos decks vermelhos",False
+8,35.3,"Winter, Tormented Loner",False,incomum,remoção,50,FILLER,0.491,56,70,6,65,1,0.18,Fleshbag Marauder,favorita dos decks de Sephiroth,False
+9,38.3,"Edgar, Moonlit Sovereign",True,incomum,finalizador,23,BULK,0.157,18,27,0,42,0,0.29,Kalonian Hydra,"em 0,2% dos decks verdes",False
+10,45.3,Hungering Puppetbeast,False,rara,ramp,28,BULK,0.477,18,29,0,55,0,0.47,Solemn Simulacrum,"em 0,5% dos decks verdes",False
+11,48.8,Identity Echo,False,rara,outra,37,BULK,0.894,48,57,6,40,0,1.88,Proteus Staff,em 1 dos top 100 comandantes,False
+12,51.8,Haunted Ridge,False,rara,land utilitária,75,DECK,17.434,93,96,60,62,0,7.59,Dragonskull Summit,em 19 dos top 100 comandantes,False
+13,54.3,Dark Matter Manipulator,False,rara,outra,29,BULK,0.653,30,42,6,32,1,12.85,Stitcher's Supplier,em 1 dos top 100 comandantes,False
+14,59.5,"Emrakul, the Exigent Doom",True,mítica,finalizador/ramp,64,FILLER,1.188,60,69,47,72,0,274.95,"Ulamog, the Ceaseless Hunger",quase 30 mil decks no EDHREC,False

@@ -73,8 +73,9 @@ def desempate(nota, preco):
     D = CFG["desempate_preco"]
     for corte, abaixo, acima in ((40, "BULK", "FILLER"), (70, "FILLER", "DECK")):
         if abs(nota - corte) <= D["margem"] and preco is not None:
-            if preco >= D["alto_brl"]: return acima, f"preço alto (R$ {preco:.2f}) sobe".replace(".", ",")
-            if preco <= D["baixo_brl"]: return abaixo, f"preço baixo (R$ {preco:.2f}) desce".replace(".", ",")
+            base = carimbo_por_nota(nota)
+            if preco >= D["alto_brl"] and base != acima: return acima, f"preço alto (R$ {preco:.2f}) sobe".replace(".", ",")
+            if preco <= D["baixo_brl"] and base != abaixo: return abaixo, f"preço baixo (R$ {preco:.2f}) desce".replace(".", ",")
     return carimbo_por_nota(nota), None
 
 def main(pasta):
@@ -90,7 +91,7 @@ def main(pasta):
     res = []
     for c in entrada["cartas"]:
         nome = c["nome"]
-        sf = next(d for d in scry if d["name"] == nome)
+        sf = next(d for d in scry if d["name"] == nome or d["name"].split(" // ")[0] == nome)
         if any(t in sf["type_line"] for t in ("Basic Land", "Token")): continue
         e, a = dados[nome]["edhrec"], analise[nome]
         rar = sf["rarity"]
@@ -120,7 +121,7 @@ def main(pasta):
             auto = f"{e['top_commanders'][0]['decks']} decks de {e['top_commanders'][0]['nome'].split(',')[0]}"
         else:
             auto = f"em {ins*100:.1f}% dos {publico(sf['color_identity'])}".replace(".", ",")
-        res.append({"n": len(res) + 1, "t": c["t"], "nome": nome, "foil": bool(c.get("foil")), "numero": sf["collector_number"],
+        res.append({"n": len(res) + 1, "t": c["t"], "nome": nome, "foil": bool(c.get("foil")), "numero": c.get("numero", sf["collector_number"]), "versao": c.get("versao"),
                     "raridade": RAR_PT[rar], "funcoes": a["funcoes"], "tribo": tribo, "bonus_tribo": tb,
                     "insercao": ins, "num_decks": e.get("num_decks"), "potential_decks": e.get("potential_decks"),
                     "percentil_set": rel, "n_pares": len(pares), "piso_filler": piso["piso_filler"], "piso_deck": piso["piso_deck"],
@@ -143,7 +144,7 @@ def gerar_relatorio(pasta, entrada, base, res):
     rot = {k: v["rotulo"] for k, v in CFG["carimbos"].items()}
     cont = {k: sum(r["carimbo"] == k for r in res) for k in ("BULK", "FILLER", "DECK", "GAME_CHANGER")}
     placar = " · ".join(f"{v} {rot[k]}" for k, v in cont.items() if v)
-    L = [f"# {CFG['formato']}: {entrada['set'].upper()} #1, relatório", "",
+    L = [f"# {CFG['formato']}: {entrada['set'].upper()} #{int(pasta.name.split('-')[-1])}, relatório", "",
          f"Placar: **{placar}**", "",
          f"Base de referência: sets {', '.join(s.upper() for s in base['sets'])} (gerada em {base['gerado_em']}).", "",
          "| # | t | Carta | Rar. | Função | Nota | Carimbo | Motivo na tela |", "|---|---|---|---|---|---|---|---|"]

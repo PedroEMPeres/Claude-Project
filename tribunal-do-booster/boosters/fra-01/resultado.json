@@ -5,6 +5,7 @@
   "nome": "Fateshaper Aspirant",
   "foil": false,
   "numero": "6",
+  "versao": null,
   "raridade": "comum",
   "funcoes": [
    "recursão",
@@ -56,6 +57,7 @@
   "nome": "Rampart Hunter",
   "foil": false,
   "numero": "60",
+  "versao": null,
   "raridade": "comum",
   "funcoes": [
    "outra"
@@ -106,6 +108,7 @@
   "nome": "Inspired Tethermage",
   "foil": false,
   "numero": "109",
+  "versao": null,
   "raridade": "comum",
   "funcoes": [
    "outra"
@@ -156,6 +159,7 @@
   "nome": "Eardrum Rattler",
   "foil": false,
   "numero": "81",
+  "versao": null,
   "raridade": "comum",
   "funcoes": [
    "outra"
@@ -206,6 +210,7 @@
   "nome": "Sphinx's Approach",
   "foil": false,
   "numero": "41",
+  "versao": null,
   "raridade": "comum",
   "funcoes": [
    "compra"
@@ -256,6 +261,7 @@
   "nome": "Afterthought Sentry",
   "foil": false,
   "numero": "166",
+  "versao": null,
   "raridade": "comum",
   "funcoes": [
    "remoção"
@@ -306,6 +312,7 @@
   "nome": "Terminal Criticism",
   "foil": false,
   "numero": "68",
+  "versao": null,
   "raridade": "incomum",
   "funcoes": [
    "remoção"
@@ -356,6 +363,7 @@
   "nome": "Konstrari Charm",
   "foil": false,
   "numero": "138",
+  "versao": null,
   "raridade": "incomum",
   "funcoes": [
    "remoção",
@@ -407,6 +415,7 @@
   "nome": "Ruric Thar, Biomagus",
   "foil": false,
   "numero": "219",
+  "versao": null,
   "raridade": "incomum",
   "funcoes": [
    "finalizador",
@@ -472,6 +481,7 @@
   "nome": "Proft, Sinister Mastermind",
   "foil": false,
   "numero": "235",
+  "versao": null,
   "raridade": "incomum",
   "funcoes": [
    "outra",
@@ -523,6 +533,7 @@
   "nome": "Proft, Consulting Detective",
   "foil": false,
   "numero": "218",
+  "versao": null,
   "raridade": "incomum",
   "funcoes": [
    "compra"
@@ -564,7 +575,7 @@
   "nota_exata": 38.51041632801177,
   "preco": 0.17,
   "carimbo": "BULK",
-  "obs_carimbo": "preço baixo (R$ 0,17) desce",
+  "obs_carimbo": null,
   "motivo": "em 0,3% dos decks azuis"
  },
  {
@@ -573,6 +584,7 @@
   "nome": "Return to the Light Realms",
   "foil": false,
   "numero": "20",
+  "versao": null,
   "raridade": "mítica",
   "funcoes": [
    "recursão",
@@ -642,6 +654,7 @@
   "nome": "Living Library",
   "foil": true,
   "numero": "172",
+  "versao": null,
   "raridade": "comum",
   "funcoes": [
    "remoção"
@@ -692,6 +705,7 @@
   "nome": "Meticulous Commons",
   "foil": true,
   "numero": "184",
+  "versao": null,
   "raridade": "comum",
   "funcoes": [
    "land utilitária"

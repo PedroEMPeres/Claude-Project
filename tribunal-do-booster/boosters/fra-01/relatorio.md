@@ -16,7 +16,7 @@ Base de referência: sets HOB, MSH, SOS, TMT, ECL, TLA (gerada em 2026-12-17).
 | 8 | 29.25s | Konstrari Charm | incomum | remoção, ramp | **57** | FILLER | 1.919 decks de Aerid Konstrari |
 | 9 | 32.00s | Ruric Thar, Biomagus | incomum | finalizador, compra | **37** | BULK | — |
 | 10 | 34.50s | Proft, Sinister Mastermind | incomum | outra, remoção | **21** | BULK | — |
-| 11 | 37.00s | Proft, Consulting Detective | incomum | compra | **39** | BULK (preço baixo (R$ 0,17) desce) | — |
+| 11 | 37.00s | Proft, Consulting Detective | incomum | compra | **39** | BULK | — |
 | 12 | 39.75s | Return to the Light Realms | mítica | recursão, finalizador | **58** | FILLER | 5ª mítica mais jogada do set |
 | 13 | 42.00s | Living Library ✨ | comum | remoção | **19** | BULK | — |
 | 14 | 45.25s | Meticulous Commons ✨ | comum | land utilitária | **54** | FILLER | 8ª comum mais jogada do set |
@@ -174,7 +174,7 @@ Pesos: inserção 40% · sinergia/combos 30% · função 30% (preliminar: 20/40/
 - **Combos (Commander Spellbook):** 0
 - **Função:** compra · eficiência 45 contra **Faerie Mastermind**
   - Motor de compra para decks de scry/surveil: paga {2} por compra + contador. Bom em comandantes de surveil; fora deles, quase não ativa.
-- **Preço:** R$ 0,17 · preço baixo (R$ 0,17) desce
+- **Preço:** R$ 0,17
 - **Motivo na tela:** em 0,3% dos decks azuis (BULK não mostra motivo)
 
 ## 12. Return to the Light Realms: 58 → FILLER
