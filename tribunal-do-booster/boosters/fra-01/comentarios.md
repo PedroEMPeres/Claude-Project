@@ -120,7 +120,7 @@ Preço: R$ 0,15.
 #11 Proft, Consulting Detective: 39/100 · BULK
 Função: compra. Motor de compra para decks de scry/surveil: paga {2} por compra + contador. Bom em comandantes de surveil; fora deles, quase não ativa.
 Dados: 3.326 decks no EDHREC (0,27% dos decks azuis possíveis), 68ª incomum mais jogada do set (de 109).
-Extra: +1 por tribo (humano); preço baixo (R$ 0,17) fez cair para BULK.
+Extra: +1 por tribo (humano).
 Preço: R$ 0,17.
 ```
 
