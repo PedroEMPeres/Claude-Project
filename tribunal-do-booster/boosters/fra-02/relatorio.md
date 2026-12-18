@@ -215,6 +215,6 @@ Pesos: inserção 40% · sinergia/combos 30% · função 30% (preliminar: 20/40/
   - comandantes onde mais aparece: Zhulodok, Void Gorger, Ulalek, Fused Atrocity, Omnath, Locus of the Void
 - **Combos (Commander Spellbook):** 3; melhor: Emrakul, the Exigent Doom + Monk Gyatso (2 peças, popularidade 385)
 - **Função:** finalizador, ramp · eficiência 65 contra **Ulamog, the Ceaseless Hunger**
-  - 10 manas incolor que devolve as terras ao conjurar, voa e atropela, com ward de sacrificar 3. Do mão, por {3}, vira ramp ({C}{C} em uma terra) e pode ser conjurada depois do exílio. Ulamog exila permanentes ao conjurar; Emrakul compensa no ramp embutido.
+  - 10 manas incolor que devolve as terras ao conjurar, voa e atropela, com ward de sacrificar 3. Da mão, por {3}, vira ramp ({C}{C} em uma terra) e pode ser conjurada depois do exílio. Ulamog exila permanentes ao conjurar; Emrakul compensa no ramp embutido.
 - **Preço:** R$ 274,95
 - **Motivo na tela:** quase 30 mil decks no EDHREC

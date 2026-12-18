@@ -1,0 +1,50 @@
+{
+  "layout": {
+    "escala": 0.78,
+    "topo_carta": 840,
+    "fundo_desfocado": true
+  },
+  "intro_trechos": [
+    [
+      0.0,
+      16.5,
+      3.9
+    ]
+  ],
+  "trechos_rapidos": [
+    [
+      40.5,
+      45.1,
+      5.0
+    ]
+  ],
+  "teaser": {
+    "fonte": [
+      60.4,
+      63.4
+    ],
+    "dur": 3.8,
+    "titulo": "TEM UM HIT NESSE PACOTE",
+    "linha": "uma dessas cartas vale",
+    "valor": "R$ 274,95"
+  },
+  "hit": {
+    "nome": "Emrakul, the Exigent Doom",
+    "dur": 6.8,
+    "vel_min": 0.45,
+    "polemica": [
+      "R$ 274,95... e só FILLER?",
+      "O TRIBUNAL ERROU? COMENTA"
+    ]
+  },
+  "valor_pacote": true,
+  "final": {
+    "pergunta": "Errou o tribunal?",
+    "sub": "Defende a Emrakul nos comentários",
+    "mostrar_valor": true
+  },
+  "fixado_extra": [
+    "🔥 A Emrakul de R$ 274,95 levou FILLER no tribunal.",
+    "Errou o tribunal? Defende ela aqui nos comentários."
+  ]
+}

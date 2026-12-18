@@ -1,22 +1,151 @@
 {
   "set": "fra",
-  "booster": { "tipo": "Collector Booster", "preco": null },
+  "booster": {
+    "tipo": "Collector Booster",
+    "preco": 134.0,
+    "obs_preco": "menor preço no LigaMagic em 18/12/2026; o pacote é de um amigo (não foi pago)"
+  },
   "video": "/root/.claude/uploads/70018b51-e7a8-5f89-86fa-43dc9d3a5c16/edced2d3-1000144417.mp4",
   "obs": "Collector Booster gravado na mesa de madeira, câmera inclinada. Mountain full art (41 s) é básica e não é julgada. 'numero' = número da versão impressa (showcase/borderless).",
   "cartas": [
-    { "t": 16.8,  "nome": "Fatehold Chronologist", "numero": "133", "foil": true },
-    { "t": 18.6,  "nome": "Chandra's Emberling", "numero": "076" },
-    { "t": 21.5,  "nome": "Konstrari Improviser", "numero": "139" },
-    { "t": 24.6,  "nome": "Academic Ascent", "numero": "002" },
-    { "t": 27.3,  "nome": "Rewrite Regrets", "numero": "062", "foil": true },
-    { "t": 31.0,  "nome": "Precise Redaction", "numero": "036", "foil": true },
-    { "t": 33.2,  "nome": "Winter, Team Player", "numero": "256" },
-    { "t": 35.3,  "nome": "Winter, Tormented Loner", "numero": "240" },
-    { "t": 38.3,  "nome": "Edgar, Moonlit Sovereign", "numero": "257", "foil": true },
-    { "t": 45.3,  "nome": "Hungering Puppetbeast", "numero": "107" },
-    { "t": 48.8,  "nome": "Identity Echo", "numero": "371", "versao": "borderless" },
-    { "t": 51.8,  "nome": "Haunted Ridge", "numero": "398", "versao": "borderless" },
-    { "t": 54.3,  "nome": "Dark Matter Manipulator", "numero": "340", "versao": "showcase" },
-    { "t": 59.5,  "nome": "Emrakul, the Exigent Doom", "numero": "403", "versao": "showcase full art", "foil": true }
-  ]
+    {
+      "t": 16.8,
+      "nome": "Fatehold Chronologist",
+      "numero": "133",
+      "foil": true
+    },
+    {
+      "t": 18.6,
+      "nome": "Chandra's Emberling",
+      "numero": "076"
+    },
+    {
+      "t": 21.5,
+      "nome": "Konstrari Improviser",
+      "numero": "139"
+    },
+    {
+      "t": 24.6,
+      "nome": "Academic Ascent",
+      "numero": "002"
+    },
+    {
+      "t": 27.3,
+      "nome": "Rewrite Regrets",
+      "numero": "062",
+      "foil": true
+    },
+    {
+      "t": 31.0,
+      "nome": "Precise Redaction",
+      "numero": "036",
+      "foil": true
+    },
+    {
+      "t": 33.2,
+      "nome": "Winter, Team Player",
+      "numero": "256"
+    },
+    {
+      "t": 35.3,
+      "nome": "Winter, Tormented Loner",
+      "numero": "240"
+    },
+    {
+      "t": 38.3,
+      "nome": "Edgar, Moonlit Sovereign",
+      "numero": "257",
+      "foil": true
+    },
+    {
+      "t": 45.3,
+      "nome": "Hungering Puppetbeast",
+      "numero": "107"
+    },
+    {
+      "t": 48.8,
+      "nome": "Identity Echo",
+      "numero": "371",
+      "versao": "borderless"
+    },
+    {
+      "t": 51.8,
+      "nome": "Haunted Ridge",
+      "numero": "398",
+      "versao": "borderless"
+    },
+    {
+      "t": 54.3,
+      "nome": "Dark Matter Manipulator",
+      "numero": "340",
+      "versao": "showcase"
+    },
+    {
+      "t": 59.5,
+      "nome": "Emrakul, the Exigent Doom",
+      "numero": "403",
+      "versao": "showcase full art",
+      "foil": true
+    }
+  ],
+  "janelas": {
+    "Fatehold Chronologist": [
+      16.8,
+      18.4
+    ],
+    "Chandra's Emberling": [
+      18.6,
+      20.53
+    ],
+    "Konstrari Improviser": [
+      21.5,
+      24.4
+    ],
+    "Academic Ascent": [
+      24.6,
+      27.1
+    ],
+    "Rewrite Regrets": [
+      27.3,
+      29.67
+    ],
+    "Precise Redaction": [
+      31.0,
+      32.6
+    ],
+    "Winter, Team Player": [
+      33.2,
+      34.73
+    ],
+    "Winter, Tormented Loner": [
+      35.3,
+      37.53
+    ],
+    "Edgar, Moonlit Sovereign": [
+      38.3,
+      40.5
+    ],
+    "Hungering Puppetbeast": [
+      45.3,
+      47.2
+    ],
+    "Identity Echo": [
+      48.8,
+      50.47
+    ],
+    "Haunted Ridge": [
+      51.8,
+      54.27
+    ],
+    "Dark Matter Manipulator": [
+      54.3,
+      58.07
+    ],
+    "Emrakul, the Exigent Doom": [
+      59.5,
+      63.8
+    ]
+  },
+  "fim_ultima_carta": 63.8,
+  "fim_video": 67.3
 }

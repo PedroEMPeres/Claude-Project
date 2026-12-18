@@ -1,0 +1,56 @@
+{
+  "narracao_abertura": "narr_intro_a.mp3",
+  "narracao_final": "narr_fra02_final.mp3",
+  "martelo": "gavel_a.mp3",
+  "som": {
+    "BULK": [
+      "bulk_a.mp3",
+      0.0
+    ],
+    "FILLER": [
+      "filler_b.mp3",
+      0.24
+    ],
+    "DECK": [
+      "filler_b.mp3",
+      0.24
+    ],
+    "GAME_CHANGER": [
+      "filler_b.mp3",
+      0.24
+    ]
+  },
+  "musica": "musica_a.mp3",
+  "musica_inicio": 2.0,
+  "narracao_final_atraso": 0.3,
+  "marcas_final": {
+    "placar": [
+      0.4,
+      1.36,
+      2.16
+    ],
+    "pergunta": 2.88,
+    "sub": 4.0,
+    "fixado": 5.84,
+    "cta": 8.64,
+    "fim": 10.16
+  },
+  "narracao_abertura_atraso": 0.75,
+  "martelo_batida": 0.52,
+  "narracao_teaser": "narr_fra02_teaser.mp3",
+  "narracao_hit": "narr_fra02_hit.mp3",
+  "marcas_teaser": {
+    "valor": 1.0,
+    "fim": 3.6
+  },
+  "marcas_hit": {
+    "fim": 3.3
+  },
+  "riser": "riser_a.mp3",
+  "rebobinar": "rewind_d.mp3",
+  "caixa": "caixa_c.mp3",
+  "scratch": [
+    "scratch_a.mp3",
+    0.1
+  ]
+}

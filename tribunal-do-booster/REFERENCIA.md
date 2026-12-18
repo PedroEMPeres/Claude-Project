@@ -172,6 +172,21 @@ Nome, etiquetas e função entram → a nota sobe de 0 até o valor → o carimb
 - Escolhas por booster ficam em `boosters/X/audio.json`.
 - Custo de referência: música ~2.700 créditos (4 versões; não precisa repetir), SFX ~150, narração ~60 a 120 por take.
 
+### Recursos opcionais por booster (`boosters/X/video.json`, criados no FRA #2)
+Sem esse arquivo, o vídeo sai igual ao FRA #1. Com ele:
+- **`layout`**: `escala` (ex.: 0.78) encolhe a gravação e a coloca sobre um **fundo desfocado dela mesma**. Use quando a carta fica alta no quadro (câmera inclinada, mesa): assim a faixa de cima fica livre. `topo_carta` define onde ficam nome e função.
+- **`intro_trechos`** ([início, fim, velocidade]): acelera a parte antes da primeira carta. **`trechos_rapidos`**: passa rápido o que não é julgado (ex.: Mountain full art a 5x).
+- **`teaser`** (gancho do hit): ~3,8 s antes do título, com a carta-hit escura e desfocada, um "?", "TEM UM HIT NESSE PACOTE" e "uma dessas cartas vale R$ X". Leva narração, riser e termina com efeito de **rebobinar** (separação RGB, linhas tremidas, clarão) + som de fita.
+- **`hit`**: cena especial da carta-hit (~6,8 s, câmera lenta até 0,45x): flash → selo "HIT!" → preço contando até o valor, com **ka-ching** → nota → carimbo → **arranhão de disco** → texto de polêmica → narração curta → selo vermelho "O TRIBUNAL ERROU? COMENTA".
+- **`valor_pacote`**: contador "VALOR DO PACOTE" no topo, somando o preço de cada carta na batida do carimbo (no hit, no ka-ching).
+- **`final`**: `pergunta`/`sub` trocam o "Concorda com o veredito?" (ex.: "Errou o tribunal?" + "Defende a Emrakul nos comentários"); `mostrar_valor` exibe "Pacote na Liga: R$ X / Cartas: R$ Y (+lucro)". O placar comporta 3 linhas.
+- **`fixado_extra`**: linhas extras no topo do comentário fixado (polêmica).
+- Se o pacote não foi comprado (filmando um amigo), usar `booster.preco` = menor preço na Liga e `booster.obs_preco` explicando. O comentário fixado diz "pacote a R$ X na Liga" em vez de "paguei".
+- Sons extras reaproveitáveis em `assets/audio/`: `riser_a`, `rewind_d`, `caixa_c`, `scratch_a` (cortar 0,1 s).
+
+### Polêmica (quando o hit leva carimbo baixo)
+A carta mais cara do pacote levar FILLER/BULK é conteúdo. Puxe a polêmica em três lugares: texto na hora do carimbo ("R$ X… e só FILLER?"), fala curta ("Quase trezentos reais… e é só filler.") e convite no final e no fixado ("Errou o tribunal? Defende a Emrakul nos comentários").
+
 ### O que não fazer
 - Nenhum logo, arte ou personagem oficial além das cartas filmadas. A ideia do "Jace de peruca" foi descartada.
 - Não cobrir a carta.
@@ -193,6 +208,13 @@ Nome, etiquetas e função entram → a nota sobe de 0 até o valor → o carimb
 - A gravação do celular vem com rotação nos metadados: o ffmpeg já gira sozinho, e o quadro fica 720x1280, que escalamos para 1080x1920.
 - Para checar se a música gerada tem voz: Whisper local (`faster-whisper`, modelo small) com o áudio decodificado pelo ffmpeg. O PyAV instalado não é compatível com o `decode_audio`. Sem nenhum segmento transcrito = instrumental.
 - A Claude não ouve áudio: os takes são escolhidos por análise (ataque, pico, energia ao longo do tempo). O Pedro deve ouvir antes de postar.
+- **Collector Booster:** confirmar a versão de cada carta especial (showcase, borderless, full art, extended) comparando o quadro do vídeo com as imagens das versões no Scryfall (`/cards/<set>/<número>`). Salvar o número impresso em `entrada.json` → `numero` (e `versao`); é ele que vai para a lista de preço.
+- Quadros nítidos para ler nomes: escolher, a cada segundo, o quadro com maior variância do Laplaciano na região da carta.
+- Cartas de duas faces: o Scryfall chama de "A // B", e os scripts comparam pela primeira face.
+- Reimpressões (ex.: Haunted Ridge): o EDHREC soma todas as edições. Isso está certo para avaliar Commander.
+- O zoom e a tremida precisam ficar dentro do quadro (`caixa_zoom`), senão o PIL dá "box offset can't be negative".
+- A música (45 s) entra em laço (`-stream_loop 1`) quando o vídeo é mais longo.
+- O desempate por preço só aparece no relatório quando realmente muda o carimbo.
 - O vídeo final (`*.mp4`), o `audio_mix.wav`, os previews e o cache bruto das APIs ficam fora do git (`.gitignore`). `cache/base_referencia.json` fica no git.
 
 ---
@@ -202,6 +224,7 @@ Nome, etiquetas e função entram → a nota sobe de 0 até o valor → o carimb
 | Booster | Data | Placar | Observações |
 |---|---|---|---|
 | FRA #1 (Reality Fracture, Play Booster, R$ 40) | 17–18/12/2026 | 10 BULK · 4 FILLER | Cartas somam R$ 22,15. FILLER: Sphinx's Approach 56, Konstrari Charm 57, Return to the Light Realms 58, Meticulous Commons 54 (foil). Versão 2 do vídeo aprovada. |
+| FRA #2 (Reality Fracture, Collector Booster de um amigo; R$ 134 na Liga) | 18/12/2026 | 8 BULK · 5 FILLER · 1 DECK | Cartas somam R$ 299,49. Hit: Emrakul, the Exigent Doom #403 (R$ 274,95) levou FILLER 64; o único DECK foi Haunted Ridge #398 (75). Primeiro vídeo com teaser, contador de valor, cena do hit e polêmica. Gravação inclinada → layout com escala 0.78. |
 
 ## Pontos em aberto
 

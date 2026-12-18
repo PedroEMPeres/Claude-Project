@@ -24,13 +24,23 @@ def main(pasta):
         d = json.loads(p.read_text()); scry[d["name"]] = d; scry[d["name"].split(" // ")[0]] = d
     rot = {k: v["rotulo"] for k, v in CFG["carimbos"].items()}
     cont = {k: sum(r["carimbo"] == k for r in res) for k in ("BULK", "FILLER", "DECK", "GAME_CHANGER")}
+    pac = ent["booster"].get("preco")
+    if pac and ent["booster"].get("obs_preco"):
+        info_preco = f", pacote a {brl(pac)} na Liga"
+    elif pac:
+        info_preco = f", paguei {brl(pac)}"
+    else:
+        info_preco = ""
+    vid = json.loads((pasta / "video.json").read_text()) if (pasta / "video.json").exists() else {}
+    extra_fixado = vid.get("fixado_extra", [])
     placar = " · ".join(f"{v} {rot[k]}" for k, v in cont.items() if v or k in ("DECK",))
     soma = sum(r["preco"] for r in res if r["preco"] is not None)
     L = ["# Comentários: " + pasta.name, "",
          "## Comentário fixado", "", "```",
-         f"⚖️ TRIBUNAL DO BOOSTER: {NOME_SET.get(ent['set'], ent['set'].upper())} ({ent['booster']['tipo']}{', paguei ' + brl(ent['booster']['preco']) if ent['booster'].get('preco') else ''})",
+         f"⚖️ TRIBUNAL DO BOOSTER: {NOME_SET.get(ent['set'], ent['set'].upper())} ({ent['booster']['tipo']}{info_preco})",
          f"Placar: {placar}",
-         f"As {len(res)} cartas somam {brl(soma)} no LigaMagic.",
+         f"As {len(res)} cartas somam {brl(soma)} no LigaMagic." + (f" Lucro de {brl(soma - pac)} sobre o pacote." if pac and soma > pac else ""),
+         *([""] + extra_fixado if extra_fixado else []),
          "",
          "Como sai a nota (0 a 100), só pensando em Commander:",
          "• 40% inserção: em quantos decks a carta entra no EDHREC, comparada com o set e com os últimos 6 sets",

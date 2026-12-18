@@ -3,9 +3,12 @@
 ## Comentário fixado
 
 ```
-⚖️ TRIBUNAL DO BOOSTER: Reality Fracture (Collector Booster)
+⚖️ TRIBUNAL DO BOOSTER: Reality Fracture (Collector Booster, pacote a R$ 134,00 na Liga)
 Placar: 8 BULK · 5 FILLER · 1 DECK
-As 14 cartas somam R$ 299,49 no LigaMagic.
+As 14 cartas somam R$ 299,49 no LigaMagic. Lucro de R$ 165,49 sobre o pacote.
+
+🔥 A Emrakul de R$ 274,95 levou FILLER no tribunal.
+Errou o tribunal? Defende ela aqui nos comentários.
 
 Como sai a nota (0 a 100), só pensando em Commander:
 • 40% inserção: em quantos decks a carta entra no EDHREC, comparada com o set e com os últimos 6 sets
@@ -150,7 +153,7 @@ Preço: R$ 12,85.
 
 ```
 #14 Emrakul, the Exigent Doom (foil): 64/100 · FILLER
-Função: finalizador, ramp. 10 manas incolor que devolve as terras ao conjurar, voa e atropela, com ward de sacrificar 3. Do mão, por {3}, vira ramp ({C}{C} em uma terra) e pode ser conjurada depois do exílio. Ulamog exila permanentes ao conjurar; Emrakul compensa no ramp embutido.
+Função: finalizador, ramp. 10 manas incolor que devolve as terras ao conjurar, voa e atropela, com ward de sacrificar 3. Da mão, por {3}, vira ramp ({C}{C} em uma terra) e pode ser conjurada depois do exílio. Ulamog exila permanentes ao conjurar; Emrakul compensa no ramp embutido.
 Dados: 29.924 decks no EDHREC (1,19% de todos os decks possíveis), 11ª mítica mais jogada do set (de 26).
 Extra: aparece em 4 dos top 100 comandantes (Ulalek, Fused Atrocity, Zhulodok, Void Gorger, Jace, Multiverse Architect, Animar, Soul of Elements); 3 combos; o principal: Emrakul, the Exigent Doom + Monk Gyatso.
 Preço: R$ 274,95.

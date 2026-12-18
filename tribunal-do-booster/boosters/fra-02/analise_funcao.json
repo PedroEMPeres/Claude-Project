@@ -27,5 +27,5 @@
  "Dark Matter Manipulator": {"funcoes": ["outra"], "eficiencia": 45, "referencia": "Stitcher's Supplier",
    "comparacao": "1 mana que moe 3 ao entrar e cresce +2/+0 a cada 7 cartas no cemitério. Stitcher's Supplier moe também ao morrer; os dois servem decks de cemitério."},
  "Emrakul, the Exigent Doom": {"funcoes": ["finalizador", "ramp"], "eficiencia": 65, "referencia": "Ulamog, the Ceaseless Hunger",
-   "comparacao": "10 manas incolor que devolve as terras ao conjurar, voa e atropela, com ward de sacrificar 3. Do mão, por {3}, vira ramp ({C}{C} em uma terra) e pode ser conjurada depois do exílio. Ulamog exila permanentes ao conjurar; Emrakul compensa no ramp embutido."}
+   "comparacao": "10 manas incolor que devolve as terras ao conjurar, voa e atropela, com ward de sacrificar 3. Da mão, por {3}, vira ramp ({C}{C} em uma terra) e pode ser conjurada depois do exílio. Ulamog exila permanentes ao conjurar; Emrakul compensa no ramp embutido."}
 }
