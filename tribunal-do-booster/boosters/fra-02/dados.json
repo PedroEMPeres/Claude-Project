@@ -1,0 +1,1863 @@
+{
+ "Fatehold Chronologist": {
+  "edhrec": {
+   "num_decks": 2872,
+   "potential_decks": 616847,
+   "insercao": 0.004655935750680477,
+   "top_commanders": [
+    {
+     "nome": "Codie, Ravenous Codex",
+     "decks": 1290
+    },
+    {
+     "nome": "Denzilore Fatehold",
+     "decks": 1065
+    },
+    {
+     "nome": "Kastral, the Windcrested",
+     "decks": 42
+    },
+    {
+     "nome": "Vraska, Soul of Stone",
+     "decks": 40
+    },
+    {
+     "nome": "Choco, Seeker of Paradise",
+     "decks": 30
+    },
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 26
+    },
+    {
+     "nome": "Jace, Multiverse Architect",
+     "decks": 26
+    },
+    {
+     "nome": "Bard, King of Dale",
+     "decks": 20
+    },
+    {
+     "nome": "Kykar, Zephyr Awakener",
+     "decks": 17
+    },
+    {
+     "nome": "Kellan, the Kid",
+     "decks": 16
+    },
+    {
+     "nome": "Derevi, Empyrial Tactician",
+     "decks": 12
+    },
+    {
+     "nome": "Zinnia, Valley's Voice",
+     "decks": 10
+    },
+    {
+     "nome": "Y'shtola, Night's Blessed",
+     "decks": 10
+    },
+    {
+     "nome": "The Ur-Sphinx",
+     "decks": 9
+    },
+    {
+     "nome": "Vega, the Watcher",
+     "decks": 8
+    },
+    {
+     "nome": "Kangee, Sky Warden",
+     "decks": 8
+    },
+    {
+     "nome": "Elminster",
+     "decks": 7
+    },
+    {
+     "nome": "Gandalf, Party Guest",
+     "decks": 6
+    },
+    {
+     "nome": "Nissa, Leyline Tamer",
+     "decks": 6
+    },
+    {
+     "nome": "Aragorn, the Uniter",
+     "decks": 5
+    },
+    {
+     "nome": "Akim, the Soaring Wind",
+     "decks": 4
+    },
+    {
+     "nome": "Oji, the Exquisite Blade",
+     "decks": 4
+    },
+    {
+     "nome": "Codie, Vociferous Codex",
+     "decks": 4
+    },
+    {
+     "nome": "Infinite Guideline Station",
+     "decks": 4
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Chandra's Emberling": {
+  "edhrec": {
+   "num_decks": 2143,
+   "potential_decks": 1211541,
+   "insercao": 0.0017688216907228067,
+   "top_commanders": [
+    {
+     "nome": "Chandra, Fire of Kaladesh",
+     "decks": 209
+    },
+    {
+     "nome": "Vraska, Soul of Stone",
+     "decks": 137
+    },
+    {
+     "nome": "Ingris Stingerquill",
+     "decks": 87
+    },
+    {
+     "nome": "Saheeli, Jewel of Avishkar",
+     "decks": 73
+    },
+    {
+     "nome": "Codie, Ravenous Codex",
+     "decks": 70
+    },
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 60
+    },
+    {
+     "nome": "Aerid Konstrari",
+     "decks": 54
+    },
+    {
+     "nome": "Vivi Ornitier",
+     "decks": 45
+    },
+    {
+     "nome": "Balmor, Battlemage Captain",
+     "decks": 40
+    },
+    {
+     "nome": "Fire Lord Azula",
+     "decks": 38
+    },
+    {
+     "nome": "Veyran, Voice of Duality",
+     "decks": 37
+    },
+    {
+     "nome": "Feather, the Redeemed",
+     "decks": 34
+    },
+    {
+     "nome": "Sonic the Hedgehog",
+     "decks": 34
+    },
+    {
+     "nome": "Bria, Riptide Rogue",
+     "decks": 32
+    },
+    {
+     "nome": "Zada, Hedron Grinder",
+     "decks": 27
+    },
+    {
+     "nome": "Black Waltz No. 3",
+     "decks": 25
+    },
+    {
+     "nome": "Prismari, the Inspiration",
+     "decks": 24
+    },
+    {
+     "nome": "Kuja, Genome Sorcerer",
+     "decks": 24
+    },
+    {
+     "nome": "Mabel, Valley Hero",
+     "decks": 20
+    },
+    {
+     "nome": "The Emperor of Palamecia",
+     "decks": 20
+    },
+    {
+     "nome": "Lorehold, the Historian",
+     "decks": 18
+    },
+    {
+     "nome": "Niv-Mizzet, Parun",
+     "decks": 18
+    },
+    {
+     "nome": "Iroh, Grand Lotus",
+     "decks": 18
+    },
+    {
+     "nome": "Alania, Divergent Storm",
+     "decks": 17
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Konstrari Improviser": {
+  "edhrec": {
+   "num_decks": 6795,
+   "potential_decks": 501510,
+   "insercao": 0.013549081773045403,
+   "top_commanders": [
+    {
+     "nome": "Codie, Ravenous Codex",
+     "decks": 3478
+    },
+    {
+     "nome": "Aerid Konstrari",
+     "decks": 1967
+    },
+    {
+     "nome": "Roxanne, Starfall Savant",
+     "decks": 292
+    },
+    {
+     "nome": "Eshki Dragonclaw",
+     "decks": 99
+    },
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 42
+    },
+    {
+     "nome": "Karn, Gilded Guardian",
+     "decks": 37
+    },
+    {
+     "nome": "Ghired, Mirror of the Wilds",
+     "decks": 35
+    },
+    {
+     "nome": "Faldorn, Dread Wolf Herald",
+     "decks": 28
+    },
+    {
+     "nome": "Infinite Guideline Station",
+     "decks": 25
+    },
+    {
+     "nome": "Bello, Bard of the Brambles",
+     "decks": 25
+    },
+    {
+     "nome": "Aragorn, the Uniter",
+     "decks": 24
+    },
+    {
+     "nome": "Svella, Ice Shaper",
+     "decks": 20
+    },
+    {
+     "nome": "Wort, the Raidmother",
+     "decks": 18
+    },
+    {
+     "nome": "Saheeli, Radiant Creator",
+     "decks": 18
+    },
+    {
+     "nome": "Rocco, Street Chef",
+     "decks": 18
+    },
+    {
+     "nome": "Toph, the First Metalbender",
+     "decks": 17
+    },
+    {
+     "nome": "Baylen, the Haymaker",
+     "decks": 16
+    },
+    {
+     "nome": "Bruce Banner",
+     "decks": 15
+    },
+    {
+     "nome": "Gimbal, Gremlin Prodigy",
+     "decks": 14
+    },
+    {
+     "nome": "Korvold, Fae-Cursed King",
+     "decks": 14
+    },
+    {
+     "nome": "Duskana, the Rage Mother",
+     "decks": 13
+    },
+    {
+     "nome": "Etali, Primal Conqueror",
+     "decks": 13
+    },
+    {
+     "nome": "Hulk, Gamma Goliath",
+     "decks": 11
+    },
+    {
+     "nome": "Rashmi and Ragavan",
+     "decks": 11
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 18,
+   "combos": [
+    {
+     "id": "1170-5465-8210",
+     "pecas": [
+      "Displacer Kitten",
+      "Doc Aurlock, Grizzled Genius",
+      "Konstrari Improviser // Soul Tether"
+     ],
+     "n_pecas": 3,
+     "popularidade": 440,
+     "produz": [
+      "Infinite artifact ETB",
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    },
+    {
+     "id": "1170-3120-8210",
+     "pecas": [
+      "Displacer Kitten",
+      "Mindsplice Apparatus",
+      "Konstrari Improviser // Soul Tether"
+     ],
+     "n_pecas": 3,
+     "popularidade": 58,
+     "produz": [
+      "Infinite artifact ETB",
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    },
+    {
+     "id": "364-1170-8210",
+     "pecas": [
+      "Displacer Kitten",
+      "Arcane Melee",
+      "Konstrari Improviser // Soul Tether"
+     ],
+     "n_pecas": 3,
+     "popularidade": 13,
+     "produz": [
+      "Infinite artifact ETB",
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    },
+    {
+     "id": "1170-7907-8210",
+     "pecas": [
+      "Displacer Kitten",
+      "Glamdring, Foe-hammer // Gleam of Death",
+      "Konstrari Improviser // Soul Tether"
+     ],
+     "n_pecas": 3,
+     "popularidade": 12,
+     "produz": [
+      "Infinite artifact ETB",
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    },
+    {
+     "id": "1170-3835-8210",
+     "pecas": [
+      "Displacer Kitten",
+      "Sage of the Beyond",
+      "Konstrari Improviser // Soul Tether"
+     ],
+     "n_pecas": 3,
+     "popularidade": 10,
+     "produz": [
+      "Infinite artifact ETB",
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    },
+    {
+     "id": "1170-7444-8210",
+     "pecas": [
+      "Displacer Kitten",
+      "Advanced Reconstruction",
+      "Konstrari Improviser // Soul Tether"
+     ],
+     "n_pecas": 3,
+     "popularidade": 7,
+     "produz": [
+      "Infinite artifact ETB",
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    },
+    {
+     "id": "1170-3075-8210",
+     "pecas": [
+      "Displacer Kitten",
+      "Mizzix of the Izmagnus",
+      "Konstrari Improviser // Soul Tether"
+     ],
+     "n_pecas": 3,
+     "popularidade": 6,
+     "produz": [
+      "Infinite artifact ETB",
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    },
+    {
+     "id": "1170-6556-8210",
+     "pecas": [
+      "Displacer Kitten",
+      "Temur Battlecrier",
+      "Konstrari Improviser // Soul Tether"
+     ],
+     "n_pecas": 3,
+     "popularidade": 5,
+     "produz": [
+      "Infinite artifact ETB",
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    },
+    {
+     "id": "1170-2020-8210",
+     "pecas": [
+      "Displacer Kitten",
+      "Vadrik, Astral Archmage",
+      "Konstrari Improviser // Soul Tether"
+     ],
+     "n_pecas": 3,
+     "popularidade": 4,
+     "produz": [
+      "Infinite artifact ETB",
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    },
+    {
+     "id": "1170-2510-8210",
+     "pecas": [
+      "Displacer Kitten",
+      "Semblance Anvil",
+      "Konstrari Improviser // Soul Tether"
+     ],
+     "n_pecas": 3,
+     "popularidade": 3,
+     "produz": [
+      "Infinite artifact ETB",
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    },
+    {
+     "id": "676-1170-8210",
+     "pecas": [
+      "Displacer Kitten",
+      "Magnus the Red",
+      "Konstrari Improviser // Soul Tether"
+     ],
+     "n_pecas": 3,
+     "popularidade": 3,
+     "produz": [
+      "Infinite artifact ETB",
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    },
+    {
+     "id": "1170-6573-8210",
+     "pecas": [
+      "Displacer Kitten",
+      "Font of Magic",
+      "Konstrari Improviser // Soul Tether"
+     ],
+     "n_pecas": 3,
+     "popularidade": 2,
+     "produz": [
+      "Infinite artifact ETB",
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    },
+    {
+     "id": "1170-4668-8210",
+     "pecas": [
+      "Displacer Kitten",
+      "Heliod, the Radiant Dawn // Heliod, the Warped Eclipse",
+      "Konstrari Improviser // Soul Tether"
+     ],
+     "n_pecas": 3,
+     "popularidade": 2,
+     "produz": [
+      "Infinite artifact ETB",
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    },
+    {
+     "id": "1170-3110-8210",
+     "pecas": [
+      "Displacer Kitten",
+      "Council of the Absolute",
+      "Konstrari Improviser // Soul Tether"
+     ],
+     "n_pecas": 3,
+     "popularidade": 1,
+     "produz": [
+      "Infinite artifact ETB",
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    },
+    {
+     "id": "1170-1518-8210",
+     "pecas": [
+      "Displacer Kitten",
+      "Will Kenrith",
+      "Konstrari Improviser // Soul Tether"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite artifact ETB",
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    },
+    {
+     "id": "140-1170-8210",
+     "pecas": [
+      "Displacer Kitten",
+      "Rowan, Scion of War",
+      "Konstrari Improviser // Soul Tether"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite artifact ETB",
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    },
+    {
+     "id": "1170-6747-8210",
+     "pecas": [
+      "Displacer Kitten",
+      "Sami, Wildcat Captain",
+      "Konstrari Improviser // Soul Tether"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite artifact ETB",
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    },
+    {
+     "id": "1170-6259-8210",
+     "pecas": [
+      "Displacer Kitten",
+      "Samut, the Driving Force",
+      "Konstrari Improviser // Soul Tether"
+     ],
+     "n_pecas": 3,
+     "popularidade": 0,
+     "produz": [
+      "Infinite artifact ETB",
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    }
+   ]
+  }
+ },
+ "Academic Ascent": {
+  "edhrec": {
+   "num_decks": 1876,
+   "potential_decks": 1221073,
+   "insercao": 0.0015363536823760741,
+   "top_commanders": [
+    {
+     "nome": "Jace, Multiverse Architect",
+     "decks": 328
+    },
+    {
+     "nome": "Denzilore Fatehold",
+     "decks": 287
+    },
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 194
+    },
+    {
+     "nome": "Kwia Vigorbloom",
+     "decks": 80
+    },
+    {
+     "nome": "Vraska, Soul of Stone",
+     "decks": 72
+    },
+    {
+     "nome": "Feather, the Redeemed",
+     "decks": 37
+    },
+    {
+     "nome": "Edgar, Ancient Bloodlord",
+     "decks": 31
+    },
+    {
+     "nome": "Mabel, Valley Hero",
+     "decks": 30
+    },
+    {
+     "nome": "Zethi, Arcane Blademaster",
+     "decks": 19
+    },
+    {
+     "nome": "Liliana the Faultless",
+     "decks": 17
+    },
+    {
+     "nome": "Codie, Ravenous Codex",
+     "decks": 17
+    },
+    {
+     "nome": "Leori, Sparktouched Hunter",
+     "decks": 16
+    },
+    {
+     "nome": "Atraxa, Praetors' Voice",
+     "decks": 16
+    },
+    {
+     "nome": "Lyse Hext",
+     "decks": 13
+    },
+    {
+     "nome": "Elsha, Threefold Master",
+     "decks": 11
+    },
+    {
+     "nome": "Esika, God of the Tree",
+     "decks": 11
+    },
+    {
+     "nome": "Aminatou, the Fateshifter",
+     "decks": 10
+    },
+    {
+     "nome": "Lorehold, the Historian",
+     "decks": 8
+    },
+    {
+     "nome": "Sokka, Tenacious Tactician",
+     "decks": 8
+    },
+    {
+     "nome": "Sisay, Weatherlight Captain",
+     "decks": 8
+    },
+    {
+     "nome": "Wraith, Vicious Vigilante",
+     "decks": 7
+    },
+    {
+     "nome": "Sergeant John Benton",
+     "decks": 7
+    },
+    {
+     "nome": "Bard, King of Dale",
+     "decks": 7
+    },
+    {
+     "nome": "Lightning, Army of One",
+     "decks": 7
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Rewrite Regrets": {
+  "edhrec": {
+   "num_decks": 6867,
+   "potential_decks": 1290299,
+   "insercao": 0.005322022259956801,
+   "top_commanders": [
+    {
+     "nome": "Jace, Multiverse Architect",
+     "decks": 2041
+    },
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 1486
+    },
+    {
+     "nome": "Carth the Lion",
+     "decks": 262
+    },
+    {
+     "nome": "Uldaros Theorix",
+     "decks": 204
+    },
+    {
+     "nome": "Ingris Stingerquill",
+     "decks": 126
+    },
+    {
+     "nome": "Atraxa, Praetors' Voice",
+     "decks": 87
+    },
+    {
+     "nome": "Liliana, Heretical Healer",
+     "decks": 78
+    },
+    {
+     "nome": "Liliana the Repentant",
+     "decks": 71
+    },
+    {
+     "nome": "Esika, God of the Tree",
+     "decks": 55
+    },
+    {
+     "nome": "Edgar, Ancient Bloodlord",
+     "decks": 46
+    },
+    {
+     "nome": "Xavier Sal, Infested Captain",
+     "decks": 46
+    },
+    {
+     "nome": "Mirko, Obsessive Theorist",
+     "decks": 46
+    },
+    {
+     "nome": "Nicol Bolas, the Ravager",
+     "decks": 44
+    },
+    {
+     "nome": "Tomik, Wielder of Law",
+     "decks": 41
+    },
+    {
+     "nome": "Niv-Mizzet, Ghost Counsel",
+     "decks": 39
+    },
+    {
+     "nome": "Codie, Ravenous Codex",
+     "decks": 37
+    },
+    {
+     "nome": "Sisay, Weatherlight Captain",
+     "decks": 36
+    },
+    {
+     "nome": "The Ur-Sphinx",
+     "decks": 35
+    },
+    {
+     "nome": "Y'shtola, Night's Blessed",
+     "decks": 35
+    },
+    {
+     "nome": "Terra, Herald of Hope",
+     "decks": 34
+    },
+    {
+     "nome": "Aminatou, the Fateshifter",
+     "decks": 33
+    },
+    {
+     "nome": "Avacyn, Angel of Horror",
+     "decks": 28
+    },
+    {
+     "nome": "Sephiroth, Fabled SOLDIER",
+     "decks": 26
+    },
+    {
+     "nome": "Glarb, Calamity's Augur",
+     "decks": 23
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Precise Redaction": {
+  "edhrec": {
+   "num_decks": 1512,
+   "potential_decks": 1189061,
+   "insercao": 0.0012715916172509232,
+   "top_commanders": [
+    {
+     "nome": "Denzilore Fatehold",
+     "decks": 129
+    },
+    {
+     "nome": "Vraska, Soul of Stone",
+     "decks": 86
+    },
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 72
+    },
+    {
+     "nome": "Jace, Multiverse Architect",
+     "decks": 60
+    },
+    {
+     "nome": "Codie, Ravenous Codex",
+     "decks": 41
+    },
+    {
+     "nome": "Blind Seer",
+     "decks": 38
+    },
+    {
+     "nome": "Uldaros Theorix",
+     "decks": 36
+    },
+    {
+     "nome": "The Ur-Sphinx",
+     "decks": 29
+    },
+    {
+     "nome": "Vivi Ornitier",
+     "decks": 23
+    },
+    {
+     "nome": "Fblthp, Impossibly Lost",
+     "decks": 19
+    },
+    {
+     "nome": "Kiora of Salt and Sand",
+     "decks": 16
+    },
+    {
+     "nome": "Baral, Chief of Compliance",
+     "decks": 14
+    },
+    {
+     "nome": "Lyra, Tolarian Archangel",
+     "decks": 14
+    },
+    {
+     "nome": "Namor the Sub-Mariner",
+     "decks": 13
+    },
+    {
+     "nome": "Bard, King of Dale",
+     "decks": 13
+    },
+    {
+     "nome": "Y'shtola, Night's Blessed",
+     "decks": 13
+    },
+    {
+     "nome": "Nissa, Leyline Tamer",
+     "decks": 12
+    },
+    {
+     "nome": "Saheeli, Jewel of Avishkar",
+     "decks": 11
+    },
+    {
+     "nome": "Karn, Gilded Guardian",
+     "decks": 11
+    },
+    {
+     "nome": "Sauron, the Dark Lord",
+     "decks": 11
+    },
+    {
+     "nome": "Thranduil, the Elvenking",
+     "decks": 10
+    },
+    {
+     "nome": "Kenrith, the Returned King",
+     "decks": 10
+    },
+    {
+     "nome": "Fire Lord Azula",
+     "decks": 10
+    },
+    {
+     "nome": "Tasha, the Witch Queen",
+     "decks": 9
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Winter, Team Player": {
+  "edhrec": {
+   "num_decks": 1618,
+   "potential_decks": 1242160,
+   "insercao": 0.0013025697172666967,
+   "top_commanders": [
+    {
+     "nome": "Vraska, Soul of Stone",
+     "decks": 226
+    },
+    {
+     "nome": "Saheeli, Jewel of Avishkar",
+     "decks": 128
+    },
+    {
+     "nome": "Kasla, the Broken Halo",
+     "decks": 105
+    },
+    {
+     "nome": "Ingris Stingerquill",
+     "decks": 80
+    },
+    {
+     "nome": "Codie, Ravenous Codex",
+     "decks": 49
+    },
+    {
+     "nome": "Ovika, Enigma Goliath",
+     "decks": 41
+    },
+    {
+     "nome": "Winter, Misanthropic Guide",
+     "decks": 36
+    },
+    {
+     "nome": "Saint Traft and Rem Karolus",
+     "decks": 33
+    },
+    {
+     "nome": "Aziza, Mage Tower Captain",
+     "decks": 30
+    },
+    {
+     "nome": "Aerid Konstrari",
+     "decks": 30
+    },
+    {
+     "nome": "Zada, Hedron Grinder",
+     "decks": 25
+    },
+    {
+     "nome": "Vivi Ornitier",
+     "decks": 25
+    },
+    {
+     "nome": "Elsha, Threefold Master",
+     "decks": 24
+    },
+    {
+     "nome": "Sokka, Tenacious Tactician",
+     "decks": 23
+    },
+    {
+     "nome": "Kykar, Wind's Fury",
+     "decks": 20
+    },
+    {
+     "nome": "Balmor, Battlemage Captain",
+     "decks": 19
+    },
+    {
+     "nome": "Narset, Enlightened Exile",
+     "decks": 18
+    },
+    {
+     "nome": "Kuja, Genome Sorcerer",
+     "decks": 18
+    },
+    {
+     "nome": "Jace, Multiverse Architect",
+     "decks": 16
+    },
+    {
+     "nome": "Rosnakht, Heir of Rohgahh",
+     "decks": 15
+    },
+    {
+     "nome": "Hawkeye, Young Avenger",
+     "decks": 13
+    },
+    {
+     "nome": "The Scarlet Witch",
+     "decks": 13
+    },
+    {
+     "nome": "Veyran, Voice of Duality",
+     "decks": 13
+    },
+    {
+     "nome": "Fire Lord Azula",
+     "decks": 13
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Winter, Tormented Loner": {
+  "edhrec": {
+   "num_decks": 6235,
+   "potential_decks": 1269360,
+   "insercao": 0.004911924119241192,
+   "top_commanders": [
+    {
+     "nome": "Sephiroth, Fabled SOLDIER",
+     "decks": 935
+    },
+    {
+     "nome": "Avacyn, Angel of Horror",
+     "decks": 393
+    },
+    {
+     "nome": "Terra, Herald of Hope",
+     "decks": 171
+    },
+    {
+     "nome": "Meren of Clan Nel Toth",
+     "decks": 169
+    },
+    {
+     "nome": "Vren, the Relentless",
+     "decks": 166
+    },
+    {
+     "nome": "Squall, SeeD Mercenary",
+     "decks": 164
+    },
+    {
+     "nome": "Baron Vladimir Harkonnen",
+     "decks": 122
+    },
+    {
+     "nome": "Ratadrabik of Urborg",
+     "decks": 114
+    },
+    {
+     "nome": "Vincent Valentine",
+     "decks": 112
+    },
+    {
+     "nome": "Tergrid, God of Fright",
+     "decks": 108
+    },
+    {
+     "nome": "Liliana the Repentant",
+     "decks": 106
+    },
+    {
+     "nome": "Winter, Misanthropic Guide",
+     "decks": 102
+    },
+    {
+     "nome": "Super Shredder",
+     "decks": 83
+    },
+    {
+     "nome": "Syr Konrad, the Grim",
+     "decks": 62
+    },
+    {
+     "nome": "Ingris Stingerquill",
+     "decks": 60
+    },
+    {
+     "nome": "Lagomos, Hand of Hatred",
+     "decks": 58
+    },
+    {
+     "nome": "Carmen, Cruel Skymarcher",
+     "decks": 58
+    },
+    {
+     "nome": "Malik, Grim Manipulator",
+     "decks": 56
+    },
+    {
+     "nome": "Muldrotha, the Gravetide",
+     "decks": 54
+    },
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 50
+    },
+    {
+     "nome": "Karador, Ghost Chieftain",
+     "decks": 47
+    },
+    {
+     "nome": "Mazirek, Kraul Death Priest",
+     "decks": 46
+    },
+    {
+     "nome": "Uldaros Theorix",
+     "decks": 46
+    },
+    {
+     "nome": "Winter, Cynical Opportunist",
+     "decks": 45
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Edgar, Moonlit Sovereign": {
+  "edhrec": {
+   "num_decks": 1750,
+   "potential_decks": 1111880,
+   "insercao": 0.001573910853689247,
+   "top_commanders": [
+    {
+     "nome": "Tovolar, Dire Overlord",
+     "decks": 616
+    },
+    {
+     "nome": "Agatha of the Vile Cauldron",
+     "decks": 78
+    },
+    {
+     "nome": "Kwia Vigorbloom",
+     "decks": 64
+    },
+    {
+     "nome": "Radagast of Rhosgobel",
+     "decks": 44
+    },
+    {
+     "nome": "Aerid Konstrari",
+     "decks": 37
+    },
+    {
+     "nome": "Chief of the Wilds",
+     "decks": 36
+    },
+    {
+     "nome": "Beorn the Fierce",
+     "decks": 18
+    },
+    {
+     "nome": "Varis, Silverymoon Ranger",
+     "decks": 16
+    },
+    {
+     "nome": "The Chief Warg",
+     "decks": 15
+    },
+    {
+     "nome": "Ghalta the Unstoppable",
+     "decks": 13
+    },
+    {
+     "nome": "Bristly Bill, Spine Sower",
+     "decks": 13
+    },
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 13
+    },
+    {
+     "nome": "Sarulf, Realm Eater",
+     "decks": 12
+    },
+    {
+     "nome": "Voja, Jaws of the Conclave",
+     "decks": 12
+    },
+    {
+     "nome": "Ulrich of the Krallenhorde",
+     "decks": 10
+    },
+    {
+     "nome": "Oviya, Automech Artisan",
+     "decks": 10
+    },
+    {
+     "nome": "Tidus, Yuna's Guardian",
+     "decks": 10
+    },
+    {
+     "nome": "Jodah, the Unifier",
+     "decks": 10
+    },
+    {
+     "nome": "Jenova, Ancient Calamity",
+     "decks": 9
+    },
+    {
+     "nome": "Ghalta, Primal Hunger",
+     "decks": 9
+    },
+    {
+     "nome": "Halana and Alena, Partners",
+     "decks": 8
+    },
+    {
+     "nome": "Hamza, Guardian of Arashin",
+     "decks": 8
+    },
+    {
+     "nome": "Yeva, Nature's Herald",
+     "decks": 7
+    },
+    {
+     "nome": "Lae'zel, Vlaakith's Champion // Master Chef",
+     "decks": 7
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Hungering Puppetbeast": {
+  "edhrec": {
+   "num_decks": 5303,
+   "potential_decks": 1111880,
+   "insercao": 0.004769399575493758,
+   "top_commanders": [
+    {
+     "nome": "Aerid Konstrari",
+     "decks": 3200
+    },
+    {
+     "nome": "Roxanne, Starfall Savant",
+     "decks": 364
+    },
+    {
+     "nome": "Karn, Gilded Guardian",
+     "decks": 122
+    },
+    {
+     "nome": "Slinza, the Spiked Stampede",
+     "decks": 89
+    },
+    {
+     "nome": "Toph, the First Metalbender",
+     "decks": 88
+    },
+    {
+     "nome": "Aloy, Savior of Meridian",
+     "decks": 53
+    },
+    {
+     "nome": "Kwia Vigorbloom",
+     "decks": 46
+    },
+    {
+     "nome": "Saheeli, Radiant Creator",
+     "decks": 43
+    },
+    {
+     "nome": "Gimbal, Gremlin Prodigy",
+     "decks": 35
+    },
+    {
+     "nome": "Bello, Bard of the Brambles",
+     "decks": 32
+    },
+    {
+     "nome": "Rocco, Street Chef",
+     "decks": 28
+    },
+    {
+     "nome": "Pia, Aether Ascetic",
+     "decks": 26
+    },
+    {
+     "nome": "Svella, Ice Shaper",
+     "decks": 25
+    },
+    {
+     "nome": "Tawnos, the Toymaker",
+     "decks": 22
+    },
+    {
+     "nome": "Blaster, Combat DJ",
+     "decks": 21
+    },
+    {
+     "nome": "Ghired, Mirror of the Wilds",
+     "decks": 21
+    },
+    {
+     "nome": "T'Challa, the Black Panther",
+     "decks": 21
+    },
+    {
+     "nome": "Kibo, Uktabi Prince",
+     "decks": 21
+    },
+    {
+     "nome": "Codie, Ravenous Codex",
+     "decks": 20
+    },
+    {
+     "nome": "Meria, Scholar of Antiquity",
+     "decks": 19
+    },
+    {
+     "nome": "Korvold, Fae-Cursed King",
+     "decks": 18
+    },
+    {
+     "nome": "Radagast of Rhosgobel",
+     "decks": 17
+    },
+    {
+     "nome": "Rashmi and Ragavan",
+     "decks": 16
+    },
+    {
+     "nome": "Henzie \"Toolbox\" Torre",
+     "decks": 16
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Identity Echo": {
+  "edhrec": {
+   "num_decks": 10737,
+   "potential_decks": 1201194,
+   "insercao": 0.00893860608694349,
+   "top_commanders": [
+    {
+     "nome": "Jace, Multiverse Architect",
+     "decks": 5832
+    },
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 755
+    },
+    {
+     "nome": "Vraska, Soul of Stone",
+     "decks": 316
+    },
+    {
+     "nome": "Nissa, Leyline Tamer",
+     "decks": 171
+    },
+    {
+     "nome": "Kykar, Wind's Fury",
+     "decks": 135
+    },
+    {
+     "nome": "Ingris Stingerquill",
+     "decks": 124
+    },
+    {
+     "nome": "Commodore Guff",
+     "decks": 114
+    },
+    {
+     "nome": "Chandra, Fire of Kaladesh",
+     "decks": 100
+    },
+    {
+     "nome": "Esika, God of the Tree",
+     "decks": 99
+    },
+    {
+     "nome": "Aerid Konstrari",
+     "decks": 83
+    },
+    {
+     "nome": "Edea, Possessed Sorceress",
+     "decks": 60
+    },
+    {
+     "nome": "The Jolly Balloon Man",
+     "decks": 60
+    },
+    {
+     "nome": "Lathliss, Dragon Queen",
+     "decks": 48
+    },
+    {
+     "nome": "Calamity, Galloping Inferno",
+     "decks": 41
+    },
+    {
+     "nome": "Saheeli, Jewel of Avishkar",
+     "decks": 41
+    },
+    {
+     "nome": "Krenko, Mob Boss",
+     "decks": 41
+    },
+    {
+     "nome": "Tannuk, Steadfast Second",
+     "decks": 35
+    },
+    {
+     "nome": "Ovika, Enigma Goliath",
+     "decks": 33
+    },
+    {
+     "nome": "Rograkh, Son of Rohgahh // Tevesh Szat, Doom of Fools",
+     "decks": 32
+    },
+    {
+     "nome": "Atla Palani, Nest Tender",
+     "decks": 32
+    },
+    {
+     "nome": "Ashling, the Limitless",
+     "decks": 32
+    },
+    {
+     "nome": "Yasova Dragonclaw",
+     "decks": 30
+    },
+    {
+     "nome": "Toph, the First Metalbender",
+     "decks": 30
+    },
+    {
+     "nome": "Loki, God of Lies",
+     "decks": 29
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Haunted Ridge": {
+  "edhrec": {
+   "num_decks": 444759,
+   "potential_decks": 2551163,
+   "insercao": 0.17433578332705515,
+   "top_commanders": [
+    {
+     "nome": "Edgar Markov",
+     "decks": 14636
+    },
+    {
+     "nome": "Kuja, Genome Sorcerer",
+     "decks": 11150
+    },
+    {
+     "nome": "Valgavoth, Harrower of Souls",
+     "decks": 10359
+    },
+    {
+     "nome": "Deadpool, Trading Card",
+     "decks": 9059
+    },
+    {
+     "nome": "Kaalia of the Vast",
+     "decks": 8872
+    },
+    {
+     "nome": "Nekusar, the Mindrazer",
+     "decks": 8314
+    },
+    {
+     "nome": "Isshin, Two Heavens as One",
+     "decks": 7846
+    },
+    {
+     "nome": "Fire Lord Azula",
+     "decks": 7778
+    },
+    {
+     "nome": "Kefka, Court Mage",
+     "decks": 7085
+    },
+    {
+     "nome": "Sauron, the Dark Lord",
+     "decks": 7080
+    },
+    {
+     "nome": "Prosper, Tome-Bound",
+     "decks": 6649
+    },
+    {
+     "nome": "Obeka, Splitter of Seconds",
+     "decks": 5544
+    },
+    {
+     "nome": "Shadow the Hedgehog",
+     "decks": 5423
+    },
+    {
+     "nome": "Judith, Carnage Connoisseur",
+     "decks": 5388
+    },
+    {
+     "nome": "Rakdos, Lord of Riots",
+     "decks": 5272
+    },
+    {
+     "nome": "Mr. House, President and CEO",
+     "decks": 5202
+    },
+    {
+     "nome": "Ingris Stingerquill",
+     "decks": 5166
+    },
+    {
+     "nome": "Queen Marchesa",
+     "decks": 4695
+    },
+    {
+     "nome": "Davros, Dalek Creator",
+     "decks": 4400
+    },
+    {
+     "nome": "Norman Osborn",
+     "decks": 4374
+    },
+    {
+     "nome": "Be'lakor, the Dark Master",
+     "decks": 4275
+    },
+    {
+     "nome": "Smaug the Impenetrable",
+     "decks": 4137
+    },
+    {
+     "nome": "Zurgo Stormrender",
+     "decks": 3863
+    },
+    {
+     "nome": "Ozai, the Phoenix King",
+     "decks": 3807
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Dark Matter Manipulator": {
+  "edhrec": {
+   "num_decks": 8025,
+   "potential_decks": 1228936,
+   "insercao": 0.006530038993080193,
+   "top_commanders": [
+    {
+     "nome": "Uldaros Theorix",
+     "decks": 614
+    },
+    {
+     "nome": "Liliana the Repentant",
+     "decks": 511
+    },
+    {
+     "nome": "Terra, Herald of Hope",
+     "decks": 475
+    },
+    {
+     "nome": "Hogaak, Arisen Necropolis",
+     "decks": 309
+    },
+    {
+     "nome": "Baron Helmut Zemo",
+     "decks": 252
+    },
+    {
+     "nome": "Teval, the Balanced Scale",
+     "decks": 234
+    },
+    {
+     "nome": "Araumi of the Dead Tide",
+     "decks": 184
+    },
+    {
+     "nome": "Muldrotha, the Gravetide",
+     "decks": 162
+    },
+    {
+     "nome": "The Mycotyrant",
+     "decks": 149
+    },
+    {
+     "nome": "Karador, Ghost Chieftain",
+     "decks": 139
+    },
+    {
+     "nome": "Emet-Selch, Unsundered",
+     "decks": 135
+    },
+    {
+     "nome": "Loot, the Anomaly",
+     "decks": 133
+    },
+    {
+     "nome": "Sidisi, Brood Tyrant",
+     "decks": 130
+    },
+    {
+     "nome": "Jarad, Golgari Lich Lord",
+     "decks": 121
+    },
+    {
+     "nome": "Meren of Clan Nel Toth",
+     "decks": 119
+    },
+    {
+     "nome": "Winter, Cynical Opportunist",
+     "decks": 101
+    },
+    {
+     "nome": "Coram, the Undertaker",
+     "decks": 100
+    },
+    {
+     "nome": "Alesha, Who Laughs at Fate",
+     "decks": 95
+    },
+    {
+     "nome": "The Ancient One",
+     "decks": 92
+    },
+    {
+     "nome": "Xu-Ifit, Osteoharmonist",
+     "decks": 91
+    },
+    {
+     "nome": "Squall, SeeD Mercenary",
+     "decks": 91
+    },
+    {
+     "nome": "Moseo, Vein's New Dean",
+     "decks": 81
+    },
+    {
+     "nome": "Lurrus of the Dream-Den",
+     "decks": 65
+    },
+    {
+     "nome": "Celes, Rune Knight",
+     "decks": 61
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 0,
+   "combos": []
+  }
+ },
+ "Emrakul, the Exigent Doom": {
+  "edhrec": {
+   "num_decks": 29924,
+   "potential_decks": 2517841,
+   "insercao": 0.011884785417347641,
+   "top_commanders": [
+    {
+     "nome": "Zhulodok, Void Gorger",
+     "decks": 2652
+    },
+    {
+     "nome": "Ulalek, Fused Atrocity",
+     "decks": 2268
+    },
+    {
+     "nome": "Omnath, Locus of the Void",
+     "decks": 2208
+    },
+    {
+     "nome": "Jace, Multiverse Architect",
+     "decks": 1025
+    },
+    {
+     "nome": "Dack Fayden, Helping Hand",
+     "decks": 995
+    },
+    {
+     "nome": "Ultima, Origin of Oblivion",
+     "decks": 920
+    },
+    {
+     "nome": "Animar, Soul of Elements",
+     "decks": 672
+    },
+    {
+     "nome": "Rakdos, Lord of Riots",
+     "decks": 601
+    },
+    {
+     "nome": "The Notary Hobbits",
+     "decks": 564
+    },
+    {
+     "nome": "Molecule Man",
+     "decks": 523
+    },
+    {
+     "nome": "Herigast, Erupting Nullkite",
+     "decks": 462
+    },
+    {
+     "nome": "Kozilek, the Great Distortion",
+     "decks": 457
+    },
+    {
+     "nome": "Nissa, Leyline Tamer",
+     "decks": 426
+    },
+    {
+     "nome": "Azlask, the Swelling Scourge",
+     "decks": 303
+    },
+    {
+     "nome": "Kwia Vigorbloom",
+     "decks": 287
+    },
+    {
+     "nome": "Imoti, Celebrant of Bounty",
+     "decks": 237
+    },
+    {
+     "nome": "Kellan, the Kid",
+     "decks": 209
+    },
+    {
+     "nome": "Radagast of Rhosgobel",
+     "decks": 209
+    },
+    {
+     "nome": "Ginger, Queen of Sweets",
+     "decks": 208
+    },
+    {
+     "nome": "Kruphix, God of Horizons",
+     "decks": 190
+    },
+    {
+     "nome": "Jodah, Archmage Eternal",
+     "decks": 167
+    },
+    {
+     "nome": "Aerid Konstrari",
+     "decks": 164
+    },
+    {
+     "nome": "Heliod, the Radiant Dawn",
+     "decks": 151
+    },
+    {
+     "nome": "Tam, the Possibility",
+     "decks": 148
+    }
+   ]
+  },
+  "spellbook": {
+   "total": 3,
+   "combos": [
+    {
+     "id": "7070-8182",
+     "pecas": [
+      "Emrakul, the Exigent Doom",
+      "Monk Gyatso"
+     ],
+     "n_pecas": 2,
+     "popularidade": 385,
+     "produz": [
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite mana lands you control can produce",
+      "Infinite storm count"
+     ]
+    },
+    {
+     "id": "544-8182",
+     "pecas": [
+      "Emrakul, the Exigent Doom",
+      "Sanctum of Eternity"
+     ],
+     "n_pecas": 2,
+     "popularidade": 58,
+     "produz": [
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite mana lands you control can produce",
+      "Infinite storm count"
+     ]
+    },
+    {
+     "id": "3727-8182",
+     "pecas": [
+      "Emrakul, the Exigent Doom",
+      "Karakas"
+     ],
+     "n_pecas": 2,
+     "popularidade": 0,
+     "produz": [
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite mana lands you control can produce",
+      "Infinite storm count"
+     ]
+    }
+   ]
+  }
+ }
+}
